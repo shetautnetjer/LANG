@@ -2,3 +2,5 @@
 .venv/
 .cache/
 build/
+
+__pycache__/

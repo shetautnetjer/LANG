@@ -25,7 +25,9 @@ string expr(Node x,string lang){
     if(lang=="smt" || lang=="alien") return "("+op+" "+a+" "+b+")";
     return "("+a+" "+op+" "+b+")";
 }
-int main() try {
+int main(int argc, char** argv) try {
+    const bool split = argc==2 && string(argv[1])=="--obligations";
+    if(argc!=1 && !split) throw runtime_error("usage: aya [--obligations]");
     map<string,int> ids{{"p",0},{"n",1},{"h",2}};
     vector<Node> nodes;
     string line; int result=-1;
@@ -54,21 +56,39 @@ int main() try {
     for(auto f:{&cpp,&smt,&lean,&alien}) f->exceptions(ios::badbit|ios::failbit);
     cpp<<"#pragma once\n#ifdef __CUDACC__\n__host__ __device__\n#endif\n"
           "inline int loss2(int p,int n,bool h){\n";
-    smt<<"(set-logic QF_LIA)\n(declare-const p Int)\n(declare-const n Int)\n"
+    const string domain="(set-logic QF_LIA)\n(declare-const p Int)\n(declare-const n Int)\n"
          "(declare-const h Bool)\n(assert (and (>= p 0) (>= n 0) (<= (+ p n) 32767)))\n";
+    smt<<domain;
     lean<<"import Std\ndef loss2 (p n : Int) (h : Bool) : Int :=\n";
     alien<<"(def loss2 ((p i64) (n i64) (h i64)) -> i64\n";
+    // Emit one standalone query per check. Bindings are topologically ordered.
+    auto obligation = [&](int root, const string& violation) {
+        vector<bool> needed(nodes.size()+3);
+        needed.at(root)=true;
+        for(int j=root;j>=3;--j) if(needed[j]){
+            auto node=nodes.at(j-3);
+            needed.at(node.a)=true;
+            needed.at(node.b)=true;
+        }
+        cout<<domain;
+        for(int j=3;j<=root;++j) if(needed[j])
+            cout<<"(define-fun "<<ref(j)<<" () Int "<<expr(nodes[j-3],"smt")<<")\n";
+        cout<<"(assert "<<violation<<")\n(check-sat)\n(reset)\n";
+    };
     string bad;
     for(int i=0;i<int(nodes.size());++i){
         auto x=nodes[i];string v=ref(i+3);
         cpp<<"  [[maybe_unused]] const int "<<v<<" = "<<expr(x,"cpp")<<";\n";
         smt<<"(define-fun "<<v<<" () Int "<<expr(x,"smt")<<")\n";
-        bad+=" (< "+v+" (- 2147483648)) (> "+v+" 2147483647)";
+        string bounds=" (< "+v+" (- 2147483648)) (> "+v+" 2147483647)";
+        bad+=bounds;
+        if(split) obligation(i+3, "(or"+bounds+")");
         lean<<"  let "<<v<<" := "<<expr(x,"lean")<<"\n";
         alien<<"  (let (("<<v<<" "<<expr(x,"alien")<<"))\n";
     }
     string r=ref(result);
     cpp<<"  return "<<r<<";\n}\nstatic_assert(sizeof(int)==4);\n";
+    if(split) obligation(result, "(distinct "+r+" (* 2 (ite h n p)))");
     smt<<"(assert (or (distinct "<<r<<" (* 2 (ite h n p)))"<<bad<<"))\n(check-sat)\n";
     lean<<"  "<<r<<"\ntheorem correct (p n : Int) (h : Bool) :\n"
           "    loss2 p n h = 2 * (if h then n else p) := by\n"

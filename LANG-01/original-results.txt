@@ -1,0 +1,7 @@
+Z3 passed: formula and intermediate bounds
+10000 replay comparisons passed
+Hot array, M bins/s 1887.78 checksum 3338833920
+Z3 detected wrong formula
+invalid or repeated binding: let p = add n n
+expected integer: h
+Rebinding and type mismatch rejected

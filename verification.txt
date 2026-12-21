@@ -1,0 +1,13 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+Z3 version 4.13.3 - 64 bit
+14.2.0
+Z3 passed: formula and intermediate bounds
+10000 replay comparisons passed
+Hot array, M bins/s 1325.49 checksum 3338833920
+Z3 detected wrong formula
+invalid or repeated binding: let p = add n n
+expected integer: h
+Rebinding and type mismatch rejected
+Lean accepted integer identity
+Lean rejected mutated formula
+Boundary sweeps passed with UBSan

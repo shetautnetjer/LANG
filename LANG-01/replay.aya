@@ -1,0 +1,8 @@
+# p and n count positive and negative labels for one input.
+# h is the binary prediction. Return twice the error count.
+let total = add p n
+let delta = sub p n
+let opposite = sub n p
+let signed_count = pick h delta opposite
+let loss = sub total signed_count
+return loss

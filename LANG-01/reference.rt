@@ -1,0 +1,5 @@
+// Independent one-bin oracle. Host supplies doubled counts.
+#[total]
+pub fn expected_loss2(twice_p: u64, twice_n: u64, h: bool) -> u64 {
+    if h { twice_n } else { twice_p }
+}

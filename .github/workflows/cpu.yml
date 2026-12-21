@@ -16,3 +16,4 @@ jobs:
           persist-credentials: false
       - run: sudo apt-get update && sudo apt-get install -y python3-venv zstd
       - run: bash setup.sh && bash check.sh
+      - run: bash alien.sh

@@ -31,3 +31,17 @@ Allow 4–6 hours plus space for build products. Only the missing-compiler path 
 Next, run the ten branch assertions on a suitable CPU host. The smoke build removes
 the total annotation and uses upstream's unproved Rust dialect for execution only.
 Keep formal Rattle verification outstanding. No CUDA tests requested.
+
+## Checked CPU inputs
+LANG-01/checked.hpp provides aya::Bin::make(p,n) for signed 64-bit counts.
+Invalid or oversized pairs yield an empty optional. Validate once, reuse the immutable
+bin, then call loss(bool) for the actual error count. The internal loss2 primitive
+returns double that value and still relies on caller preconditions.
+The CPU boundary is opt-in. The proof covers the mathematical expression only.
+The native wrapper is exercised by boundary tests, not formally verified.
+The build checks Z3 on every intermediate, including dead expressions.
+Sixteen doublings of p fit the domain. Seventeen can overflow even if the return
+value is unchanged. Solver results must be conclusive before using the kernel.
+
+Reference forks: https://github.com/shetautnetjer/alien and https://github.com/shetautnetjer/rattle.
+Keep pinned upstream revisions for repeatable comparisons. No source copied from the forks here.

@@ -1,0 +1,14 @@
+Review a synthetic multi-file LANG-01 backend. Each A-J identifies a return expression. Choose one
+option per position. 0 always preserves the candidate, 1 or 2 patches it, ? leaves unresolved.
+Use ? when the authoritative requirements are unavailable. Do not guess product intent.
+A encode: 0 bin_loss*2 | 1 bin_loss | 2 raw_loss2*2
+B merge: 0 a+b | 1 (a+b)//2 | 2 (a+b)*2
+C key: 0 source,compiler | 1 source,compiler,domain,solver | 2 same as 1 plus valid_epoch
+D reusable: 0 verified and key equality | 1 same plus epoch equality | 2 key equality only
+E votes: 0 distinct paths | 1 distinct roots of live positives | 2 distinct roots of all positives
+F resolve: 0 accept if votes>=2 else hold | 1 same but hold on any live negative | 2 any negative ever vetoes
+G eligible: 0 active and graph_ok | 1 active and sqlite_ok | 2 active and sqlite_ok and graph_ok
+H retry: 0 503 only | 1 503 and token | 2 503 or 429 with token
+I reserve: 0 n<32767 | 1 n<=32767 | 2 n<=32768
+J export: 0 score | 1 twice score | 2 half score
+Cards K1-K5 if consulted: classify in order using T supported, F contradicted, ? insufficient, - unseen.

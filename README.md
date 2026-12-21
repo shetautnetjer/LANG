@@ -56,3 +56,5 @@ status is zero when the new source passes the fixed Z3 contract. Integer output
 equivalence is separate from representability. A compile error leaves equivalence
 unknown. This does not compare arbitrary C++ commits or certify generated binaries.
 Recompute after changing compiler, domain or inputs. See [CTX-01](CTX-01.md).
+
+[CTX-02](CTX-02.md) compares optional context retrieval and revision of scoped knowledge across a simulated backend migration.

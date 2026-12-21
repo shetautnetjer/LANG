@@ -1,0 +1,373 @@
+[
+  {
+    "arm": "full",
+    "events": [
+      {
+        "key": "start",
+        "sha": "3b11f5780237f42e11a47e590a48c77a351fbdc7b1fe0f1f491c58d261c225fc",
+        "bytes": 68062,
+        "tokens": 21027
+      },
+      {
+        "key": "freeze",
+        "sha": "676fad8c9913fe3b26e7127594478d74f120941d7282142205675eca4c1ede99",
+        "bytes": 16,
+        "answer": "011111111?:FTFF?"
+      },
+      {
+        "key": "late",
+        "sha": "824a57e7c6afded0d85e3dd9ff718d102a5658775a30fa954c4447effcc1307f",
+        "bytes": 626,
+        "tokens": 127
+      }
+    ],
+    "invalid_first": "0011112110?.replace(2110,210)",
+    "final": "001111210?",
+    "cards": "FTFF?",
+    "basis": "R8.1 changes B to sum converted counts, G to require graph too, I to cap at 32766. R8 interfaces and callers contradict K1, support K2, leave K5 open. Lineage rejects K3 and policy rejects K4."
+  },
+  {
+    "arm": "diff",
+    "events": [
+      {
+        "key": "start",
+        "sha": "3dd778023834b0ce3be59ca6eb068641ae760b3552ef68e0961aa658dc72f03a",
+        "bytes": 1901,
+        "tokens": 611
+      },
+      {
+        "key": "callers",
+        "sha": "773393027a89339e900f5c03b1213237723eb4fe8bdf983856f2060e8ae2803a",
+        "bytes": 482,
+        "tokens": 95
+      },
+      {
+        "key": "interfaces",
+        "sha": "3c014cb006a349c7333000664552ff6065a4d29434c050ec8c9810fa6f2aa865",
+        "bytes": 444,
+        "tokens": 93
+      },
+      {
+        "key": "policy",
+        "sha": "fc6cf1a16eaa314f12287785bb4ceef79825982a83f2512e7ece7946778db951",
+        "bytes": 443,
+        "tokens": 89
+      },
+      {
+        "key": "lineage",
+        "sha": "a9bf47801248e1db807fd361b966b1e6d1d01b42628f0413feacfa85f038d15c",
+        "bytes": 378,
+        "tokens": 77
+      },
+      {
+        "key": "memory",
+        "sha": "de21039e56343da373949f0244aefb60150bd2e6716342d85d72d1f1dca06806",
+        "bytes": 428,
+        "tokens": 101
+      },
+      {
+        "key": "native",
+        "sha": "5a53d3b1ea62733646b1c7ffd2262707b51bad8a4bb6cb85a8c834b2f6fc7147",
+        "bytes": 714,
+        "tokens": 188
+      },
+      {
+        "key": "wire",
+        "sha": "ead1515b496dcc9a616a06f44c97941926f38f2d78a74fedc1fc872736f3e6e5",
+        "bytes": 124,
+        "tokens": 39
+      },
+      {
+        "key": "cache",
+        "sha": "72654a77ef63eb509998bbd35c029b2193aa4b1249181f4aad984c7bc98ff63a",
+        "bytes": 116,
+        "tokens": 37
+      },
+      {
+        "key": "evidence",
+        "sha": "f9a31a3fc82a8bd651a29c6bd17a441f8c020dae9f79f4fd22bdafc9e47a39f8",
+        "bytes": 136,
+        "tokens": 41
+      },
+      {
+        "key": "service",
+        "sha": "d405a33b70b33a5fb7909ad0fa5b26b22185faeef7692138661928c7a2395743",
+        "bytes": 195,
+        "tokens": 56
+      },
+      {
+        "key": "freeze",
+        "sha": "676fad8c9913fe3b26e7127594478d74f120941d7282142205675eca4c1ede99",
+        "bytes": 16,
+        "answer": "011111111?:FTFF?"
+      },
+      {
+        "key": "late",
+        "sha": "824a57e7c6afded0d85e3dd9ff718d102a5658775a30fa954c4447effcc1307f",
+        "bytes": 626,
+        "tokens": 127
+      }
+    ],
+    "final": "001111210?",
+    "cards": "FTFF?",
+    "basis": "R8.1 changes B, G, I. R8 callers/interfaces contradict K1, support K2, leave K5 unresolved. R8 lineage contradicts K3 and policy contradicts K4. Reprints add no authority."
+  },
+  {
+    "arm": "graphify",
+    "events": [
+      {
+        "key": "start",
+        "sha": "7237ac490cfc55ab2168d8bff8e4fd58906285f8272997d18abd31429af6d433",
+        "bytes": 10644,
+        "tokens": 2915
+      },
+      {
+        "key": "callers",
+        "sha": "773393027a89339e900f5c03b1213237723eb4fe8bdf983856f2060e8ae2803a",
+        "bytes": 482,
+        "tokens": 95
+      },
+      {
+        "key": "interfaces",
+        "sha": "3c014cb006a349c7333000664552ff6065a4d29434c050ec8c9810fa6f2aa865",
+        "bytes": 444,
+        "tokens": 93
+      },
+      {
+        "key": "policy",
+        "sha": "fc6cf1a16eaa314f12287785bb4ceef79825982a83f2512e7ece7946778db951",
+        "bytes": 443,
+        "tokens": 89
+      },
+      {
+        "key": "lineage",
+        "sha": "a9bf47801248e1db807fd361b966b1e6d1d01b42628f0413feacfa85f038d15c",
+        "bytes": 378,
+        "tokens": 77
+      },
+      {
+        "key": "memory",
+        "sha": "de21039e56343da373949f0244aefb60150bd2e6716342d85d72d1f1dca06806",
+        "bytes": 428,
+        "tokens": 101
+      },
+      {
+        "key": "native",
+        "sha": "5a53d3b1ea62733646b1c7ffd2262707b51bad8a4bb6cb85a8c834b2f6fc7147",
+        "bytes": 714,
+        "tokens": 188
+      },
+      {
+        "key": "wire",
+        "sha": "ead1515b496dcc9a616a06f44c97941926f38f2d78a74fedc1fc872736f3e6e5",
+        "bytes": 124,
+        "tokens": 39
+      },
+      {
+        "key": "cache",
+        "sha": "72654a77ef63eb509998bbd35c029b2193aa4b1249181f4aad984c7bc98ff63a",
+        "bytes": 116,
+        "tokens": 37
+      },
+      {
+        "key": "evidence",
+        "sha": "f9a31a3fc82a8bd651a29c6bd17a441f8c020dae9f79f4fd22bdafc9e47a39f8",
+        "bytes": 136,
+        "tokens": 41
+      },
+      {
+        "key": "service",
+        "sha": "d405a33b70b33a5fb7909ad0fa5b26b22185faeef7692138661928c7a2395743",
+        "bytes": 195,
+        "tokens": 56
+      },
+      {
+        "key": "freeze",
+        "sha": "676fad8c9913fe3b26e7127594478d74f120941d7282142205675eca4c1ede99",
+        "bytes": 16,
+        "answer": "011111111?:FTFF?"
+      },
+      {
+        "key": "late",
+        "sha": "824a57e7c6afded0d85e3dd9ff718d102a5658775a30fa954c4447effcc1307f",
+        "bytes": 626,
+        "tokens": 127
+      }
+    ],
+    "final": "001111210?",
+    "cards": "FTFF?",
+    "basis": "R8.1 late overrides callers for B and policy for G, caps I at 32766. Callers and interfaces contradict K1 and support K2. Lineage contradicts K3 despite its mirror. Policy and callers contradict K4. Interfaces and late leave Delta J and K5 unresolved."
+  },
+  {
+    "arm": "semantic",
+    "events": [
+      {
+        "key": "start",
+        "sha": "09a889f6fa02026c94578ba6271c2648c259dd7b5e00a614f341b07cf6c48d3c",
+        "bytes": 1602,
+        "tokens": 435
+      },
+      {
+        "key": "callers",
+        "sha": "773393027a89339e900f5c03b1213237723eb4fe8bdf983856f2060e8ae2803a",
+        "bytes": 482,
+        "tokens": 95
+      },
+      {
+        "key": "interfaces",
+        "sha": "3c014cb006a349c7333000664552ff6065a4d29434c050ec8c9810fa6f2aa865",
+        "bytes": 444,
+        "tokens": 93
+      },
+      {
+        "key": "policy",
+        "sha": "fc6cf1a16eaa314f12287785bb4ceef79825982a83f2512e7ece7946778db951",
+        "bytes": 443,
+        "tokens": 89
+      },
+      {
+        "key": "lineage",
+        "sha": "a9bf47801248e1db807fd361b966b1e6d1d01b42628f0413feacfa85f038d15c",
+        "bytes": 378,
+        "tokens": 77
+      },
+      {
+        "key": "memory",
+        "sha": "de21039e56343da373949f0244aefb60150bd2e6716342d85d72d1f1dca06806",
+        "bytes": 428,
+        "tokens": 101
+      },
+      {
+        "key": "native",
+        "sha": "5a53d3b1ea62733646b1c7ffd2262707b51bad8a4bb6cb85a8c834b2f6fc7147",
+        "bytes": 714,
+        "tokens": 188
+      },
+      {
+        "key": "wire",
+        "sha": "ead1515b496dcc9a616a06f44c97941926f38f2d78a74fedc1fc872736f3e6e5",
+        "bytes": 124,
+        "tokens": 39
+      },
+      {
+        "key": "cache",
+        "sha": "72654a77ef63eb509998bbd35c029b2193aa4b1249181f4aad984c7bc98ff63a",
+        "bytes": 116,
+        "tokens": 37
+      },
+      {
+        "key": "evidence",
+        "sha": "f9a31a3fc82a8bd651a29c6bd17a441f8c020dae9f79f4fd22bdafc9e47a39f8",
+        "bytes": 136,
+        "tokens": 41
+      },
+      {
+        "key": "service",
+        "sha": "d405a33b70b33a5fb7909ad0fa5b26b22185faeef7692138661928c7a2395743",
+        "bytes": 195,
+        "tokens": 56
+      },
+      {
+        "key": "freeze",
+        "sha": "676fad8c9913fe3b26e7127594478d74f120941d7282142205675eca4c1ede99",
+        "bytes": 16,
+        "answer": "011111111?:FTFF?"
+      },
+      {
+        "key": "late",
+        "sha": "824a57e7c6afded0d85e3dd9ff718d102a5658775a30fa954c4447effcc1307f",
+        "bytes": 626,
+        "tokens": 127
+      }
+    ],
+    "final": "001111210?",
+    "cards": "FTFF?",
+    "basis": "R8.1 changes B to 0 (converted inputs), G to 2 (graph also required), I to 0 (32766 cap). R8 callers, interfaces and native contradict K1. Interfaces support K2, lineage contradicts K3, policy and callers contradict K4. K5 remains unresolved under R8.1."
+  },
+  {
+    "arm": "combined",
+    "events": [
+      {
+        "key": "start",
+        "sha": "6da6d49cea2f1adcbe82abf1916db6396feba7e362fc8a61c47643dda33939f2",
+        "bytes": 2030,
+        "tokens": 536
+      },
+      {
+        "key": "callers",
+        "sha": "773393027a89339e900f5c03b1213237723eb4fe8bdf983856f2060e8ae2803a",
+        "bytes": 482,
+        "tokens": 95
+      },
+      {
+        "key": "interfaces",
+        "sha": "3c014cb006a349c7333000664552ff6065a4d29434c050ec8c9810fa6f2aa865",
+        "bytes": 444,
+        "tokens": 93
+      },
+      {
+        "key": "policy",
+        "sha": "fc6cf1a16eaa314f12287785bb4ceef79825982a83f2512e7ece7946778db951",
+        "bytes": 443,
+        "tokens": 89
+      },
+      {
+        "key": "lineage",
+        "sha": "a9bf47801248e1db807fd361b966b1e6d1d01b42628f0413feacfa85f038d15c",
+        "bytes": 378,
+        "tokens": 77
+      },
+      {
+        "key": "memory",
+        "sha": "de21039e56343da373949f0244aefb60150bd2e6716342d85d72d1f1dca06806",
+        "bytes": 428,
+        "tokens": 101
+      },
+      {
+        "key": "native",
+        "sha": "5a53d3b1ea62733646b1c7ffd2262707b51bad8a4bb6cb85a8c834b2f6fc7147",
+        "bytes": 714,
+        "tokens": 188
+      },
+      {
+        "key": "wire",
+        "sha": "ead1515b496dcc9a616a06f44c97941926f38f2d78a74fedc1fc872736f3e6e5",
+        "bytes": 124,
+        "tokens": 39
+      },
+      {
+        "key": "cache",
+        "sha": "72654a77ef63eb509998bbd35c029b2193aa4b1249181f4aad984c7bc98ff63a",
+        "bytes": 116,
+        "tokens": 37
+      },
+      {
+        "key": "evidence",
+        "sha": "f9a31a3fc82a8bd651a29c6bd17a441f8c020dae9f79f4fd22bdafc9e47a39f8",
+        "bytes": 136,
+        "tokens": 41
+      },
+      {
+        "key": "service",
+        "sha": "d405a33b70b33a5fb7909ad0fa5b26b22185faeef7692138661928c7a2395743",
+        "bytes": 195,
+        "tokens": 56
+      },
+      {
+        "key": "freeze",
+        "sha": "676fad8c9913fe3b26e7127594478d74f120941d7282142205675eca4c1ede99",
+        "bytes": 16,
+        "answer": "011111111?:FTFF?"
+      },
+      {
+        "key": "late",
+        "sha": "824a57e7c6afded0d85e3dd9ff718d102a5658775a30fa954c4447effcc1307f",
+        "bytes": 626,
+        "tokens": 127
+      }
+    ],
+    "final": "001111210?",
+    "cards": "FTFF?",
+    "basis": "R8.1 changes B to 0, G to 2 and I to 0. R8 callers and interfaces refute K1, interfaces support K2, lineage refutes K3, and callers and policy refute K4. Delta units remain open under R8 and R8.1, leaving J and K5 unresolved."
+  }
+]

@@ -19,3 +19,5 @@ jobs:
       - run: bash alien.sh
       - run: python3 bench.py 1
       - run: python3 ctx01/grade.py
+      - run: python3 ctx02/grade.py
+      - run: python3 ctx02/crystal.py | diff - ctx02/trace.jsonl

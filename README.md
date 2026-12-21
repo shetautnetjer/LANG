@@ -45,3 +45,14 @@ value is unchanged. Solver results must be conclusive before using the kernel.
 
 Reference forks: https://github.com/shetautnetjer/alien and https://github.com/shetautnetjer/rattle.
 Keep pinned upstream revisions for repeatable comparisons. No source copied from the forks here.
+
+## DIFF-01 and CTX-01
+After bash check.sh, compare two .aya files with python3 diff01.py OLD NEW,
+or two Git snapshots with python3 diff01.py BASE HEAD --git-path LANG-01/replay.aya.
+Both revisions are compiled with the same current executable. No code from Git
+is executed. JSON includes source and compiler identities, edited lines, changed
+and retired proof queries, invalid bindings and a witness when available. The exit
+status is zero when the new source passes the fixed Z3 contract. Integer output
+equivalence is separate from representability. A compile error leaves equivalence
+unknown. This does not compare arbitrary C++ commits or certify generated binaries.
+Recompute after changing compiler, domain or inputs. See [CTX-01](CTX-01.md).

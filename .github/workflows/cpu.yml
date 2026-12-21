@@ -18,3 +18,4 @@ jobs:
       - run: bash setup.sh && bash check.sh
       - run: bash alien.sh
       - run: python3 bench.py 1
+      - run: python3 ctx01/grade.py

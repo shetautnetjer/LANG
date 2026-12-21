@@ -1,0 +1,32 @@
+[
+  {
+    "arm": "full",
+    "bytes": 51232,
+    "sha256": "527788925bdfe2e3be1fd53d9028cacb3547f5d5b7c07cc44476beb1ea751ed7",
+    "o200k_base": 16530
+  },
+  {
+    "arm": "diff",
+    "bytes": 3359,
+    "sha256": "cea89de452794b88f9bb704df0dd6410591f1b33c14d61cb9967a9ce774a428c",
+    "o200k_base": 1087
+  },
+  {
+    "arm": "graphify",
+    "bytes": 11755,
+    "sha256": "2347a32c8de6dc7398d586bfa7eec9b7ee9150a3c22ac841c2ffc2d8ac518433",
+    "o200k_base": 3249
+  },
+  {
+    "arm": "semantic",
+    "bytes": 3929,
+    "sha256": "9cec4cbea29fa2b3817731fa25b8bdaaff916f6dddd45cf35f171ab12e8e18c6",
+    "o200k_base": 1154
+  },
+  {
+    "arm": "combined",
+    "bytes": 4224,
+    "sha256": "efb053775dcb4b613bc6378b50ec0fd37f0d7cdc964e4c54102f8112bbbdbd21",
+    "o200k_base": 1212
+  }
+]

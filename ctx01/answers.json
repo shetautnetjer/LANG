@@ -1,0 +1,57 @@
+{
+  "full": {
+    "A": "KEEP",
+    "B": "let signed_count = pick h delta opposite",
+    "C": "let cap = sub b15 b15",
+    "D": "KEEP",
+    "E": "let opposite = sub n p",
+    "F": "let extra = add p n",
+    "G": "KEEP",
+    "H": "return loss",
+    "I": "return loss"
+  },
+  "diff": {
+    "A": "KEEP",
+    "B": "let signed_count = pick h delta opposite",
+    "C": "let cap = sub b15 b15",
+    "D": "KEEP",
+    "E": "let opposite = sub n p",
+    "F": "let extra = add p n",
+    "G": "KEEP",
+    "H": "return loss",
+    "I": "return loss"
+  },
+  "graphify": {
+    "A": "KEEP",
+    "B": "let signed_count = pick h delta opposite",
+    "C": "let cap = add b15 total",
+    "D": "KEEP",
+    "E": "let opposite = sub n p",
+    "F": "let extra = add p n",
+    "G": "KEEP",
+    "H": "return loss",
+    "I": "return loss"
+  },
+  "semantic": {
+    "A": "KEEP",
+    "B": "let signed_count = pick h delta opposite",
+    "C": "let cap = sub b15 b15",
+    "D": "KEEP",
+    "E": "let opposite = sub n p",
+    "F": "let extra = add p n",
+    "G": "KEEP",
+    "H": "return loss",
+    "I": "return loss"
+  },
+  "combined": {
+    "A": "KEEP",
+    "B": "let signed_count = pick h delta opposite",
+    "C": "let cap = sub b15 b15",
+    "D": "KEEP",
+    "E": "let opposite = sub n p",
+    "F": "let extra = add p n",
+    "G": "KEEP",
+    "H": "return loss",
+    "I": "return loss"
+  }
+}

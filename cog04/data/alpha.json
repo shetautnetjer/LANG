@@ -1,0 +1,122 @@
+[
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "q += p * v_prev[to];",
+    "new": "q += p * v_prev[s];"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "std::vector<bool> ready(jobs.size());",
+    "new": "std::vector<bool> ready(jobs.size(), false);"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "out = sum / static_cast<double>(req.operands.size());",
+    "new": "out = sum / (static_cast<double>(req.operands.size()) + 1.0);"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "audit.different.emplace_back(key);",
+    "new": "audit.different.insert(audit.different.begin(), key);"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "std::string out;\n    dump_impl(*this, out, pretty, indent);",
+    "new": "std::string out;\n    out.reserve(256);\n    dump_impl(*this, out, pretty, indent);"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "auto& vec = adj[key.first][key.second];",
+    "new": "auto& vec = adj[key.first][key.second];\n        vec.reserve(list.size());"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "nat_fields[\"memory_mb\"] = typed_double(512.5, \"MB\");",
+    "new": "nat_fields[\"memory_mib\"] = typed_double(512.5, \"MB\");"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "job.score = *score;",
+    "new": "job.score = static_cast<float>(*score);"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "if (key.empty() || now == current.end()) return {};",
+    "new": "if (key.empty()) return {};\n        if (now == current.end()) return {};"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "r[i] -= alpha * q[i];",
+    "new": "r[i] += alpha * q[i];"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "res.value = TypedValue{out, out_unit, 6};",
+    "new": "res.value = TypedValue{out, std::move(out_unit), 6};"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "std::to_chars(buf, buf + sizeof(buf), d, std::chars_format::general);",
+    "new": "std::to_chars(buf, buf + sizeof(buf), d, std::chars_format::general, 6);"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "retained.emplace_back(id);",
+    "new": "retained.insert(retained.begin(), id);"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "for (double x : v) {\n        if (!std::isfinite(x)) return false;\n    }\n    return true;",
+    "new": "return std::all_of(v.begin(), v.end(), [](double x) { return std::isfinite(x); });"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "ReadAudit audit{true,{}};",
+    "new": "ReadAudit audit{true,{}};\n    audit.different.reserve(reads->as_object()->size());"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "settled_fields[\"committed_rows\"] = typed_int(100, \"rows\");",
+    "new": "settled_fields[\"committed_rows\"] = typed_int(101, \"rows\");"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "job.cost > budget",
+    "new": "job.cost >= budget"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "psum += t.prob;",
+    "new": "psum = std::max(psum, t.prob);"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "const std::string& expected_unit = req.operands.front().unit;",
+    "new": "const auto& expected_unit = req.operands.front().unit;"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "((code - 0xD800u) << 10)",
+    "new": "((code - 0xD800u) << 8)"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "if (old != now->second) audit.different.emplace_back(key);",
+    "new": "if (old != now->second) audit.different.emplace_back(now->second.dump());"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "auto& queue = parsed.order;",
+    "new": "auto& queue = parsed.order;\n    queue.reserve(jobs.size());"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "for (const auto& spec : list_scenarios()) {",
+    "new": "const auto scenarios = list_scenarios();\n    out.reserve(scenarios.size());\n    for (const auto& spec : scenarios) {"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "g[j] += row[j] * ri;",
+    "new": "g[j] = row[j] * ri;"
+  }
+]

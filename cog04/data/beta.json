@@ -1,0 +1,122 @@
+[
+  {
+    "file": "src/work_plan.cpp",
+    "old": "job.cost > budget",
+    "new": "job.cost >= budget"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "!reads || !reads->as_object()",
+    "new": "!reads || !reads->is_object()"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "if (psum > 1.0 + 1e-9)",
+    "new": "if (psum >= 1.0)"
+  },
+  {
+    "file": "src/adi_cog_cli.cpp",
+    "old": "adi::JsonValue(std::move(env)).dump(false)",
+    "new": "adi::JsonValue(std::move(env)).dump()"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "if (deps->empty()) queue.push_back(i);",
+    "new": "if (jobs[i].pending == 0) queue.push_back(i);"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "audit.different.emplace_back(key);",
+    "new": "audit.different.insert(audit.different.begin(), key);"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "nat_fields[\"memory_mb\"] = typed_double(512.5, \"MB\");",
+    "new": "nat_fields[\"memory_mib\"] = typed_double(512.5, \"MiB\");"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "job.score * jobs[best->second].cost > jobs[best->second].score * job.cost",
+    "new": "job.score * jobs[best->second].cost >= jobs[best->second].score * job.cost"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "for (double x : v) {\n        if (!std::isfinite(x)) return false;\n    }\n    return true;",
+    "new": "return std::all_of(v.begin(), v.end(), [](double x) { return std::isfinite(x); });"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "ReadAudit audit{true,{}};",
+    "new": "ReadAudit audit{!reads->as_object()->empty(),{}};"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "if (job.cost < 1 ||",
+    "new": "if (job.cost <= 0 ||"
+  },
+  {
+    "file": "src/adi_cog_cli.cpp",
+    "old": "std::string view = \"native\";",
+    "new": "std::string view = \"surface\";"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "out.push_back(std::move(*res));",
+    "new": "out.emplace_back(std::move(*res));"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "job.score = *score;",
+    "new": "job.score = std::round(*score * 100.0) / 100.0;"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "if (key.empty() || now == current.end()) return {};",
+    "new": "if (now == current.cend() || key.empty()) return {};"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "const double alpha = rr / pq;",
+    "new": "const double alpha = pq / rr;"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "if (selected.empty()) return decision(\"deferred\");",
+    "new": "if (selected.empty()) return decision(\"blocked\");"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "for (const auto& [key, old] : *reads->as_object()) {",
+    "new": "if (reads->as_object()->size() != current.size()) return {};\n    for (const auto& [key, old] : *reads->as_object()) {"
+  },
+  {
+    "file": "src/adi_cog_cli.cpp",
+    "old": "if (view != \"native\" && view != \"surface\")",
+    "new": "if (!(view == \"surface\" || view == \"native\"))"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "parsed.workers > 64",
+    "new": "parsed.workers >= 65"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "settled_fields[\"committed_rows\"] = typed_int(100, \"rows\");",
+    "new": "settled_fields[\"committed_rows\"] = typed_int(99, \"rows\");"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "if (old != now->second) audit.different.emplace_back(key);",
+    "new": "if (old != now->second) audit.different.emplace_back(JsonValue(key).dump());"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "v_cur[s] = best_q;",
+    "new": "v_cur[s] = std::round(best_q);"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "selected.size() < static_cast<std::size_t>(workers)",
+    "new": "selected.size() + 1 < static_cast<std::size_t>(workers)"
+  }
+]

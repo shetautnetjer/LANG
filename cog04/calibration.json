@@ -1,0 +1,97 @@
+{
+  "link": {
+    "history": {
+      "brier": 0.016493514185979375,
+      "false_negative": 0,
+      "false_positive": 0
+    },
+    "boros": {
+      "brier": 0.060750744132952075,
+      "false_negative": 0,
+      "false_positive": 2
+    },
+    "bounded": {
+      "brier": 0.06524114690523805,
+      "false_negative": 0,
+      "false_positive": 2
+    },
+    "shared": {
+      "brier": 0.22772863016194195,
+      "false_negative": 5,
+      "false_positive": 6
+    },
+    "context": {
+      "brier": 0.016337479934824026,
+      "false_negative": 0,
+      "false_positive": 0
+    }
+  },
+  "test": {
+    "history": {
+      "brier": 0.030388335904277173,
+      "false_negative": 5,
+      "false_positive": 1,
+      "failing": 4,
+      "first_hits": 3,
+      "mean_checks_to_failure": 1.5,
+      "passing_before_failure": 2
+    },
+    "boros": {
+      "brier": 0.039438443175218565,
+      "false_negative": 5,
+      "false_positive": 0,
+      "failing": 4,
+      "first_hits": 1,
+      "mean_checks_to_failure": 2.0,
+      "passing_before_failure": 4
+    },
+    "bounded": {
+      "brier": 0.03910228242506378,
+      "false_negative": 5,
+      "false_positive": 0,
+      "failing": 4,
+      "first_hits": 1,
+      "mean_checks_to_failure": 2.0,
+      "passing_before_failure": 4
+    },
+    "shared": {
+      "brier": 0.0507297768458828,
+      "false_negative": 6,
+      "false_positive": 0,
+      "failing": 4,
+      "first_hits": 1,
+      "mean_checks_to_failure": 2.75,
+      "passing_before_failure": 7
+    },
+    "context": {
+      "brier": 0.03055583120885079,
+      "false_negative": 3,
+      "false_positive": 1,
+      "failing": 4,
+      "first_hits": 3,
+      "mean_checks_to_failure": 1.5,
+      "passing_before_failure": 2
+    },
+    "static": {
+      "step": 0,
+      "failing": 4,
+      "first_hits": 1,
+      "mean_checks_to_failure": 3.0,
+      "passing_before_failure": 8
+    },
+    "proxy_last": {
+      "step": 8,
+      "failing": 4,
+      "first_hits": 3,
+      "mean_checks_to_failure": 1.25,
+      "passing_before_failure": 1
+    },
+    "proxy_checked": {
+      "step": 5,
+      "failing": 4,
+      "first_hits": 3,
+      "mean_checks_to_failure": 1.25,
+      "passing_before_failure": 1
+    }
+  }
+}

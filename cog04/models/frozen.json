@@ -1,0 +1,246 @@
+{
+  "decisions": {
+    "link": {
+      "monitor": {
+        "builds": 13,
+        "margin": 0.005,
+        "may_skip_tests": false,
+        "metrics": {
+          "baseline": {
+            "brier": 0.0706889356303419,
+            "loss": 0.0706889356303419,
+            "positive_builds": 13
+          },
+          "v1": {
+            "brier": 0.13374953927375083,
+            "loss": 0.13374953927375083,
+            "positive_builds": 13
+          }
+        },
+        "receipt": "941667bc64a36f5f12a5da8b6185fb055c499d2f3d7d4cee4618a192e59a1a5b",
+        "route": "baseline",
+        "status": "retrain",
+        "sufficient": true
+      },
+      "screen": {
+        "builds": 8,
+        "margin": 0.005,
+        "may_skip_tests": false,
+        "metrics": {
+          "baseline": {
+            "brier": 0.03520033094618055,
+            "loss": 0.03520033094618055,
+            "positive_builds": 8
+          },
+          "v1": {
+            "brier": 0.11386138734482543,
+            "loss": 0.11386138734482543,
+            "positive_builds": 8
+          }
+        },
+        "receipt": "5f16f9b200f734614642066c6d5143afec32ca47cc0b37c347a0fcad3c37f187",
+        "route": "baseline",
+        "status": "retrain",
+        "sufficient": true
+      },
+      "select": {
+        "builds": 8,
+        "margin": 0.005,
+        "may_skip_tests": false,
+        "metrics": {
+          "baseline": {
+            "brier": 0.016493514185979375,
+            "loss": 0.016493514185979375,
+            "positive_builds": 8
+          },
+          "v1": {
+            "brier": 0.1347339573821499,
+            "loss": 0.1347339573821499,
+            "positive_builds": 8
+          },
+          "v2": {
+            "brier": 0.06075074413295206,
+            "loss": 0.06075074413295206,
+            "positive_builds": 8
+          }
+        },
+        "receipt": "6ce6e90ba82b0dac52e59730bf16366495234affa37904b4a2b47f77c255f98b",
+        "route": "baseline",
+        "status": "retire",
+        "sufficient": true
+      }
+    },
+    "test": {
+      "monitor": {
+        "builds": 13,
+        "margin": 0.005,
+        "may_skip_tests": false,
+        "metrics": {
+          "baseline": {
+            "brier": 0.03098869301994301,
+            "first_hits": 4,
+            "loss": 0.03098869301994301,
+            "mean_fraction_before_failure": 0,
+            "positive_builds": 4
+          },
+          "v1": {
+            "brier": 0.03791787826329109,
+            "first_hits": 3,
+            "loss": 0.042382163977576805,
+            "mean_fraction_before_failure": 0.017857142857142856,
+            "positive_builds": 4
+          }
+        },
+        "receipt": "5bbdc3e211cc6c4c379bb4a065efc751e9741f25948e83bec57c1571671b1649",
+        "route": "baseline",
+        "status": "retrain",
+        "sufficient": true
+      },
+      "screen": {
+        "builds": 8,
+        "margin": 0.005,
+        "may_skip_tests": false,
+        "metrics": {
+          "baseline": {
+            "brier": 0.05604304108796296,
+            "first_hits": 5,
+            "loss": 0.05604304108796296,
+            "mean_fraction_before_failure": 0,
+            "positive_builds": 5
+          },
+          "v1": {
+            "brier": 0.05154115254121085,
+            "first_hits": 4,
+            "loss": 0.05511258111263942,
+            "mean_fraction_before_failure": 0.014285714285714285,
+            "positive_builds": 5
+          }
+        },
+        "receipt": "c7035cf4d819d273057df13dab255192ab9588a776e444be942fd92e561e6f56",
+        "route": "baseline",
+        "status": "retrain",
+        "sufficient": true
+      },
+      "select": {
+        "builds": 8,
+        "margin": 0.005,
+        "may_skip_tests": false,
+        "metrics": {
+          "baseline": {
+            "brier": 0.030388335904277183,
+            "first_hits": 3,
+            "loss": 0.03931690733284861,
+            "mean_fraction_before_failure": 0.03571428571428571,
+            "positive_builds": 4
+          },
+          "v1": {
+            "brier": 0.03940944217296648,
+            "first_hits": 1,
+            "loss": 0.05280229931582362,
+            "mean_fraction_before_failure": 0.05357142857142857,
+            "positive_builds": 4
+          },
+          "v2": {
+            "brier": 0.03943844317521856,
+            "first_hits": 1,
+            "loss": 0.057295586032361415,
+            "mean_fraction_before_failure": 0.07142857142857142,
+            "positive_builds": 4
+          }
+        },
+        "receipt": "712261e37f683cab7542f9638e13ff78b5839dc444490476734e29dcee414a5c",
+        "route": "baseline",
+        "status": "retire",
+        "sufficient": true
+      }
+    }
+  },
+  "models": {
+    "v1": {
+      "link": {
+        "builds": 16,
+        "examples_sha256": "f38aaf93a2353b1e9347ce276f9802229be880c787e8cadf99489260216c6ccf",
+        "purpose": "requested",
+        "replay": "portable Python",
+        "rows": 64,
+        "sha256": "5f1ae889e601c27896808fbf1cca3e9344fd0b726c9674e084b44694a822e7b8",
+        "shape": [
+          33,
+          12,
+          1
+        ],
+        "task": "link",
+        "version": "v1"
+      },
+      "test": {
+        "builds": 16,
+        "examples_sha256": "b41967d344663d86c9e94f605971e97a050e3e0d02aff80d76cf376f0222c0d7",
+        "purpose": "requested",
+        "replay": "portable Python",
+        "rows": 240,
+        "sha256": "bbba973a6da89c6b7e84dc892690078dca19aa4371fba718a5cc85a76cf318b1",
+        "shape": [
+          33,
+          12,
+          1
+        ],
+        "task": "test",
+        "version": "v1"
+      }
+    },
+    "v2": {
+      "link": {
+        "builds": 37,
+        "examples_sha256": "3ee9990102840145d12dcd2529776e21adb9e2a25098641d5d4b4ffe3fa7e3de",
+        "purpose": "requested",
+        "replay": "portable Python",
+        "rows": 148,
+        "sha256": "cc9526e8663feb9dfe060f10bf003c9bfb5a5d850bf46c3d1c963569989ff845",
+        "shape": [
+          33,
+          12,
+          1
+        ],
+        "task": "link",
+        "version": "v2"
+      },
+      "test": {
+        "builds": 37,
+        "examples_sha256": "1aedb6d70664aec45c9a0405c81fa6b2b80a95c6591160d42eb60264a2d9ab7c",
+        "purpose": "requested",
+        "replay": "portable Python",
+        "rows": 555,
+        "sha256": "ee6de17ad19edbade77193c9d7c7388d38c3ab8323368fec78c6665fd8bf96b1",
+        "shape": [
+          33,
+          12,
+          1
+        ],
+        "task": "test",
+        "version": "v2"
+      }
+    }
+  },
+  "scores": "920140b224dd6ebc205c6990b8296cffb73f49ec396a06545bf017a6bc8d4ac9",
+  "signature": "44e0201e7ca889a52ab69f1bfd3192aa7cb35e8e6aac57cc5369d92ce921a0ab",
+  "sizes": [
+    16,
+    8,
+    13,
+    8
+  ],
+  "skipped": [
+    [
+      "beta01",
+      "alpha17"
+    ],
+    [
+      "beta06",
+      "alpha04"
+    ],
+    [
+      "beta09",
+      "alpha14"
+    ]
+  ]
+}

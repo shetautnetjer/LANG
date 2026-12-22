@@ -1,0 +1,20 @@
+{
+  "missing": true,
+  "tickets": [
+    {
+      "role": "builder",
+      "contract": "25c9838b539dff423380dc450e7b26637270d5da0dfb2c863a96abf1d22f8956",
+      "ops": [
+        "HYPOTHESIS_BRANCH"
+      ]
+    },
+    {
+      "role": "verifier",
+      "contract": "25c9838b539dff423380dc450e7b26637270d5da0dfb2c863a96abf1d22f8956",
+      "ops": [
+        "HYPOTHESIS_BRANCH"
+      ]
+    }
+  ],
+  "plan": null
+}

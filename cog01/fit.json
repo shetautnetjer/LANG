@@ -1,0 +1,30 @@
+{
+  "format": "BOROS-PROJECT-1",
+  "files": {
+    "recipe.json": "fab903a8696d1c733f4269594650e3bca3d8b19811d32ea308946727d441e4cb",
+    "transform.json": "b17db3930109ec3ef736799b435d9e4c158176646b9a44133080b42676b4ae95",
+    "train.py": "9853401f25abe52aae12a06f1e625e47e382f3122d4b8fab459da6ac28b828f5",
+    "model.bnet": "2e0ecd7ffc9cf142b53fb49e01185e884b225a8cdb3d15ab4be3f05f8221a545",
+    "boros.pyz": "1b10513fc9e3faf3261620d434185ad1ba5419ba60a21ed09b6935c394afa1a9"
+  },
+  "data_sha256": "730c9e3f5fcce4c1e06d74072a082ba5cbbfce53dc4ebede5b0bf723b9c8d958",
+  "split": "group",
+  "train_rows": 2080,
+  "test_rows": 528,
+  "widths": [
+    10,
+    12,
+    1
+  ],
+  "epochs": 20,
+  "updates": 1300,
+  "warnings": [],
+  "metric": "root mean squared error",
+  "score": 0.31677426868909997,
+  "baseline": "training mean",
+  "baseline_score": 0.49138504035994657,
+  "beats_baseline": true,
+  "report_sha256": "2ba45bfb01d18704c792a01db12dbf0e2a64031dc8c1c260265958ef75c4d9b2",
+  "engine": "portable",
+  "replay": "Python matched, Rattle replay pending"
+}

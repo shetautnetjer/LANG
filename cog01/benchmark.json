@@ -1,0 +1,80 @@
+{
+  "compared": 1400,
+  "max_error": 0.0,
+  "summary": {
+    "named": {
+      "id": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 6,
+        "checks_to_first_or_exhaustion": 560,
+        "all_pairs": 700
+      },
+      "votes": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 27,
+        "checks_to_first_or_exhaustion": 539,
+        "all_pairs": 700
+      },
+      "reads": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 35,
+        "checks_to_first_or_exhaustion": 531,
+        "all_pairs": 700
+      },
+      "rule": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 67,
+        "checks_to_first_or_exhaustion": 499,
+        "all_pairs": 700
+      },
+      "boros": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 63,
+        "checks_to_first_or_exhaustion": 503,
+        "all_pairs": 700
+      }
+    },
+    "masked": {
+      "id": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 6,
+        "checks_to_first_or_exhaustion": 560,
+        "all_pairs": 700
+      },
+      "votes": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 60,
+        "checks_to_first_or_exhaustion": 506,
+        "all_pairs": 700
+      },
+      "reads": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 35,
+        "checks_to_first_or_exhaustion": 531,
+        "all_pairs": 700
+      },
+      "rule": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 67,
+        "checks_to_first_or_exhaustion": 499,
+        "all_pairs": 700
+      },
+      "boros": {
+        "boards": 175,
+        "affected": 67,
+        "first_hit": 65,
+        "checks_to_first_or_exhaustion": 501,
+        "all_pairs": 700
+      }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"goal":"release-check","revision":"b2","first":{"status":"dispatch","selected":["audio","render"]},"simulated_passes":["audio","render"],"spent":4,"remaining_budget":0,"next":{"status":"deferred","selected":[]},"pending":["credits","verify"],"achieved":false}

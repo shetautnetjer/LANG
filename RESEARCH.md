@@ -16,3 +16,7 @@ These are research prototypes on a review branch. Each report states what ran, a
 ## Discovering dependencies
 
 [LANG-17](lang17/README.md) compares six independent agents, observed reads and Boros on reopening decisions. [ADE-08](ade08/README.md) shows why the record of a claim's dependencies must change when execution takes a new path.
+
+## Cognitive harness
+
+[COG-01](cog01/README.md) adds a C++ work planner, compares an optional Boros ranker with simple rules, and replays the candidate’s own checks after a restart.

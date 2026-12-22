@@ -1,0 +1,7 @@
+{
+  "unchanged": "complete",
+  "missing": "missing prerequisite evidence",
+  "damaged": "Invalid evidence record",
+  "failed": "conflict",
+  "stale": "paused"
+}

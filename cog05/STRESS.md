@@ -1,0 +1,3 @@
+# Secondary test · dependency depth
+
+After seeing identical primary decisions from Boros and the exact rule, challenge the frozen controller with 24 new pairs. A release requires A and C plus several other checks. C needs B. B needs A on one graph and unrelated D on the other. The gate names C and the other checks. All ten features of the current learner match within a pair. The correct need for a repair changes, so the model cannot select the exact branches on both. This is a designed feature collision, not a prevalence estimate. Any delayed necessary work must still run to completion. Measure the gap, using the same policy and hardware. Keep these results separate. Do not retrain or tune on them.

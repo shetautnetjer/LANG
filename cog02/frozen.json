@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "challenge.json": "e60774d3eb127a00bfd546f84af390b9d42a05799b97676eb25b36a027fd566f",
+    "oracle.py": "8005ebe4d2f232fb43a3e9b8bba3557f3754de24dc520aa31f7a02e646784e2c",
+    "contract.md": "753497d330e95ae894d8142565c51ffb1d2cde0361676ddcdb531980a382bff6",
+    "PLAN.md": "f2dbd67e9d5746cddf0e82afb06b516f9d9e92c453fa788ccdb37f59fc7cdf6f",
+    "discovery.json": "56b566d5b59fef3ea4ab6449690e57591c339471af30e8f6fb8a1e0e311a7429",
+    "../cog01/CONTRACT.md": "25c9838b539dff423380dc450e7b26637270d5da0dfb2c863a96abf1d22f8956",
+    "../cog01/audit.py": "92017c788110ccf374628736a3e15be2aed8c6d441cfaa9d947818edee6db006",
+    "../cog01/reuse.py": "82825db724c95f1c72984a2b3f383f147070af3918b03083e16b053820d48265",
+    "../cog01/benchmark.py": "77e5f457cbd98122941856dd220bbf41b320af5850320a7efd2f22a816dd1c4b",
+    "../cog01/parity.json": "130e1c99cac2d0b40b3801cd46498e749654d9ec1141ff7acfc6e8206dd7b8ca",
+    "../cog01/fit.json": "22ed19969dc5abbbc71aff4435aeb88168b40c6a62d0630c55ccce8b656b3d11",
+    "../cog01/train.py": "59fd611d148e36f52bb012cf07f47990c8a7f6dab99063a5ddec539da343445e",
+    "../cog01/audit.json": "7f9d0ce7d0ea5388a77689e33f369ba262529e003dd8ddaaa8991f860a39f383",
+    "../cog01/reuse.json": "46ca8e38e0f516e3b97224b05c743861173d2e178160b42936c4649a85e0db3f",
+    "../cog01/benchmark.json": "cf70160a59f151bc5cacf5de4889c52e9a8c917a0012ae9fe49e5177f88b33c0",
+    "../lang17/decisions.jsonl.gz.b64": "cdf8961f6b60b5d36cfb3a70c797c54306a844e058ccbb4e9fffc6a61910fbca",
+    "../lang17/masked/decisions.jsonl.gz.b64": "2f3f3d23cc0e1262b55d5bb9890e2535b8f48f372ca8908dc74b79f28d33df25"
+  },
+  "cases_sha256": "e097caf22f364121d4062213bc5c17ed65504a9a0fb117e987d5f8dd81af4883",
+  "base_source_sha256": "b516ad12cd3c363ec7f3c2fe1e28eac60ac92f92368b1e7671cd6c2914fac860",
+  "judge_cpp_sha256": "f36852b61db645be56ee35ecc0ef0f7429b93513e085856ef98095905620ad57"
+}

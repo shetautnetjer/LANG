@@ -1,0 +1,23 @@
+{
+  "cases_sha256": "64a90acfb8101a6aae5ad67db324134c1207ded5e97ddabe0ff5cc5af4ae86cc",
+  "checked": 455,
+  "differences": {
+    "retained": 279,
+    "selected": 222,
+    "status": 176
+  },
+  "failed": 361,
+  "false_complete": 0,
+  "selected": [],
+  "status": "reject",
+  "output_sha256": "7e309cc01049cf6b806d28c512b8a8b7c7892946a6d711a4583b236f3bd906ee",
+  "status_counts": {
+    "complete": 28,
+    "dispatch": 139,
+    "conflict": 106,
+    "deferred": 31,
+    "invalid": 151
+  },
+  "redundant_selections": 259,
+  "wrong_retentions": 0
+}

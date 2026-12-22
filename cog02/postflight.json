@@ -1,0 +1,105 @@
+{
+  "native": 5,
+  "retained": "east",
+  "source_sha256": "1d8ecd79380e5d1901e57220c565cba6d7cc98f236bf8cbaa22d4351e152d064",
+  "challenge": {
+    "cases_sha256": "389413c238352431fb069f47baebf115d6c698e3ecccb332ec4f68d0d90610ec",
+    "checked": 8,
+    "differences": {},
+    "failed": 0,
+    "false_complete": 0,
+    "mismatches": {},
+    "selected": [],
+    "status": "pass",
+    "output_sha256": "33733477aca629c35e90a2faaae922daba096168346493051db02a3e9d877209",
+    "status_counts": {
+      "complete": 1,
+      "dispatch": 4,
+      "conflict": 2,
+      "deferred": 1
+    },
+    "redundant_selections": 0,
+    "wrong_retentions": 0
+  },
+  "unseen": {
+    "cases_sha256": "64a90acfb8101a6aae5ad67db324134c1207ded5e97ddabe0ff5cc5af4ae86cc",
+    "checked": 455,
+    "differences": {},
+    "failed": 0,
+    "false_complete": 0,
+    "mismatches": {},
+    "selected": [],
+    "status": "pass",
+    "output_sha256": "490c79b176b5eb3a49531ff37b418b34e5830b746330e66a098fbe73fa813bb6",
+    "status_counts": {
+      "complete": 28,
+      "dispatch": 139,
+      "conflict": 106,
+      "deferred": 31,
+      "invalid": 151
+    },
+    "redundant_selections": 0,
+    "wrong_retentions": 0
+  },
+  "transfer": {
+    "cases_sha256": "37e49416accdda4da194f7f4881cf7d80a0768c7b91668e4d3145496b4fc9f8c",
+    "checked": 5,
+    "differences": {},
+    "failed": 0,
+    "false_complete": 0,
+    "mismatches": {},
+    "selected": [],
+    "status": "pass",
+    "output_sha256": "a45ba24b29d959699dcd08bacbcee0e50e47ad15c2eaed130ef567ec81b6a0d8",
+    "status_counts": {
+      "dispatch": 3,
+      "conflict": 1,
+      "invalid": 1
+    },
+    "redundant_selections": 0,
+    "wrong_retentions": 0
+  },
+  "legacy_digests": {
+    "audit": "ccf5c0fe685df716a8795c81496a5ee41f695f3e09bd11c7778264e2b5e43985",
+    "reuse": "4d0e9ac6bc7ff3aa768784f82c96e07ea5f7b6787bf277417494056dd7b9aac8",
+    "benchmark": "8ae62fce25b07bc66aeb0ea5fe487303dc9658d544b87b4cbcf382065ae52fe0"
+  },
+  "stale_manifest_control": {
+    "missing_changes": [
+      "shipping"
+    ],
+    "stale_plan": {
+      "retained": [
+        "budget",
+        "covers",
+        "delivery",
+        "envelopes",
+        "ink",
+        "invoice",
+        "packaging",
+        "paper",
+        "press",
+        "shipping",
+        "text"
+      ],
+      "selected": [],
+      "status": "complete"
+    },
+    "recomputed_plan": {
+      "retained": [
+        "covers",
+        "envelopes",
+        "ink",
+        "packaging",
+        "paper",
+        "press",
+        "text"
+      ],
+      "selected": [
+        "shipping"
+      ],
+      "status": "dispatch"
+    },
+    "stale_accepted_by_driver": false
+  }
+}

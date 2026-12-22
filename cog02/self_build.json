@@ -1,0 +1,121 @@
+{
+  "before": {
+    "status": "conflict",
+    "waves": [
+      [
+        "json",
+        "math_faculties",
+        "operators",
+        "sha256"
+      ],
+      [
+        "sim_env",
+        "test_adi_cog",
+        "test_work_history",
+        "work_plan"
+      ],
+      [
+        "link-test_adi_cog",
+        "link-test_work_history"
+      ],
+      [
+        "run-test_adi_cog",
+        "run-test_work_history"
+      ]
+    ],
+    "retained": [],
+    "failed": [
+      "run-test_work_history"
+    ],
+    "jobs": 12,
+    "compiles": 8,
+    "binaries": {
+      "test_adi_cog": "95988ed34ae8f0df6d1d34c0342da863286be3e35bab0f96ca78e604eeba8f90",
+      "test_work_history": "143afbbefbdb354715dda21103e0cafc7a978171b8c264083cdbf2be0b9b36cb"
+    },
+    "tests": {
+      "test_adi_cog": "f2fca260eb49398889785f41993198b0245fc018e103d41ca2e23fbef9d85cc4",
+      "test_work_history": "315dbc62e2345a6dd32bc7d7ef4cf153ec73573660c25e59995416fc91afa56f"
+    },
+    "cpu_s": 19.1429,
+    "wall_s": 6.9825
+  },
+  "incremental": {
+    "status": "complete",
+    "waves": [
+      [
+        "work_plan"
+      ],
+      [
+        "link-test_adi_cog",
+        "link-test_work_history"
+      ],
+      [
+        "run-test_adi_cog",
+        "run-test_work_history"
+      ]
+    ],
+    "retained": [
+      "json",
+      "math_faculties",
+      "operators",
+      "sha256",
+      "sim_env",
+      "test_adi_cog",
+      "test_work_history"
+    ],
+    "failed": [],
+    "jobs": 5,
+    "compiles": 1,
+    "binaries": {
+      "test_adi_cog": "7fadf2a2bc4a756cf1f3d187345f456db996212d37adf3c835fa9cbbae38aace",
+      "test_work_history": "b13dd075be6ceeb23a9af61ca3d17899375b964d9b18ee4002ec4c623eea82fa"
+    },
+    "tests": {
+      "test_adi_cog": "f2fca260eb49398889785f41993198b0245fc018e103d41ca2e23fbef9d85cc4",
+      "test_work_history": "8f0c6588edb6905aaf39fd31c339fa8adfdd3503a96f976ca09a2450d7cccc5c"
+    },
+    "cpu_s": 2.2497,
+    "wall_s": 2.1041
+  },
+  "clean": {
+    "status": "complete",
+    "waves": [
+      [
+        "json",
+        "math_faculties",
+        "operators",
+        "sha256"
+      ],
+      [
+        "sim_env",
+        "test_adi_cog",
+        "test_work_history",
+        "work_plan"
+      ],
+      [
+        "link-test_adi_cog",
+        "link-test_work_history"
+      ],
+      [
+        "run-test_adi_cog",
+        "run-test_work_history"
+      ]
+    ],
+    "retained": [],
+    "failed": [],
+    "jobs": 12,
+    "compiles": 8,
+    "binaries": {
+      "test_adi_cog": "7fadf2a2bc4a756cf1f3d187345f456db996212d37adf3c835fa9cbbae38aace",
+      "test_work_history": "b13dd075be6ceeb23a9af61ca3d17899375b964d9b18ee4002ec4c623eea82fa"
+    },
+    "tests": {
+      "test_adi_cog": "f2fca260eb49398889785f41993198b0245fc018e103d41ca2e23fbef9d85cc4",
+      "test_work_history": "8f0c6588edb6905aaf39fd31c339fa8adfdd3503a96f976ca09a2450d7cccc5c"
+    },
+    "cpu_s": 16.2135,
+    "wall_s": 6.457
+  },
+  "identical": true
+}

@@ -1,0 +1,223 @@
+{
+  "initial": {
+    "rate_cents": 165,
+    "jobs": 11,
+    "waves": 6,
+    "dispatches": [
+      [
+        "covers",
+        "envelopes",
+        "ink"
+      ],
+      [
+        "packaging",
+        "shipping",
+        "text"
+      ],
+      [
+        "delivery",
+        "paper"
+      ],
+      [
+        "press"
+      ],
+      [
+        "invoice"
+      ],
+      [
+        "budget"
+      ]
+    ],
+    "retained": [],
+    "status": "complete",
+    "values": {
+      "covers": 768,
+      "envelopes": 384,
+      "ink": 1536,
+      "packaging": 576,
+      "shipping": 495,
+      "text": 1152,
+      "delivery": 1071,
+      "paper": 1920,
+      "press": 3456,
+      "invoice": 4527,
+      "budget": true
+    },
+    "evidence": {
+      "covers": "sha256:08cf2471ab3829197c2d1a44f92b1e0bd1de48a735fa5c7ec5a80374d253b0de",
+      "text": "sha256:efad0dc304bacb22e76157204679c4e6e8ff91584e73fe28b263a72d804c024e",
+      "ink": "sha256:52913aa2b6c709d06b8d98b8163cced5e410d8ee1ffc045e209af0248182418b",
+      "paper": "sha256:79f2d289be1e5ca11b26b24641037a4d6a61ebab9e78b04dfe60a37e1947793c",
+      "press": "sha256:d4877c86662e901b7fd842db0133551bf78bb8ad0f55ca5d726a24c65abeb897",
+      "envelopes": "sha256:a3e3ab13192e649fdbcfca94e24f8daf74303c9c4998ffb308b18043acda22b4",
+      "packaging": "sha256:46a0af0e8da8da1aef99f15a8adef6984c32517291fe0ba2730ae86d12c85860",
+      "shipping": "sha256:d4e91e09aa1a53a69b09379e76d0bed1e733d5eb0df0c81582c7385ae02db4e1",
+      "delivery": "sha256:78012501e2f6c9bcc3be0ccc3b443f68d7f44ec249644da00670ee28a01ae08f",
+      "invoice": "sha256:f2627d595e51e7f377c69685fb3c7d143693f918aa9b37a9e44adc24a8c38478",
+      "budget": "sha256:fa05106da81391339cea329bd306e78675aee828df7675b03a753d5577cbea7f"
+    }
+  },
+  "cold": {
+    "rate_cents": 225,
+    "jobs": 11,
+    "waves": 6,
+    "dispatches": [
+      [
+        "covers",
+        "envelopes",
+        "ink"
+      ],
+      [
+        "packaging",
+        "shipping",
+        "text"
+      ],
+      [
+        "delivery",
+        "paper"
+      ],
+      [
+        "press"
+      ],
+      [
+        "invoice"
+      ],
+      [
+        "budget"
+      ]
+    ],
+    "retained": [],
+    "status": "complete",
+    "values": {
+      "covers": 768,
+      "envelopes": 384,
+      "ink": 1536,
+      "packaging": 576,
+      "shipping": 675,
+      "text": 1152,
+      "delivery": 1251,
+      "paper": 1920,
+      "press": 3456,
+      "invoice": 4707,
+      "budget": true
+    },
+    "evidence": {
+      "covers": "sha256:9dbe3093eee8d4e4ab32e4a05f09c536c809680b464da11e3d2e5444d68874a2",
+      "text": "sha256:6d8415050aaa8df0165304fa285f1e9a3ade410f1006964ba3c3d49bc0bcc558",
+      "ink": "sha256:b5f6fa9ff04ebf04350fbf04ad07375670c028b29ee513b5c7c35ce08ce136d5",
+      "paper": "sha256:637969960a8e3775c78dceb4984a19c205c39ee2795efb90b9db4060d0f2f616",
+      "press": "sha256:d8f468c5eef5e9e398ee9dbab51e79ef64e5ff3b2780f05bbb0e2d43ec378f57",
+      "envelopes": "sha256:1483e3a6c3422a6ab63dce3dc09087821aa9adf1c4368fd3c9df3112aebee966",
+      "packaging": "sha256:bc07b36c0f24a7030160b23c4b612d2edfea4278cba22eb88d52aceb1b80b4f1",
+      "shipping": "sha256:a0a6f7010b96195553c431914d5a3ce15bf07be5ee64e6924fdeb06022367090",
+      "delivery": "sha256:9b6404228b8cd080a5229cad635feb081662b97b02a620d5f76ef69637184753",
+      "invoice": "sha256:5dbcd429d2783284080087f62cd45bf20ae5e0b62be3f92c7c6f03384f63a4bf",
+      "budget": "sha256:a7e4cd43ac943fabc8bf5821c00509d7651218c5a85c74d26ca6afa6c4a7e70d"
+    }
+  },
+  "reuse": {
+    "rate_cents": 225,
+    "jobs": 4,
+    "waves": 4,
+    "dispatches": [
+      [
+        "shipping"
+      ],
+      [
+        "delivery"
+      ],
+      [
+        "invoice"
+      ],
+      [
+        "budget"
+      ]
+    ],
+    "retained": [
+      "covers",
+      "envelopes",
+      "ink",
+      "packaging",
+      "paper",
+      "press",
+      "text"
+    ],
+    "status": "complete",
+    "values": {
+      "covers": 768,
+      "envelopes": 384,
+      "ink": 1536,
+      "packaging": 576,
+      "paper": 1920,
+      "press": 3456,
+      "text": 1152,
+      "shipping": 675,
+      "delivery": 1251,
+      "invoice": 4707,
+      "budget": true
+    },
+    "evidence": {
+      "shipping": "sha256:a0a6f7010b96195553c431914d5a3ce15bf07be5ee64e6924fdeb06022367090",
+      "delivery": "sha256:9b6404228b8cd080a5229cad635feb081662b97b02a620d5f76ef69637184753",
+      "invoice": "sha256:5dbcd429d2783284080087f62cd45bf20ae5e0b62be3f92c7c6f03384f63a4bf",
+      "budget": "sha256:a7e4cd43ac943fabc8bf5821c00509d7651218c5a85c74d26ca6afa6c4a7e70d"
+    }
+  },
+  "failure": {
+    "rate_cents": 375,
+    "jobs": 4,
+    "waves": 4,
+    "dispatches": [
+      [
+        "shipping"
+      ],
+      [
+        "delivery"
+      ],
+      [
+        "invoice"
+      ],
+      [
+        "budget"
+      ]
+    ],
+    "retained": [
+      "covers",
+      "envelopes",
+      "ink",
+      "packaging",
+      "paper",
+      "press",
+      "text"
+    ],
+    "status": "conflict",
+    "values": {
+      "covers": 768,
+      "envelopes": 384,
+      "ink": 1536,
+      "packaging": 576,
+      "paper": 1920,
+      "press": 3456,
+      "text": 1152,
+      "shipping": 1125,
+      "delivery": 1701,
+      "invoice": 5157,
+      "budget": false
+    },
+    "evidence": {
+      "shipping": "sha256:37854083ca44e06869efc4a047d64e6327a6bba5d2a8d62b160f3c212bd45f0d",
+      "delivery": "sha256:2c483b309ceccdc5f67929b8cbe54d967acb1045184b87fec6b9718c204f1380",
+      "invoice": "sha256:f14cd6e6e2cf8a32af5d2692d6dfef4a9d3fb9da5b1a088d134979fa82d2e8fe",
+      "budget": "sha256:73614fe17a77fb723dd3bda0de1cd9b593c26ccd4df87ba24da8c637d2b0d823"
+    }
+  },
+  "all_values_equal": true,
+  "rerun_evidence_equal": true,
+  "fixtures_passed": [
+    "cold_invoice",
+    "changed_freight",
+    "freight_observed",
+    "over_budget_carries",
+    "missing_local_stamp"
+  ]
+}

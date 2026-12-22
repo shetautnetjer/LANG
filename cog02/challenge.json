@@ -1,0 +1,1550 @@
+[
+  {
+    "name": "Reordered gallery checks",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 4,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.1,
+          "cost": 6
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "relief",
+            "braille"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-A",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-A",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "complete",
+      "selected": [],
+      "retained": [
+        "audio",
+        "braille",
+        "kiosk",
+        "labels",
+        "relief",
+        "script",
+        "stars"
+      ]
+    }
+  },
+  {
+    "name": "Revised star coordinates",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 4,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.9,
+          "cost": 2
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "braille",
+            "relief"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-A",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-B",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "dispatch",
+      "selected": [
+        "stars"
+      ],
+      "retained": [
+        "audio",
+        "braille",
+        "script"
+      ]
+    }
+  },
+  {
+    "name": "New narration and unresolved kiosk check",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 4,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1,
+          "receipt": {
+            "kind": "observed",
+            "revision": "autumn",
+            "verdict": "fail",
+            "evidence": "log/autumn"
+          }
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.9,
+          "cost": 2
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "braille",
+            "relief"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-B",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-B",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "dispatch",
+      "selected": [
+        "script",
+        "stars"
+      ],
+      "retained": [
+        "braille"
+      ]
+    }
+  },
+  {
+    "name": "Playback failed",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 4,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.9,
+          "cost": 2,
+          "receipt": {
+            "kind": "observed",
+            "revision": "autumn",
+            "verdict": "fail",
+            "evidence": "log/autumn"
+          }
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "braille",
+            "relief"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-A",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-A",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "conflict",
+      "selected": [],
+      "retained": [
+        "braille",
+        "labels",
+        "relief",
+        "script",
+        "stars"
+      ]
+    }
+  },
+  {
+    "name": "Require a script for labels",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 4,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.9,
+          "cost": 2
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "braille",
+            "relief",
+            "script"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-A",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-A",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "dispatch",
+      "selected": [
+        "labels"
+      ],
+      "retained": [
+        "audio",
+        "braille",
+        "relief",
+        "script",
+        "stars"
+      ]
+    }
+  },
+  {
+    "name": "Independent label review with no budget",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 0,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.9,
+          "cost": 2
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "braille"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-A",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-A",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "deferred",
+      "selected": [],
+      "retained": [
+        "audio",
+        "braille",
+        "relief",
+        "script",
+        "stars"
+      ]
+    }
+  },
+  {
+    "name": "Predicted repair of relief panel",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 4,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.9,
+          "cost": 2
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "braille",
+            "relief"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-A",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2,
+          "receipt": {
+            "kind": "predicted",
+            "revision": "autumn",
+            "verdict": "pass",
+            "evidence": "log/autumn"
+          }
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-A",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "fail",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "conflict",
+      "selected": [],
+      "retained": [
+        "audio",
+        "braille",
+        "relief",
+        "script",
+        "stars"
+      ]
+    }
+  },
+  {
+    "name": "Verified repair of relief panel",
+    "board": {
+      "goal": "Open the tactile night sky exhibit",
+      "revision": "autumn",
+      "workers": 2,
+      "budget": 4,
+      "jobs": [
+        {
+          "id": "kiosk",
+          "needs": [
+            "audio",
+            "labels"
+          ],
+          "stamp": "kiosk-A",
+          "score": 0.8,
+          "cost": 1
+        },
+        {
+          "id": "audio",
+          "needs": [
+            "script"
+          ],
+          "stamp": "audio-A",
+          "score": 0.9,
+          "cost": 2
+        },
+        {
+          "id": "labels",
+          "needs": [
+            "braille",
+            "relief"
+          ],
+          "stamp": "labels-A",
+          "score": 0.7,
+          "cost": 1
+        },
+        {
+          "id": "script",
+          "needs": [],
+          "stamp": "script-A",
+          "score": 0.4,
+          "cost": 1
+        },
+        {
+          "id": "relief",
+          "needs": [
+            "stars"
+          ],
+          "stamp": "relief-A",
+          "score": 0.8,
+          "cost": 2,
+          "receipt": {
+            "kind": "observed",
+            "revision": "autumn",
+            "verdict": "pass",
+            "evidence": "log/autumn"
+          }
+        },
+        {
+          "id": "stars",
+          "needs": [],
+          "stamp": "stars-A",
+          "score": 0.9,
+          "cost": 3
+        },
+        {
+          "id": "braille",
+          "needs": [],
+          "stamp": "braille-A",
+          "score": 0.3,
+          "cost": 1
+        }
+      ],
+      "previous": {
+        "goal": "Open the tactile night sky exhibit",
+        "revision": "summer",
+        "workers": 1,
+        "budget": 6,
+        "jobs": [
+          {
+            "id": "braille",
+            "needs": [],
+            "stamp": "braille-A",
+            "score": 0.3,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "stars",
+            "needs": [],
+            "stamp": "stars-A",
+            "score": 0.9,
+            "cost": 3,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "relief",
+            "needs": [
+              "stars"
+            ],
+            "stamp": "relief-A",
+            "score": 0.8,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "fail",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "script",
+            "needs": [],
+            "stamp": "script-A",
+            "score": 0.4,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "labels",
+            "needs": [
+              "braille",
+              "relief"
+            ],
+            "stamp": "labels-A",
+            "score": 0.7,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "audio",
+            "needs": [
+              "script"
+            ],
+            "stamp": "audio-A",
+            "score": 0.9,
+            "cost": 2,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          },
+          {
+            "id": "kiosk",
+            "needs": [
+              "audio",
+              "labels"
+            ],
+            "stamp": "kiosk-A",
+            "score": 0.8,
+            "cost": 1,
+            "receipt": {
+              "kind": "observed",
+              "revision": "summer",
+              "verdict": "pass",
+              "evidence": "log/summer"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "dispatch",
+      "selected": [
+        "labels"
+      ],
+      "retained": [
+        "audio",
+        "braille",
+        "script",
+        "stars"
+      ]
+    }
+  }
+]

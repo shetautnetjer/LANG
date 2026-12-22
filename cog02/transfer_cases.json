@@ -1,0 +1,1155 @@
+[
+  {
+    "name": "cold_invoice",
+    "board": {
+      "goal": "Check the print invoice against a 5000-cent budget",
+      "revision": "edited",
+      "workers": 3,
+      "budget": 11,
+      "jobs": [
+        {
+          "id": "covers",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c"
+        },
+        {
+          "id": "text",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28"
+        },
+        {
+          "id": "ink",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070"
+        },
+        {
+          "id": "paper",
+          "needs": [
+            "covers",
+            "text"
+          ],
+          "cost": 1,
+          "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826"
+        },
+        {
+          "id": "press",
+          "needs": [
+            "paper",
+            "ink"
+          ],
+          "cost": 1,
+          "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197"
+        },
+        {
+          "id": "envelopes",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4"
+        },
+        {
+          "id": "packaging",
+          "needs": [
+            "envelopes"
+          ],
+          "cost": 1,
+          "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6"
+        },
+        {
+          "id": "shipping",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:e89f237f1dfb8b8c170a3ff94036fa952fcc04cac81130a34bb003633e1d4243"
+        },
+        {
+          "id": "delivery",
+          "needs": [
+            "packaging",
+            "shipping"
+          ],
+          "cost": 1,
+          "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6"
+        },
+        {
+          "id": "invoice",
+          "needs": [
+            "press",
+            "delivery"
+          ],
+          "cost": 1,
+          "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94"
+        },
+        {
+          "id": "budget",
+          "needs": [
+            "invoice"
+          ],
+          "cost": 1,
+          "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce"
+        }
+      ]
+    },
+    "expected": {
+      "status": "dispatch",
+      "selected": [
+        "covers",
+        "envelopes",
+        "ink"
+      ]
+    }
+  },
+  {
+    "name": "changed_freight",
+    "board": {
+      "goal": "Check the print invoice against a 5000-cent budget",
+      "revision": "edited",
+      "workers": 3,
+      "budget": 11,
+      "jobs": [
+        {
+          "id": "covers",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c"
+        },
+        {
+          "id": "text",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28"
+        },
+        {
+          "id": "ink",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070"
+        },
+        {
+          "id": "paper",
+          "needs": [
+            "covers",
+            "text"
+          ],
+          "cost": 1,
+          "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826"
+        },
+        {
+          "id": "press",
+          "needs": [
+            "paper",
+            "ink"
+          ],
+          "cost": 1,
+          "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197"
+        },
+        {
+          "id": "envelopes",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4"
+        },
+        {
+          "id": "packaging",
+          "needs": [
+            "envelopes"
+          ],
+          "cost": 1,
+          "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6"
+        },
+        {
+          "id": "shipping",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:e89f237f1dfb8b8c170a3ff94036fa952fcc04cac81130a34bb003633e1d4243"
+        },
+        {
+          "id": "delivery",
+          "needs": [
+            "packaging",
+            "shipping"
+          ],
+          "cost": 1,
+          "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6"
+        },
+        {
+          "id": "invoice",
+          "needs": [
+            "press",
+            "delivery"
+          ],
+          "cost": 1,
+          "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94"
+        },
+        {
+          "id": "budget",
+          "needs": [
+            "invoice"
+          ],
+          "cost": 1,
+          "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce"
+        }
+      ],
+      "previous": {
+        "goal": "Check the print invoice against a 5000-cent budget",
+        "revision": "initial",
+        "workers": 3,
+        "budget": 0,
+        "jobs": [
+          {
+            "id": "covers",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:08cf2471ab3829197c2d1a44f92b1e0bd1de48a735fa5c7ec5a80374d253b0de",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "text",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:efad0dc304bacb22e76157204679c4e6e8ff91584e73fe28b263a72d804c024e",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "ink",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:52913aa2b6c709d06b8d98b8163cced5e410d8ee1ffc045e209af0248182418b",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "paper",
+            "needs": [
+              "covers",
+              "text"
+            ],
+            "cost": 1,
+            "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:79f2d289be1e5ca11b26b24641037a4d6a61ebab9e78b04dfe60a37e1947793c",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "press",
+            "needs": [
+              "paper",
+              "ink"
+            ],
+            "cost": 1,
+            "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:d4877c86662e901b7fd842db0133551bf78bb8ad0f55ca5d726a24c65abeb897",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "envelopes",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:a3e3ab13192e649fdbcfca94e24f8daf74303c9c4998ffb308b18043acda22b4",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "packaging",
+            "needs": [
+              "envelopes"
+            ],
+            "cost": 1,
+            "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:46a0af0e8da8da1aef99f15a8adef6984c32517291fe0ba2730ae86d12c85860",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "shipping",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:cbe6388dcd37fbc17a2030940eb5fcd6fb312df15c48073793149558a1d0d277",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:d4e91e09aa1a53a69b09379e76d0bed1e733d5eb0df0c81582c7385ae02db4e1",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "delivery",
+            "needs": [
+              "packaging",
+              "shipping"
+            ],
+            "cost": 1,
+            "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:78012501e2f6c9bcc3be0ccc3b443f68d7f44ec249644da00670ee28a01ae08f",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "invoice",
+            "needs": [
+              "press",
+              "delivery"
+            ],
+            "cost": 1,
+            "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:f2627d595e51e7f377c69685fb3c7d143693f918aa9b37a9e44adc24a8c38478",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "budget",
+            "needs": [
+              "invoice"
+            ],
+            "cost": 1,
+            "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:fa05106da81391339cea329bd306e78675aee828df7675b03a753d5577cbea7f",
+              "verdict": "pass"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "dispatch",
+      "selected": [
+        "shipping"
+      ],
+      "retained": [
+        "covers",
+        "envelopes",
+        "ink",
+        "packaging",
+        "paper",
+        "press",
+        "text"
+      ]
+    }
+  },
+  {
+    "name": "freight_observed",
+    "board": {
+      "goal": "Check the print invoice against a 5000-cent budget",
+      "revision": "edited",
+      "workers": 3,
+      "budget": 10,
+      "jobs": [
+        {
+          "id": "covers",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c"
+        },
+        {
+          "id": "text",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28"
+        },
+        {
+          "id": "ink",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070"
+        },
+        {
+          "id": "paper",
+          "needs": [
+            "covers",
+            "text"
+          ],
+          "cost": 1,
+          "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826"
+        },
+        {
+          "id": "press",
+          "needs": [
+            "paper",
+            "ink"
+          ],
+          "cost": 1,
+          "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197"
+        },
+        {
+          "id": "envelopes",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4"
+        },
+        {
+          "id": "packaging",
+          "needs": [
+            "envelopes"
+          ],
+          "cost": 1,
+          "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6"
+        },
+        {
+          "id": "shipping",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:e89f237f1dfb8b8c170a3ff94036fa952fcc04cac81130a34bb003633e1d4243",
+          "receipt": {
+            "revision": "edited",
+            "kind": "observed",
+            "evidence": "sha256:a0a6f7010b96195553c431914d5a3ce15bf07be5ee64e6924fdeb06022367090",
+            "verdict": "pass"
+          }
+        },
+        {
+          "id": "delivery",
+          "needs": [
+            "packaging",
+            "shipping"
+          ],
+          "cost": 1,
+          "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6"
+        },
+        {
+          "id": "invoice",
+          "needs": [
+            "press",
+            "delivery"
+          ],
+          "cost": 1,
+          "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94"
+        },
+        {
+          "id": "budget",
+          "needs": [
+            "invoice"
+          ],
+          "cost": 1,
+          "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce"
+        }
+      ],
+      "previous": {
+        "goal": "Check the print invoice against a 5000-cent budget",
+        "revision": "initial",
+        "workers": 3,
+        "budget": 0,
+        "jobs": [
+          {
+            "id": "covers",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:08cf2471ab3829197c2d1a44f92b1e0bd1de48a735fa5c7ec5a80374d253b0de",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "text",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:efad0dc304bacb22e76157204679c4e6e8ff91584e73fe28b263a72d804c024e",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "ink",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:52913aa2b6c709d06b8d98b8163cced5e410d8ee1ffc045e209af0248182418b",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "paper",
+            "needs": [
+              "covers",
+              "text"
+            ],
+            "cost": 1,
+            "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:79f2d289be1e5ca11b26b24641037a4d6a61ebab9e78b04dfe60a37e1947793c",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "press",
+            "needs": [
+              "paper",
+              "ink"
+            ],
+            "cost": 1,
+            "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:d4877c86662e901b7fd842db0133551bf78bb8ad0f55ca5d726a24c65abeb897",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "envelopes",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:a3e3ab13192e649fdbcfca94e24f8daf74303c9c4998ffb308b18043acda22b4",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "packaging",
+            "needs": [
+              "envelopes"
+            ],
+            "cost": 1,
+            "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:46a0af0e8da8da1aef99f15a8adef6984c32517291fe0ba2730ae86d12c85860",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "shipping",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:cbe6388dcd37fbc17a2030940eb5fcd6fb312df15c48073793149558a1d0d277",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:d4e91e09aa1a53a69b09379e76d0bed1e733d5eb0df0c81582c7385ae02db4e1",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "delivery",
+            "needs": [
+              "packaging",
+              "shipping"
+            ],
+            "cost": 1,
+            "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:78012501e2f6c9bcc3be0ccc3b443f68d7f44ec249644da00670ee28a01ae08f",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "invoice",
+            "needs": [
+              "press",
+              "delivery"
+            ],
+            "cost": 1,
+            "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:f2627d595e51e7f377c69685fb3c7d143693f918aa9b37a9e44adc24a8c38478",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "budget",
+            "needs": [
+              "invoice"
+            ],
+            "cost": 1,
+            "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:fa05106da81391339cea329bd306e78675aee828df7675b03a753d5577cbea7f",
+              "verdict": "pass"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "dispatch",
+      "selected": [
+        "delivery"
+      ],
+      "retained": [
+        "covers",
+        "envelopes",
+        "ink",
+        "packaging",
+        "paper",
+        "press",
+        "text"
+      ]
+    }
+  },
+  {
+    "name": "over_budget_carries",
+    "board": {
+      "goal": "Check the print invoice against a 5000-cent budget",
+      "revision": "review",
+      "workers": 3,
+      "budget": 11,
+      "jobs": [
+        {
+          "id": "covers",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c"
+        },
+        {
+          "id": "text",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28"
+        },
+        {
+          "id": "ink",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070"
+        },
+        {
+          "id": "paper",
+          "needs": [
+            "covers",
+            "text"
+          ],
+          "cost": 1,
+          "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826"
+        },
+        {
+          "id": "press",
+          "needs": [
+            "paper",
+            "ink"
+          ],
+          "cost": 1,
+          "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197"
+        },
+        {
+          "id": "envelopes",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4"
+        },
+        {
+          "id": "packaging",
+          "needs": [
+            "envelopes"
+          ],
+          "cost": 1,
+          "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6"
+        },
+        {
+          "id": "shipping",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:b781867183c9c0b8cc58f015548a612ff246e0769a182fbc9f1409f59b74b39d"
+        },
+        {
+          "id": "delivery",
+          "needs": [
+            "packaging",
+            "shipping"
+          ],
+          "cost": 1,
+          "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6"
+        },
+        {
+          "id": "invoice",
+          "needs": [
+            "press",
+            "delivery"
+          ],
+          "cost": 1,
+          "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94"
+        },
+        {
+          "id": "budget",
+          "needs": [
+            "invoice"
+          ],
+          "cost": 1,
+          "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce"
+        }
+      ],
+      "previous": {
+        "goal": "Check the print invoice against a 5000-cent budget",
+        "revision": "expensive",
+        "workers": 3,
+        "budget": 0,
+        "jobs": [
+          {
+            "id": "covers",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:b3f0012b686deb2e45cdbd72f103ab62393cd34b9219df931ed42666342eb769",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "text",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:b509afab1c3e1dfb4bfa1583c96868fdf31d086a603b94702f341ff201be3a36",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "ink",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:da689bbd7396e354994b54382447eb92bbe7c58c7d363aa926bbeb688074be73",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "paper",
+            "needs": [
+              "covers",
+              "text"
+            ],
+            "cost": 1,
+            "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:13fc9b22e2d72e1ad91d02bf907e162d6ee6646d60e6e86265ca93b996cf3c9b",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "press",
+            "needs": [
+              "paper",
+              "ink"
+            ],
+            "cost": 1,
+            "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:06abebe72035cb4eb29cb17c7667d871a19573e7a2ee8fa2a867e6a319f78213",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "envelopes",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:90ad13f8c64c05b5c977d8c89770b36331d1fb6359ae531cbe35b3518f339340",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "packaging",
+            "needs": [
+              "envelopes"
+            ],
+            "cost": 1,
+            "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:c6dbc89d9de21006f5e9f51d15c657f72651c2144b621203ddd286782efcfb6c",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "shipping",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:b781867183c9c0b8cc58f015548a612ff246e0769a182fbc9f1409f59b74b39d",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:37854083ca44e06869efc4a047d64e6327a6bba5d2a8d62b160f3c212bd45f0d",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "delivery",
+            "needs": [
+              "packaging",
+              "shipping"
+            ],
+            "cost": 1,
+            "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:2c483b309ceccdc5f67929b8cbe54d967acb1045184b87fec6b9718c204f1380",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "invoice",
+            "needs": [
+              "press",
+              "delivery"
+            ],
+            "cost": 1,
+            "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:f14cd6e6e2cf8a32af5d2692d6dfef4a9d3fb9da5b1a088d134979fa82d2e8fe",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "budget",
+            "needs": [
+              "invoice"
+            ],
+            "cost": 1,
+            "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce",
+            "receipt": {
+              "revision": "expensive",
+              "kind": "observed",
+              "evidence": "sha256:73614fe17a77fb723dd3bda0de1cd9b593c26ccd4df87ba24da8c637d2b0d823",
+              "verdict": "fail"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "conflict",
+      "selected": [],
+      "retained": [
+        "budget",
+        "covers",
+        "delivery",
+        "envelopes",
+        "ink",
+        "invoice",
+        "packaging",
+        "paper",
+        "press",
+        "shipping",
+        "text"
+      ]
+    }
+  },
+  {
+    "name": "missing_local_stamp",
+    "board": {
+      "goal": "Check the print invoice against a 5000-cent budget",
+      "revision": "edited",
+      "workers": 3,
+      "budget": 11,
+      "jobs": [
+        {
+          "id": "covers",
+          "needs": [],
+          "cost": 1
+        },
+        {
+          "id": "text",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28"
+        },
+        {
+          "id": "ink",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070"
+        },
+        {
+          "id": "paper",
+          "needs": [
+            "covers",
+            "text"
+          ],
+          "cost": 1,
+          "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826"
+        },
+        {
+          "id": "press",
+          "needs": [
+            "paper",
+            "ink"
+          ],
+          "cost": 1,
+          "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197"
+        },
+        {
+          "id": "envelopes",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4"
+        },
+        {
+          "id": "packaging",
+          "needs": [
+            "envelopes"
+          ],
+          "cost": 1,
+          "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6"
+        },
+        {
+          "id": "shipping",
+          "needs": [],
+          "cost": 1,
+          "stamp": "sha256:e89f237f1dfb8b8c170a3ff94036fa952fcc04cac81130a34bb003633e1d4243"
+        },
+        {
+          "id": "delivery",
+          "needs": [
+            "packaging",
+            "shipping"
+          ],
+          "cost": 1,
+          "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6"
+        },
+        {
+          "id": "invoice",
+          "needs": [
+            "press",
+            "delivery"
+          ],
+          "cost": 1,
+          "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94"
+        },
+        {
+          "id": "budget",
+          "needs": [
+            "invoice"
+          ],
+          "cost": 1,
+          "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce"
+        }
+      ],
+      "previous": {
+        "goal": "Check the print invoice against a 5000-cent budget",
+        "revision": "initial",
+        "workers": 3,
+        "budget": 0,
+        "jobs": [
+          {
+            "id": "covers",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:750e7e6f7f2a5b6b1ab2aabc60ff47cd302a342b2c0ad5e227eef43ae73de62c",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:08cf2471ab3829197c2d1a44f92b1e0bd1de48a735fa5c7ec5a80374d253b0de",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "text",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:52e28e0d95991987c178751e6deabbb83f12166cd3c494e19e24c54bd0858e28",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:efad0dc304bacb22e76157204679c4e6e8ff91584e73fe28b263a72d804c024e",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "ink",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:19930dd59c003c18ae7627dc5b8a2ea08934e7b195a1d2629f5b861d59bda070",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:52913aa2b6c709d06b8d98b8163cced5e410d8ee1ffc045e209af0248182418b",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "paper",
+            "needs": [
+              "covers",
+              "text"
+            ],
+            "cost": 1,
+            "stamp": "sha256:896de5a8745f09734a3a14b7b2836fb30260c64c18f58b136eba96e39e981826",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:79f2d289be1e5ca11b26b24641037a4d6a61ebab9e78b04dfe60a37e1947793c",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "press",
+            "needs": [
+              "paper",
+              "ink"
+            ],
+            "cost": 1,
+            "stamp": "sha256:b45b8af5c60e9248988d35e4fc05a3f08f56b8ad8e5b600bd1da67f668cc9197",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:d4877c86662e901b7fd842db0133551bf78bb8ad0f55ca5d726a24c65abeb897",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "envelopes",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:453c14a5299a9523965fe808f65caadbb361439c810b83fadd4bcb8aa41184a4",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:a3e3ab13192e649fdbcfca94e24f8daf74303c9c4998ffb308b18043acda22b4",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "packaging",
+            "needs": [
+              "envelopes"
+            ],
+            "cost": 1,
+            "stamp": "sha256:aaad14d6043056058691c38210b77964062b636625559ccdcf3864e8a11858a6",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:46a0af0e8da8da1aef99f15a8adef6984c32517291fe0ba2730ae86d12c85860",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "shipping",
+            "needs": [],
+            "cost": 1,
+            "stamp": "sha256:cbe6388dcd37fbc17a2030940eb5fcd6fb312df15c48073793149558a1d0d277",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:d4e91e09aa1a53a69b09379e76d0bed1e733d5eb0df0c81582c7385ae02db4e1",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "delivery",
+            "needs": [
+              "packaging",
+              "shipping"
+            ],
+            "cost": 1,
+            "stamp": "sha256:d280330bf73949d13ab1dba72738a5ed23ff314cd515cdaab92a9095f6328ff6",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:78012501e2f6c9bcc3be0ccc3b443f68d7f44ec249644da00670ee28a01ae08f",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "invoice",
+            "needs": [
+              "press",
+              "delivery"
+            ],
+            "cost": 1,
+            "stamp": "sha256:cb4b862eca7facd687e93d27946ec2e78542a988a7450d0fd641edb270f04b94",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:f2627d595e51e7f377c69685fb3c7d143693f918aa9b37a9e44adc24a8c38478",
+              "verdict": "pass"
+            }
+          },
+          {
+            "id": "budget",
+            "needs": [
+              "invoice"
+            ],
+            "cost": 1,
+            "stamp": "sha256:bb952cf4cb2b3aaafd2db1ad1d100c142a747d4799e435800ab0b879d7b1d6ce",
+            "receipt": {
+              "revision": "initial",
+              "kind": "observed",
+              "evidence": "sha256:fa05106da81391339cea329bd306e78675aee828df7675b03a753d5577cbea7f",
+              "verdict": "pass"
+            }
+          }
+        ]
+      }
+    },
+    "expected": {
+      "status": "invalid",
+      "selected": []
+    }
+  }
+]

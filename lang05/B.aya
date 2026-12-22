@@ -1,0 +1,12 @@
+state released=0 x0=0 x1=0 x2=0 x3=0 x4=0 x5=0 x6=0 x7=0 x8=0
+step complete_x0 x0==0 -> x0=1
+step complete_x1 x1==0 -> x1=1
+step complete_x2 x2==0 -> x2=1
+step complete_x3 x3==0 -> x3=1
+step complete_x4 x4==0 -> x4=1
+step complete_x5 x5==0 -> x5=1
+step complete_x6 x6==0 -> x6=1
+step complete_x7 x7==0 -> x7=1
+step complete_x8 x8==0 -> x8=1
+step publish x0==1 & x1==1 & x2==1 & x3==1 & x4==1 & x5==1 & x6==1 & x7==1 -> released=1
+invariant valid released==0 | x0==1 & x1==1 & x2==1 & x3==1 & x4==1 & x5==1 & x6==1 & x7==1 & x8==1

@@ -1,0 +1,170 @@
+{
+  "new": {
+    "predicted_ms": [
+      -7.055333759950704,
+      -15.205830980162812,
+      -3.250802453008884,
+      -43.0131418384442,
+      -3.747738473874671,
+      -4.108891470008325,
+      39.78151192953777,
+      -7.85073957388752,
+      -9.035731662378637,
+      -45.47749099791344,
+      23.969537177565464,
+      -10.099492390744324,
+      73.31964433623719,
+      21.861225650610212,
+      9.060272107027506,
+      -46.2109483870547,
+      49.21919881225964,
+      8.41881177239294
+    ],
+    "cost": {
+      "route": "FFFFFFRFFFRFRRRFRR",
+      "ms": 1146.027,
+      "regret_ms": 189.452,
+      "errors": 5
+    },
+    "matched": {
+      "route": "RFRRRRRFRRRRRFRRRR",
+      "ms": 1111.273,
+      "regret_ms": 154.698,
+      "errors": 5
+    },
+    "previous": {
+      "route": "RFFFFFRFRRRRRFRRRR",
+      "ms": 1107.404,
+      "regret_ms": 150.829,
+      "errors": 3
+    },
+    "resume": {
+      "route": "RRRRRRRRRRRRRRRRRR",
+      "ms": 1275.852,
+      "regret_ms": 319.277,
+      "errors": 8
+    },
+    "fresh": {
+      "route": "FFFFFFFFFFFFFFFFFF",
+      "ms": 1746.766,
+      "regret_ms": 790.191,
+      "errors": 10
+    },
+    "oracle": {
+      "route": "RFRFFFRFRFRRRFRFRR",
+      "ms": 956.575,
+      "regret_ms": 0.0,
+      "errors": 0
+    }
+  },
+  "previous": {
+    "predicted_ms": [
+      -0.48918451919795203,
+      -15.497310721266711,
+      2.609153536493598,
+      -35.05841760669005,
+      7.60743147928563,
+      0.6601358061075402,
+      -5.201471111274174,
+      -16.007293128396984,
+      -0.4794414749504359,
+      -40.878240590741385,
+      1.1153262709289082,
+      -1.5983764529153461,
+      11.012514753446597,
+      -12.94928236594114,
+      -6.192843501904081,
+      -44.459389540448385,
+      1.8518486903127664,
+      -6.884224559437111,
+      56.587785278230754,
+      5.750574172059202,
+      0.1720415466184111,
+      -45.873489901186026,
+      36.61696181465206,
+      -0.7702377648591696
+    ],
+    "cost": {
+      "route": "FFRFRRFFFFRFRFFFRFRRRFRF",
+      "ms": 412.662,
+      "regret_ms": 74.434,
+      "errors": 8
+    },
+    "matched": {
+      "route": "FFFFFFFFFRFFRFRRRRRFRRRR",
+      "ms": 412.585,
+      "regret_ms": 74.357,
+      "errors": 5
+    },
+    "previous": {
+      "route": "FFFFFFFFFFFFRFRFRRRFRRRR",
+      "ms": 404.082,
+      "regret_ms": 65.854,
+      "errors": 3
+    },
+    "resume": {
+      "route": "RRRRRRRRRRRRRRRRRRRRRRRR",
+      "ms": 469.652,
+      "regret_ms": 131.424,
+      "errors": 18
+    },
+    "fresh": {
+      "route": "FFFFFFFFFFFFFFFFFFFFFFFF",
+      "ms": 666.545,
+      "regret_ms": 328.317,
+      "errors": 6
+    },
+    "oracle": {
+      "route": "FFFFFFFFFFFFRFRFFFRFRFRR",
+      "ms": 338.228,
+      "regret_ms": 0.0,
+      "errors": 0
+    }
+  },
+  "scale": {
+    "predicted_ms": [
+      121.94745920253735,
+      69.72290703206538,
+      49.59046691412286,
+      -42.17666656788845,
+      89.73376515338472,
+      48.18241439882016
+    ],
+    "cost": {
+      "route": "RRRFRR",
+      "ms": 6508.1,
+      "regret_ms": 558.48,
+      "errors": 1
+    },
+    "matched": {
+      "route": "RRRRRR",
+      "ms": 8395.256,
+      "regret_ms": 2445.636,
+      "errors": 2
+    },
+    "previous": {
+      "route": "RRRRRR",
+      "ms": 8395.256,
+      "regret_ms": 2445.636,
+      "errors": 2
+    },
+    "resume": {
+      "route": "RRRRRR",
+      "ms": 8395.256,
+      "regret_ms": 2445.636,
+      "errors": 2
+    },
+    "fresh": {
+      "route": "FFFFFF",
+      "ms": 17284.154,
+      "regret_ms": 11334.534,
+      "errors": 4
+    },
+    "oracle": {
+      "route": "RFRFRR",
+      "ms": 5949.62,
+      "regret_ms": 0.0,
+      "errors": 0
+    }
+  }
+}

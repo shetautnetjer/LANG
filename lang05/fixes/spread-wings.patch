@@ -1,0 +1,39 @@
+--- a/src/sql.rs
++++ b/src/sql.rs
+@@ -410,6 +410,14 @@
+           AND cid IN (SELECT k.rowid FROM calls k
+                       WHERE instr(COALESCE(k.text, k.callee), '.') = 0 AND instr(COALESCE(k.text, k.callee), '::') = 0 /*dirty: AND k.rowid IN (SELECT cid FROM temp.dirty) */);
+
++        -- In JS/TS, super.f() cannot call the overriding method itself.
++        -- Leave the remaining candidates subject to normal import resolution.
++        DELETE FROM cands WHERE cid IN (
++            SELECT k.rowid FROM calls k JOIN files f ON f.id = k.file_id
++            WHERE k.qual = 'super' AND f.lang IN ('typescript','tsx','javascript')
++            /*dirty: AND k.rowid IN (SELECT cid FROM temp.dirty) */)
++          AND sid = (SELECT k.in_symbol FROM calls k WHERE k.rowid = cands.cid);
++
+         -- The type the call itself names. `this.f()`, `self.f()` and
+         -- `Self::f()` are the f of the type the calling method belongs to;
+         -- `Pair::new()` and `Session.create()` the f of that type (a name
+--- a/src/store.rs
++++ b/src/store.rs
+@@ -36,7 +36,7 @@
+ // new would be neither: a graph written under another number is rebuilt
+ // whole. (tests/test.sh holds the fixtures' graphs to this number: when
+ // they change and it has not, a check fails and says to raise it.)
+-pub const RULES_NUMBER: &str = "1";
++pub const RULES_NUMBER: &str = "2";
+
+ /// `/*tag: text */` in a script is a comment, and the script covers the whole
+ /// graph (index). With `on`, each one is opened up into its text, which
+--- a/tests/test.sh
++++ b/tests/test.sh
+@@ -597,7 +597,7 @@
+ # graphs are held to it here, so a change to a reader, a pattern or a link
+ # rule that alters them cannot go in with the number as it was.
+ rules_hash() { for x in mini kinds rules esm goose nested outside; do "$SW" index "tests/fixtures/$x" "$work/rh.db" >/dev/null; python3 tests/graph_dump.py "$work/rh.db"; done | sha256sum | cut -c1-16; }
+-eq "rules: the fixtures' graphs are those of this rules number (a reader, pattern or link rule changed them: raise RULES_NUMBER in src/store.rs and put '<number>:<hash>' here; only a fixture changed: the hash)" "$(sed -n 's/^pub const RULES_NUMBER: &str = "\(.*\)";/\1/p' src/store.rs):$(rules_hash)" "1:8823e4165eb7e8c3"
++eq "rules: the fixtures' graphs are those of this rules number (a reader, pattern or link rule changed them: raise RULES_NUMBER in src/store.rs and put '<number>:<hash>' here; only a fixture changed: the hash)" "$(sed -n 's/^pub const RULES_NUMBER: &str = "\(.*\)";/\1/p' src/store.rs):$(rules_hash)" "2:8823e4165eb7e8c3"
+
+ echo
+ echo "$pass passed, $fail failed"

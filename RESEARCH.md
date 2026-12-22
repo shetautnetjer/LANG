@@ -22,3 +22,5 @@ These are research prototypes on a review branch. Each report states what ran, a
 [COG-01](cog01/README.md) adds a C++ work planner, compares an optional Boros ranker with simple rules, and replays the candidate’s own checks after a restart.
 
 [COG-02](cog02/README.md) compares two SDK repairs on independent cases and tests cross-revision reuse in a fresh workflow and a real SDK rebuild. A stale-input control shows why the caller must verify dependency manifests.
+
+[COG-03](cog03/README.md) discovers hidden input dependencies, tests Boros against observed reads and replays the specialist in C++ and PyTorch on CPU.

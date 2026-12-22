@@ -1,0 +1,50 @@
+[
+  {
+    "seed": 12345,
+    "loss": "squared",
+    "rmse": 0.24201359930973643,
+    "checks": 659,
+    "missed": 108,
+    "guarded_first_hit": 304
+  },
+  {
+    "seed": 12345,
+    "loss": "twice_log_cosh",
+    "rmse": 0.24765953137224622,
+    "checks": 728,
+    "missed": 83,
+    "guarded_first_hit": 305
+  },
+  {
+    "seed": 2718,
+    "loss": "squared",
+    "rmse": 0.23983120701971286,
+    "checks": 669,
+    "missed": 108,
+    "guarded_first_hit": 305
+  },
+  {
+    "seed": 2718,
+    "loss": "twice_log_cosh",
+    "rmse": 0.24277350899867461,
+    "checks": 719,
+    "missed": 80,
+    "guarded_first_hit": 306
+  },
+  {
+    "seed": 31415,
+    "loss": "squared",
+    "rmse": 0.24190854893449862,
+    "checks": 698,
+    "missed": 89,
+    "guarded_first_hit": 303
+  },
+  {
+    "seed": 31415,
+    "loss": "twice_log_cosh",
+    "rmse": 0.24772763365371445,
+    "checks": 731,
+    "missed": 80,
+    "guarded_first_hit": 302
+  }
+]

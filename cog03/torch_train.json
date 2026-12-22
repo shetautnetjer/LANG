@@ -1,0 +1,12 @@
+{
+  "version": "2.9.1+cpu",
+  "device": "cpu",
+  "dtype": "float64",
+  "updates": 3080,
+  "parameters": 145,
+  "predictions": 3072,
+  "max_parameter_difference": 1.27675647831893e-15,
+  "max_score_difference": 5.551115123125783e-16,
+  "decision_flips": 0,
+  "absolute_tolerance": 1e-09
+}

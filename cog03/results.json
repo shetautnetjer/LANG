@@ -1,0 +1,277 @@
+{
+  "parity": {
+    "compared": 3072,
+    "max_error": 0.0,
+    "threshold_flips": 0
+  },
+  "total": {
+    "transitions": 512,
+    "answers": 3072,
+    "changed": 610,
+    "affected": 348,
+    "scores": {
+      "trust": {
+        "checks": 0,
+        "stale": 610,
+        "unnecessary": 0,
+        "wrong_snapshots": 348,
+        "first_hit": 0,
+        "first_two_hit": 0,
+        "to_first_or_end": 0
+      },
+      "all": {
+        "checks": 3072,
+        "stale": 0,
+        "unnecessary": 2462,
+        "wrong_snapshots": 0,
+        "first_hit": 88,
+        "first_two_hit": 159,
+        "to_first_or_end": 1967
+      },
+      "agents": {
+        "checks": 1074,
+        "stale": 0,
+        "unnecessary": 464,
+        "wrong_snapshots": 0,
+        "first_hit": 249,
+        "first_two_hit": 314,
+        "to_first_or_end": 635
+      },
+      "effects": {
+        "checks": 923,
+        "stale": 30,
+        "unnecessary": 343,
+        "wrong_snapshots": 28,
+        "first_hit": 258,
+        "first_two_hit": 314,
+        "to_first_or_end": 558
+      },
+      "reads": {
+        "checks": 986,
+        "stale": 0,
+        "unnecessary": 376,
+        "wrong_snapshots": 0,
+        "first_hit": 265,
+        "first_two_hit": 330,
+        "to_first_or_end": 586
+      },
+      "boros": {
+        "checks": 659,
+        "stale": 108,
+        "unnecessary": 157,
+        "wrong_snapshots": 93,
+        "first_hit": 264,
+        "first_two_hit": 305,
+        "to_first_or_end": 407
+      },
+      "read_effect": {
+        "checks": 986,
+        "stale": 0,
+        "unnecessary": 376,
+        "wrong_snapshots": 0,
+        "first_hit": 308,
+        "first_two_hit": 342,
+        "to_first_or_end": 530
+      },
+      "guarded": {
+        "checks": 986,
+        "stale": 0,
+        "unnecessary": 376,
+        "wrong_snapshots": 0,
+        "first_hit": 304,
+        "first_two_hit": 342,
+        "to_first_or_end": 534
+      }
+    },
+    "actual_waves": 616
+  },
+  "workflows": {
+    "u": {
+      "agent_calls": 96,
+      "agents": {
+        "found": 15,
+        "false": 0,
+        "total": 16
+      },
+      "calibration_calls": 88,
+      "effects": {
+        "found": 12,
+        "false": 0,
+        "total": 16
+      },
+      "transitions": 256,
+      "answers": 1536,
+      "changed": 331,
+      "affected": 181,
+      "scores": {
+        "trust": {
+          "checks": 0,
+          "stale": 331,
+          "unnecessary": 0,
+          "wrong_snapshots": 181,
+          "first_hit": 0,
+          "first_two_hit": 0,
+          "to_first_or_end": 0
+        },
+        "all": {
+          "checks": 1536,
+          "stale": 0,
+          "unnecessary": 1205,
+          "wrong_snapshots": 0,
+          "first_hit": 42,
+          "first_two_hit": 93,
+          "to_first_or_end": 917
+        },
+        "agents": {
+          "checks": 507,
+          "stale": 0,
+          "unnecessary": 176,
+          "wrong_snapshots": 0,
+          "first_hit": 156,
+          "first_two_hit": 173,
+          "to_first_or_end": 264
+        },
+        "effects": {
+          "checks": 436,
+          "stale": 15,
+          "unnecessary": 120,
+          "wrong_snapshots": 13,
+          "first_hit": 155,
+          "first_two_hit": 168,
+          "to_first_or_end": 237
+        },
+        "reads": {
+          "checks": 465,
+          "stale": 0,
+          "unnecessary": 134,
+          "wrong_snapshots": 0,
+          "first_hit": 162,
+          "first_two_hit": 180,
+          "to_first_or_end": 244
+        },
+        "boros": {
+          "checks": 331,
+          "stale": 47,
+          "unnecessary": 47,
+          "wrong_snapshots": 40,
+          "first_hit": 159,
+          "first_two_hit": 166,
+          "to_first_or_end": 186
+        },
+        "read_effect": {
+          "checks": 465,
+          "stale": 0,
+          "unnecessary": 134,
+          "wrong_snapshots": 0,
+          "first_hit": 173,
+          "first_two_hit": 179,
+          "to_first_or_end": 234
+        },
+        "guarded": {
+          "checks": 465,
+          "stale": 0,
+          "unnecessary": 134,
+          "wrong_snapshots": 0,
+          "first_hit": 172,
+          "first_two_hit": 179,
+          "to_first_or_end": 235
+        }
+      },
+      "actual_waves": 298
+    },
+    "v": {
+      "agent_calls": 96,
+      "agents": {
+        "found": 17,
+        "false": 0,
+        "total": 18
+      },
+      "calibration_calls": 88,
+      "effects": {
+        "found": 14,
+        "false": 0,
+        "total": 18
+      },
+      "transitions": 256,
+      "answers": 1536,
+      "changed": 279,
+      "affected": 167,
+      "scores": {
+        "trust": {
+          "checks": 0,
+          "stale": 279,
+          "unnecessary": 0,
+          "wrong_snapshots": 167,
+          "first_hit": 0,
+          "first_two_hit": 0,
+          "to_first_or_end": 0
+        },
+        "all": {
+          "checks": 1536,
+          "stale": 0,
+          "unnecessary": 1257,
+          "wrong_snapshots": 0,
+          "first_hit": 46,
+          "first_two_hit": 66,
+          "to_first_or_end": 1050
+        },
+        "agents": {
+          "checks": 567,
+          "stale": 0,
+          "unnecessary": 288,
+          "wrong_snapshots": 0,
+          "first_hit": 93,
+          "first_two_hit": 141,
+          "to_first_or_end": 371
+        },
+        "effects": {
+          "checks": 487,
+          "stale": 15,
+          "unnecessary": 223,
+          "wrong_snapshots": 15,
+          "first_hit": 103,
+          "first_two_hit": 146,
+          "to_first_or_end": 321
+        },
+        "reads": {
+          "checks": 521,
+          "stale": 0,
+          "unnecessary": 242,
+          "wrong_snapshots": 0,
+          "first_hit": 103,
+          "first_two_hit": 150,
+          "to_first_or_end": 342
+        },
+        "boros": {
+          "checks": 328,
+          "stale": 61,
+          "unnecessary": 110,
+          "wrong_snapshots": 53,
+          "first_hit": 105,
+          "first_two_hit": 139,
+          "to_first_or_end": 221
+        },
+        "read_effect": {
+          "checks": 521,
+          "stale": 0,
+          "unnecessary": 242,
+          "wrong_snapshots": 0,
+          "first_hit": 135,
+          "first_two_hit": 163,
+          "to_first_or_end": 296
+        },
+        "guarded": {
+          "checks": 521,
+          "stale": 0,
+          "unnecessary": 242,
+          "wrong_snapshots": 0,
+          "first_hit": 132,
+          "first_two_hit": 163,
+          "to_first_or_end": 299
+        }
+      },
+      "actual_waves": 318
+    }
+  },
+  "record_sha256": "296187d7b1557cfb92c4fa4c58e8e5ae8fa2a711fe03e1b6538e74170373c512"
+}

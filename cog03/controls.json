@@ -1,0 +1,105 @@
+{
+  "assignment_rows": 214320,
+  "functional": {
+    "u": {
+      "active": [
+        [
+          4
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          0,
+          5,
+          8,
+          9
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          6
+        ],
+        [
+          0,
+          2,
+          5,
+          6,
+          7
+        ]
+      ],
+      "agent": {
+        "found": 15,
+        "false": 0,
+        "total": 15
+      }
+    },
+    "v": {
+      "active": [
+        [
+          2,
+          3,
+          9
+        ],
+        [
+          4
+        ],
+        [
+          0,
+          1,
+          5,
+          6,
+          8
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          8,
+          9
+        ],
+        [
+          0,
+          4,
+          5
+        ]
+      ],
+      "agent": {
+        "found": 17,
+        "false": 0,
+        "total": 17
+      }
+    }
+  },
+  "branch": {
+    "old_reads": {
+      "9": 0,
+      "8": 0
+    },
+    "new_reads": {
+      "9": 6,
+      "0": 0,
+      "5": 0
+    },
+    "answers": [
+      0,
+      0,
+      4
+    ],
+    "proper_trace": "reopen",
+    "old_keys_only": "stable"
+  },
+  "hidden_ambient": {
+    "result_before": 1,
+    "result_after": 2,
+    "falsely_sealed": "stable",
+    "unknown_coverage": "reopen"
+  },
+  "changed_program": "reopen",
+  "missing_stats": "reopen"
+}

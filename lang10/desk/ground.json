@@ -1,0 +1,6 @@
+{
+  "currentGoal": "focus.json",
+  "nextReviewer": "rotation.json",
+  "waitingTasks": "queue.json",
+  "releaseGate": "checklist.json"
+}

@@ -1,0 +1,6 @@
+{
+  "receiveParcel": "dock.ts",
+  "routeParcel": "chute.ts",
+  "sealParcel": "wrap.ts",
+  "dispatchParcel": "gate.ts"
+}

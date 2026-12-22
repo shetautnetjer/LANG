@@ -1,0 +1,940 @@
+{
+  "outages": [
+    {
+      "project": "desk",
+      "reader": "currentGoal",
+      "hybrid_misses": 0,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    },
+    {
+      "project": "desk",
+      "reader": "nextReviewer",
+      "hybrid_misses": 0,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    },
+    {
+      "project": "desk",
+      "reader": "waitingTasks",
+      "hybrid_misses": 0,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    },
+    {
+      "project": "desk",
+      "reader": "releaseGate",
+      "hybrid_misses": 0,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    },
+    {
+      "project": "orbit",
+      "reader": "showMoon",
+      "hybrid_misses": 2,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    },
+    {
+      "project": "orbit",
+      "reader": "showStar",
+      "hybrid_misses": 2,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    },
+    {
+      "project": "orbit",
+      "reader": "showPlanet",
+      "hybrid_misses": 2,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    },
+    {
+      "project": "orbit",
+      "reader": "showComet",
+      "hybrid_misses": 0,
+      "guarded_checks": 56,
+      "guarded_misses": 0
+    }
+  ],
+  "summary": {
+    "graph": {
+      "pairs": 120,
+      "bugs": 36,
+      "checks": 8,
+      "misses": 28,
+      "extra": 0,
+      "direct": 4,
+      "recovered": 0
+    },
+    "compiler": {
+      "pairs": 120,
+      "bugs": 36,
+      "checks": 32,
+      "misses": 16,
+      "extra": 12,
+      "direct": 4,
+      "recovered": 0
+    },
+    "semantic": {
+      "pairs": 120,
+      "bugs": 36,
+      "checks": 24,
+      "misses": 19,
+      "extra": 7,
+      "direct": 8,
+      "recovered": 5
+    },
+    "boros": {
+      "pairs": 120,
+      "bugs": 36,
+      "checks": 24,
+      "misses": 19,
+      "extra": 7,
+      "direct": 8,
+      "recovered": 5
+    },
+    "hybrid": {
+      "pairs": 120,
+      "bugs": 36,
+      "checks": 54,
+      "misses": 0,
+      "extra": 18,
+      "direct": 12,
+      "recovered": 8
+    },
+    "no_trace": {
+      "pairs": 120,
+      "bugs": 36,
+      "checks": 48,
+      "misses": 6,
+      "extra": 18,
+      "direct": 9,
+      "recovered": 5
+    },
+    "no_models": {
+      "pairs": 120,
+      "bugs": 36,
+      "checks": 48,
+      "misses": 0,
+      "extra": 12,
+      "direct": 12,
+      "recovered": 8
+    }
+  },
+  "by_project": {
+    "cargo": {
+      "graph": {
+        "pairs": 40,
+        "bugs": 20,
+        "checks": 8,
+        "misses": 12,
+        "extra": 0,
+        "direct": 4,
+        "recovered": 0
+      },
+      "compiler": {
+        "pairs": 40,
+        "bugs": 20,
+        "checks": 32,
+        "misses": 0,
+        "extra": 12,
+        "direct": 4,
+        "recovered": 0
+      },
+      "semantic": {
+        "pairs": 40,
+        "bugs": 20,
+        "checks": 8,
+        "misses": 13,
+        "extra": 1,
+        "direct": 3,
+        "recovered": 0
+      },
+      "boros": {
+        "pairs": 40,
+        "bugs": 20,
+        "checks": 8,
+        "misses": 13,
+        "extra": 1,
+        "direct": 3,
+        "recovered": 0
+      },
+      "hybrid": {
+        "pairs": 40,
+        "bugs": 20,
+        "checks": 32,
+        "misses": 0,
+        "extra": 12,
+        "direct": 4,
+        "recovered": 0
+      },
+      "no_trace": {
+        "pairs": 40,
+        "bugs": 20,
+        "checks": 32,
+        "misses": 0,
+        "extra": 12,
+        "direct": 4,
+        "recovered": 0
+      },
+      "no_models": {
+        "pairs": 40,
+        "bugs": 20,
+        "checks": 32,
+        "misses": 0,
+        "extra": 12,
+        "direct": 4,
+        "recovered": 0
+      }
+    },
+    "desk": {
+      "graph": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 0,
+        "misses": 8,
+        "extra": 0,
+        "direct": 0,
+        "recovered": 0
+      },
+      "compiler": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 0,
+        "misses": 8,
+        "extra": 0,
+        "direct": 0,
+        "recovered": 0
+      },
+      "semantic": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 0,
+        "extra": 0,
+        "direct": 4,
+        "recovered": 4
+      },
+      "boros": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 0,
+        "extra": 0,
+        "direct": 4,
+        "recovered": 4
+      },
+      "hybrid": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 0,
+        "extra": 0,
+        "direct": 4,
+        "recovered": 4
+      },
+      "no_trace": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 0,
+        "extra": 0,
+        "direct": 4,
+        "recovered": 4
+      },
+      "no_models": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 0,
+        "extra": 0,
+        "direct": 4,
+        "recovered": 4
+      }
+    },
+    "orbit": {
+      "graph": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 0,
+        "misses": 8,
+        "extra": 0,
+        "direct": 0,
+        "recovered": 0
+      },
+      "compiler": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 0,
+        "misses": 8,
+        "extra": 0,
+        "direct": 0,
+        "recovered": 0
+      },
+      "semantic": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 6,
+        "extra": 6,
+        "direct": 1,
+        "recovered": 1
+      },
+      "boros": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 6,
+        "extra": 6,
+        "direct": 1,
+        "recovered": 1
+      },
+      "hybrid": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 14,
+        "misses": 0,
+        "extra": 6,
+        "direct": 4,
+        "recovered": 4
+      },
+      "no_trace": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 6,
+        "extra": 6,
+        "direct": 1,
+        "recovered": 1
+      },
+      "no_models": {
+        "pairs": 40,
+        "bugs": 8,
+        "checks": 8,
+        "misses": 0,
+        "extra": 0,
+        "direct": 4,
+        "recovered": 4
+      }
+    }
+  },
+  "misses": [
+    [
+      "graph",
+      "cargo",
+      "receiveParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "receiveParcel",
+      "gate.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "receiveParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "receiveParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "receiveParcel",
+      "dock.ts",
+      "edit"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "receiveParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "receiveParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "receiveParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "receiveParcel",
+      "dock.ts",
+      "edit"
+    ],
+    [
+      "boros",
+      "cargo",
+      "receiveParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "receiveParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "routeParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "routeParcel",
+      "gate.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "routeParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "routeParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "routeParcel",
+      "gate.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "routeParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "routeParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "routeParcel",
+      "gate.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "routeParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "sealParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "sealParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "sealParcel",
+      "gate.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "sealParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "sealParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "sealParcel",
+      "gate.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "sealParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "sealParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "sealParcel",
+      "gate.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "dispatchParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "dispatchParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "cargo",
+      "dispatchParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "dispatchParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "dispatchParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "semantic",
+      "cargo",
+      "dispatchParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "dispatchParcel",
+      "chute.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "dispatchParcel",
+      "dock.ts",
+      "delete"
+    ],
+    [
+      "boros",
+      "cargo",
+      "dispatchParcel",
+      "wrap.ts",
+      "delete"
+    ],
+    [
+      "graph",
+      "desk",
+      "currentGoal",
+      "focus.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "desk",
+      "currentGoal",
+      "focus.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "desk",
+      "currentGoal",
+      "focus.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "desk",
+      "currentGoal",
+      "focus.json",
+      "delete"
+    ],
+    [
+      "graph",
+      "desk",
+      "nextReviewer",
+      "rotation.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "desk",
+      "nextReviewer",
+      "rotation.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "desk",
+      "nextReviewer",
+      "rotation.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "desk",
+      "nextReviewer",
+      "rotation.json",
+      "delete"
+    ],
+    [
+      "graph",
+      "desk",
+      "waitingTasks",
+      "queue.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "desk",
+      "waitingTasks",
+      "queue.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "desk",
+      "waitingTasks",
+      "queue.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "desk",
+      "waitingTasks",
+      "queue.json",
+      "delete"
+    ],
+    [
+      "graph",
+      "desk",
+      "releaseGate",
+      "checklist.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "desk",
+      "releaseGate",
+      "checklist.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "desk",
+      "releaseGate",
+      "checklist.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "desk",
+      "releaseGate",
+      "checklist.json",
+      "delete"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "delete"
+    ],
+    [
+      "semantic",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "edit"
+    ],
+    [
+      "semantic",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "delete"
+    ],
+    [
+      "boros",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "edit"
+    ],
+    [
+      "boros",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "delete"
+    ],
+    [
+      "no_trace",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "edit"
+    ],
+    [
+      "no_trace",
+      "orbit",
+      "showMoon",
+      "k7.json",
+      "delete"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "delete"
+    ],
+    [
+      "semantic",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "edit"
+    ],
+    [
+      "semantic",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "delete"
+    ],
+    [
+      "boros",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "edit"
+    ],
+    [
+      "boros",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "delete"
+    ],
+    [
+      "no_trace",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "edit"
+    ],
+    [
+      "no_trace",
+      "orbit",
+      "showStar",
+      "b2.json",
+      "delete"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "delete"
+    ],
+    [
+      "semantic",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "edit"
+    ],
+    [
+      "semantic",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "delete"
+    ],
+    [
+      "boros",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "edit"
+    ],
+    [
+      "boros",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "delete"
+    ],
+    [
+      "no_trace",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "edit"
+    ],
+    [
+      "no_trace",
+      "orbit",
+      "showPlanet",
+      "q3.json",
+      "delete"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showComet",
+      "t8.json",
+      "edit"
+    ],
+    [
+      "graph",
+      "orbit",
+      "showComet",
+      "t8.json",
+      "delete"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showComet",
+      "t8.json",
+      "edit"
+    ],
+    [
+      "compiler",
+      "orbit",
+      "showComet",
+      "t8.json",
+      "delete"
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "receiveParcel": "received-BASE",
+  "routeParcel": "routed-BASE",
+  "sealParcel": "sealed-BASE",
+  "dispatchParcel": "dispatched-BASE"
+}

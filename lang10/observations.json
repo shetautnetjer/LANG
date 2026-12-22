@@ -1,0 +1,228 @@
+{
+  "cargo": {
+    "swan": {
+      "receiveParcel": [
+        "dock.ts"
+      ],
+      "routeParcel": [
+        "chute.ts"
+      ],
+      "sealParcel": [
+        "wrap.ts"
+      ],
+      "dispatchParcel": [
+        "gate.ts"
+      ]
+    },
+    "wings": {
+      "receiveParcel": [
+        "dock.ts"
+      ],
+      "routeParcel": [
+        "chute.ts"
+      ],
+      "sealParcel": [
+        "wrap.ts"
+      ],
+      "dispatchParcel": [
+        "gate.ts"
+      ]
+    },
+    "compiler": [
+      "chute.ts",
+      "dock.ts",
+      "gate.ts",
+      "wrap.ts"
+    ],
+    "trace": {
+      "receiveParcel": [],
+      "routeParcel": [],
+      "sealParcel": [],
+      "dispatchParcel": []
+    },
+    "faults": {
+      "chute.ts": {
+        "edit": [
+          "routeParcel"
+        ],
+        "delete": [
+          "receiveParcel",
+          "routeParcel",
+          "sealParcel",
+          "dispatchParcel"
+        ]
+      },
+      "clock.ts": {
+        "edit": [],
+        "delete": []
+      },
+      "dock.ts": {
+        "edit": [
+          "receiveParcel"
+        ],
+        "delete": [
+          "receiveParcel",
+          "routeParcel",
+          "sealParcel",
+          "dispatchParcel"
+        ]
+      },
+      "gate.ts": {
+        "edit": [
+          "dispatchParcel"
+        ],
+        "delete": [
+          "receiveParcel",
+          "routeParcel",
+          "sealParcel",
+          "dispatchParcel"
+        ]
+      },
+      "wrap.ts": {
+        "edit": [
+          "sealParcel"
+        ],
+        "delete": [
+          "receiveParcel",
+          "routeParcel",
+          "sealParcel",
+          "dispatchParcel"
+        ]
+      }
+    }
+  },
+  "desk": {
+    "swan": {
+      "currentGoal": [],
+      "nextReviewer": [],
+      "waitingTasks": [],
+      "releaseGate": []
+    },
+    "wings": {
+      "currentGoal": [],
+      "nextReviewer": [],
+      "waitingTasks": [],
+      "releaseGate": []
+    },
+    "compiler": [],
+    "trace": {
+      "currentGoal": [
+        "focus.json"
+      ],
+      "nextReviewer": [
+        "rotation.json"
+      ],
+      "waitingTasks": [
+        "queue.json"
+      ],
+      "releaseGate": [
+        "checklist.json"
+      ]
+    },
+    "faults": {
+      "checklist.json": {
+        "edit": [
+          "releaseGate"
+        ],
+        "delete": [
+          "releaseGate"
+        ]
+      },
+      "focus.json": {
+        "edit": [
+          "currentGoal"
+        ],
+        "delete": [
+          "currentGoal"
+        ]
+      },
+      "layout.json": {
+        "edit": [],
+        "delete": []
+      },
+      "queue.json": {
+        "edit": [
+          "waitingTasks"
+        ],
+        "delete": [
+          "waitingTasks"
+        ]
+      },
+      "rotation.json": {
+        "edit": [
+          "nextReviewer"
+        ],
+        "delete": [
+          "nextReviewer"
+        ]
+      }
+    }
+  },
+  "orbit": {
+    "swan": {
+      "showMoon": [],
+      "showStar": [],
+      "showPlanet": [],
+      "showComet": []
+    },
+    "wings": {
+      "showMoon": [],
+      "showStar": [],
+      "showPlanet": [],
+      "showComet": []
+    },
+    "compiler": [],
+    "trace": {
+      "showMoon": [
+        "k7.json"
+      ],
+      "showStar": [
+        "b2.json"
+      ],
+      "showPlanet": [
+        "q3.json"
+      ],
+      "showComet": [
+        "t8.json"
+      ]
+    },
+    "faults": {
+      "b2.json": {
+        "edit": [
+          "showStar"
+        ],
+        "delete": [
+          "showStar"
+        ]
+      },
+      "k7.json": {
+        "edit": [
+          "showMoon"
+        ],
+        "delete": [
+          "showMoon"
+        ]
+      },
+      "q3.json": {
+        "edit": [
+          "showPlanet"
+        ],
+        "delete": [
+          "showPlanet"
+        ]
+      },
+      "t8.json": {
+        "edit": [
+          "showComet"
+        ],
+        "delete": [
+          "showComet"
+        ]
+      },
+      "v9.json": {
+        "edit": [],
+        "delete": []
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "builds": 24,
+  "outcomes": {
+    "link": {
+      "builds": 24,
+      "margin": 0.005,
+      "may_skip_tests": false,
+      "metrics": {
+        "baseline": {
+          "brier": 0.015877843782566677,
+          "loss": 0.015877843782566677,
+          "positive_builds": 24
+        },
+        "v1": {
+          "brier": 0.11499111733762797,
+          "loss": 0.11499111733762797,
+          "positive_builds": 24
+        },
+        "v2": {
+          "brier": 0.051355199589726896,
+          "loss": 0.051355199589726896,
+          "positive_builds": 24
+        }
+      },
+      "receipt": "b1711e2f46150eac0c7f519513e6dafccc686a372d9b63f95d693f79f367133a",
+      "route": "baseline",
+      "status": "retired",
+      "sufficient": true,
+      "used": "baseline"
+    },
+    "test": {
+      "builds": 24,
+      "margin": 0.005,
+      "may_skip_tests": false,
+      "metrics": {
+        "baseline": {
+          "brier": 0.04394104736907279,
+          "first_hits": 15,
+          "loss": 0.046173190226215646,
+          "mean_fraction_before_failure": 0.008928571428571428,
+          "positive_builds": 16
+        },
+        "v1": {
+          "brier": 0.05134898174924396,
+          "first_hits": 12,
+          "loss": 0.05581326746352967,
+          "mean_fraction_before_failure": 0.017857142857142856,
+          "positive_builds": 16
+        },
+        "v2": {
+          "brier": 0.049469589392601356,
+          "first_hits": 12,
+          "loss": 0.0550499465354585,
+          "mean_fraction_before_failure": 0.02232142857142857,
+          "positive_builds": 16
+        }
+      },
+      "receipt": "a9d4d12e2a6f0b233989624fefbeb6c242a4859a7ce64f5ea69ff52e5bafde54",
+      "route": "baseline",
+      "status": "retired",
+      "sufficient": true,
+      "used": "baseline"
+    }
+  },
+  "skipped": []
+}

@@ -18,10 +18,12 @@ def checked(args, cwd):
 
 MAIN=["test_adi_cog","adi-cog","test_work_history","test_read_evidence"]
 
-def collect(root):
+def collect(root,scheduled=None):
     resource.setrlimit(resource.RLIMIT_CORE,(0,0))
     cases=json.loads((root/"cases.json").read_text())
-    assert len(cases)==24
+    assert len(cases)==(24 if scheduled is None else 12)
+    if scheduled is not None:
+        assert len(scheduled)==len(cases)
     base=root/"sdk"
     work=root/"run"
     src=work/"source"
@@ -42,7 +44,7 @@ def collect(root):
     checked(["c++","-std=c++20","-I",str(src),"-I",str(src/"include"),"-c","driver.cpp","-o","driver.o"],work)
     logs=work/"logs"
     logs.mkdir(exist_ok=True)
-    def measure(label):
+    def measure(label,order=None):
         t=time.perf_counter()
         build=run(["cmake","--build",str(out),"-j2"],work)
         (logs/(label+".log")).write_bytes(build.stdout)
@@ -53,7 +55,11 @@ def collect(root):
         checks={k:[str(out/k)]+(["self-test"] if k=="adi-cog" else []) for k in MAIN}
         checks.update({k:["./probe",k] for k in names})
         receipts={}
-        for k,cmd in checks.items():
+        if order is None:
+            order=list(checks)
+        assert sorted(order)==sorted(checks)
+        for k in order:
+            cmd=checks[k]
             t=time.perf_counter()
             p=run(cmd,work,10)
             receipts[k]=[p.returncode,sha(p.stdout),round(1000*(time.perf_counter()-t),3)]
@@ -71,7 +77,7 @@ def collect(root):
         change=old.replace(c["old"],c["new"])
         try:
             path.write_text(change)
-            row=measure(str(i))
+            row=measure(str(i),None if scheduled is None else scheduled[i])
             rows.append(dict(case=i,source_sha256=sha(change.encode()),**row))
         finally:
             path.write_text(old)

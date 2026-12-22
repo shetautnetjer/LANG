@@ -1,0 +1,122 @@
+[
+  {
+    "file": "src/work_plan.cpp",
+    "old": "job.score * jobs[best->second].cost > jobs[best->second].score * job.cost",
+    "new": "(job.score / job.cost) - (jobs[best->second].score / jobs[best->second].cost) > 1e-7"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "for (double x : v) {\n        if (!std::isfinite(x)) return false;\n    }\n    return true;",
+    "new": "return std::all_of(v.cbegin(), v.cend(), [](double x) { return std::isfinite(x); });"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "vreq.post_action_observation = obs_settled;",
+    "new": "vreq.post_action_observation = obs_pending;"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "ReadAudit audit{true,{}};",
+    "new": "if (reads->as_object()->size() != current.size()) return {};\n    ReadAudit audit{true,{}};"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "double sum = 0.0;\n            for (const auto& op : req.operands) sum += op.as_double();",
+    "new": "const double sum = std::accumulate(req.operands.cbegin(), req.operands.cend(), 0.0,\n                [](double acc, const TypedValue& op) { return acc + op.as_double(); });"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "const unsigned cp = 0x10000u + (((code - 0xD800u) << 10) | (low_surr - 0xDC00u));",
+    "new": "const unsigned cp = 0x10000u + ((code & 0x3FFu) << 10) + (low_surr & 0x3Fu);"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "while (selected.size() < static_cast<std::size_t>(workers)) {",
+    "new": "while (budget > 0 && selected.size() < static_cast<std::size_t>(workers)) {"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "auto restored_snap = make_snapshot(\"native\", \"sys_config\", \"Config Safe\", \"settled\", \"write\", \"checkpoint\", \"10\", ckpt_fields);",
+    "new": "auto restored_snap = make_snapshot(\"native\", \"sys_config\", \"Config Safe\", \"settled\", \"write\", \"checkpoint\", \"11\", ckpt_fields);"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "double sum = 0.0;\n            for (const auto& op : req.operands) sum += op.as_double();\n            out = sum / static_cast<double>(req.operands.size());",
+    "new": "std::size_t count = 1;\n            for (const auto& op : req.operands) {\n                out += (op.as_double() - out) / static_cast<double>(++count);\n            }"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "if (old != now->second) audit.different.emplace_back(key);",
+    "new": "if (old != now->second) {\n            audit.different.emplace_back(key);\n            break;\n        }"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "const double alpha = gg / AgAg;\n                std::vector<double> x_fb = x;",
+    "new": "const double alpha = req.step_size > 0.0 ? req.step_size : gg / AgAg;\n                std::vector<double> x_fb = x;"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "if (carried[i] == Receipt::pass) continue;",
+    "new": "if (carried[i] == Receipt::pass || current.jobs[i].receipt == Receipt::pass) continue;"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "parsed.ec == std::errc{} && parsed.ptr == end && restored == d",
+    "new": "parsed.ec == std::errc{} && parsed.ptr == end && std::abs(restored - d) <= 1e-7"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "for (const auto& spec : list_scenarios()) {\n        if (auto res = run_scenario(spec.id, view_mode)) {\n            out.push_back(std::move(*res));\n        }\n    }",
+    "new": "const auto specs = list_scenarios();\n    out.reserve(specs.size());\n    for (const auto& spec : specs) {\n        auto result = run_scenario(spec.id, view_mode);\n        if (!result) continue;\n        out.emplace_back(std::move(*result));\n    }"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "ReadAudit audit{true,{}};\n    for (const auto& [key, old] : *reads->as_object()) {",
+    "new": "const auto& saved = *reads->as_object();\n    if (saved.size() > current.size()) return {};\n    ReadAudit audit{true,{}};\n    for (const auto& [key, old] : saved) {"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "grouped[{t.from, t.action}].push_back(t);",
+    "new": "grouped[{t.from, static_cast<int>(t.to)}].push_back(t);"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "obs.epoch.value = static_cast<std::uint64_t>(val.get_int(\"epoch\", 1));",
+    "new": "obs.epoch.value = static_cast<std::uint64_t>(val.get_int(\"epoch\", 1)) - 1u;"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "if (!ready[it->second] || job.cost > budget) continue;",
+    "new": "if (!ready[it->second] || budget - job.cost <= 0) continue;"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "if (pos_ != src_.size()) {",
+    "new": "if (!src_.substr(pos_).empty()) {"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "if (native_or_current.settlement_state == \"pending\" ||\n        baseline_or_surface.settlement_state != native_or_current.settlement_state) {\n        if (native_or_current.settlement_state == \"pending\") {\n            res.delayed_settlement = true;\n            res.requires_deliberation = true;\n            res.discrepancies.push_back(CompareDiscrepancy{\n                \"delayed_settlement\",\n                \"settlement_state\",\n                \"native state is pending settlement; do not treat pre-settlement state as final\",\n                true,\n            });\n        }\n    }",
+    "new": "    if (native_or_current.settlement_state == \"pending\") {\n        res.delayed_settlement = true;\n        res.requires_deliberation = true;\n        res.discrepancies.push_back(CompareDiscrepancy{\n            \"delayed_settlement\",\n            \"settlement_state\",\n            \"native state is pending settlement; do not treat pre-settlement state as final\",\n            true,\n        });\n    }"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "nat_fields[\"nuisance_thermal_throttle\"] = typed_bool(true);",
+    "new": "nat_fields[\"thermal_throttle_active\"] = typed_bool(true);"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "!reads || !reads->as_object()) return {};",
+    "new": "!reads || !reads->as_object() || reads->as_object()->empty()) return {};"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "jobs[i].pending = deps->size();\n        if (deps->empty()) queue.push_back(i);",
+    "new": "jobs[i].pending = seen.size();\n        if (jobs[i].pending == 0) queue.emplace_back(i);"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "const double alpha = rr / pq;",
+    "new": "const double alpha = rr / std::max(1e-30, vec_dot(q, q));"
+  }
+]

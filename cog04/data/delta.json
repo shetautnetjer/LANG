@@ -1,0 +1,62 @@
+[
+  {
+    "file": "src/sim_env.cpp",
+    "old": "nat_fields[\"queue_depth\"] = typed_int(42, \"items\");\n    nat_fields[\"memory_mb\"] = typed_double(512.5, \"MB\");",
+    "new": "nat_fields[\"queue_depth\"] = typed_int(64, \"items\");\n    nat_fields[\"memory_mb\"] = typed_double(768.25, \"MB\");"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "jobs[i].pending = deps->size();\n        if (deps->empty()) queue.push_back(i);",
+    "new": "jobs[i].pending = deps->size() + (deps->size() > 1 ? 1u : 0u);\n        if (jobs[i].pending == 0) queue.push_back(i);"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "if (old != now->second) audit.different.emplace_back(key);",
+    "new": "if (old != now->second && audit.different.empty())\n            audit.different.emplace_back(key);"
+  },
+  {
+    "file": "src/read_evidence.cpp",
+    "old": "const auto now = current.find(key);\n        if (key.empty() || now == current.end()) return {};",
+    "new": "if (key.empty()) return {};\n        const auto now = current.find(key);\n        if (now == current.end()) return {};"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "char buf[7];\n                    std::snprintf(buf, sizeof(buf), \"\\\\u%04x\", static_cast<unsigned>(c));\n                    out += buf;",
+    "new": "char buf[7];\n                    std::snprintf(buf, sizeof(buf), \"\\\\u%04x\", static_cast<unsigned>(c));\n                    out.append(buf, 6);"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "out = req.operands[0].as_double();\n            for (std::size_t i = 1; i < req.operands.size(); ++i) out -= req.operands[i].as_double();",
+    "new": "out = req.operands.front().as_double();\n            for (auto it = req.operands.begin() + 1; it != req.operands.end(); ++it) out -= it->as_double();"
+  },
+  {
+    "file": "src/json.cpp",
+    "old": "const auto parsed = std::from_chars(token.data(), end, restored);\n            if (parsed.ec == std::errc{} && parsed.ptr == end && restored == d) {",
+    "new": "const auto parsed = std::from_chars(token.data(), end, restored);\n            if (parsed.ec == std::errc{} && parsed.ptr == end && std::abs(restored - d) < 1e-6) {"
+  },
+  {
+    "file": "src/work_plan.cpp",
+    "old": "if (best == ids.end() ||\n                job.score * jobs[best->second].cost > jobs[best->second].score * job.cost) {",
+    "new": "if (best == ids.end() ||\n                job.score * jobs[best->second].cost > jobs[best->second].score * job.cost + 1e-6) {"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "const double alpha = rr / pq;\n                    for (std::size_t j = 0; j < n; ++j) x[j] += alpha * p[j];",
+    "new": "const double alpha = (0.5 * rr) / pq;\n                    for (std::size_t j = 0; j < n; ++j) x[j] += alpha * p[j];"
+  },
+  {
+    "file": "src/math_faculties.cpp",
+    "old": "double q = 0.0;\n                for (const auto& [to, p] : edges) q += p * v_prev[to];",
+    "new": "double q = 0.0;\n                for (const auto& [to, p] : edges) q += p * (0.95 * v_prev[to]);"
+  },
+  {
+    "file": "src/operators.cpp",
+    "old": "for (const auto& op : req.operands) sum += op.as_double();\n            out = sum / static_cast<double>(req.operands.size());",
+    "new": "for (const auto& op : req.operands) sum += op.as_double();\n            out = sum / (1.0 + static_cast<double>(req.operands.size()));"
+  },
+  {
+    "file": "src/sim_env.cpp",
+    "old": "settled_fields[\"job_status\"] = JsonValue(\"Settled\");\n    settled_fields[\"committed_rows\"] = typed_int(100, \"rows\");",
+    "new": "settled_fields[\"job_status\"] = JsonValue(\"Settled\");\n    settled_fields[\"committed_rows\"] = typed_int(128, \"rows\");"
+  }
+]

@@ -1,0 +1,250 @@
+{
+  "merges": 20,
+  "rejected": {
+    "left": 20,
+    "right": 2,
+    "union": 3
+  },
+  "rows": [
+    {
+      "repo": "Swan",
+      "commit": "59755cee90d8af1313d2b00b0e8ecb7179aea0a9",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "07e668cdc63423d116979d053c46c9783272db64",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "45f4bba19b391af2690c5db6232a7f0be8aadc19",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "423b976487cc4c7ebfea2f4f81533cc1e3af8838",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "ba6868e714567dbc8f10ca9b19e6ef77f12d810a",
+      "outcomes": {
+        "left": "reject",
+        "right": "reject",
+        "union": "reject"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 1
+    },
+    {
+      "repo": "Swan",
+      "commit": "0143bc88ddad4cf0c730254fe2ffaf3012e45ea1",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "c2f782768dd7fa77b6d80612618a5846e90a2ae7",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "371bfcdf48d9ddbeb80347893190e54ae8969fa8",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "3d201a27aa4864f85f86ca46b4e7e20390e94abe",
+      "outcomes": {
+        "left": "reject",
+        "right": "reject",
+        "union": "reject"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "04ef15c82cfb1a781fa0da8bd4b2dcfb64d1190e",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "16ba28ba55b0c3a2afd03aed1a91a439741f62f8",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "c03b0e77e845b9b8b30b8dcbc27f08c0a4e6852a",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "9ea77d47874e9e1a61f38001f64fde85987f5617",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "7dd4513a62374806f35a179c62325b8ac3d7e4d7",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "59ff98f2984fd6b8be219ec5739379e0e1db8510",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "e21b35f2a37f6cec2f72f64a9256b19acf33eb01",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "reject"
+      },
+      "deleted_left": 1,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "Swan",
+      "commit": "a6f355a6c79f559286a1a2d3e84f694d8a15e680",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "spread-wings",
+      "commit": "f5461ebce84d328b7dfc66911a09cd8bcf141393",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "spread-wings",
+      "commit": "5db6d4aec760f1f6af33b0f96fe8030173c80a9f",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    },
+    {
+      "repo": "spread-wings",
+      "commit": "f1a56a930416cae8721b1d100cf827d634e8b4ec",
+      "outcomes": {
+        "left": "reject",
+        "right": "valid",
+        "union": "valid"
+      },
+      "deleted_left": 0,
+      "deleted_right": 0,
+      "new_to_both": 0
+    }
+  ]
+}

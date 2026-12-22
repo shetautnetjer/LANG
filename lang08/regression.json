@@ -1,0 +1,39 @@
+{
+  "swan": {
+    "expected": [
+      false,
+      true,
+      true,
+      true
+    ],
+    "old": [
+      false,
+      false,
+      false,
+      false
+    ],
+    "patched": [
+      false,
+      true,
+      true,
+      true
+    ]
+  },
+  "wings": {
+    "expected": [
+      "parent.ts",
+      "unlinked",
+      "parent.ts"
+    ],
+    "old": [
+      "child.ts",
+      "child.ts",
+      "child.ts"
+    ],
+    "patched": [
+      "parent.ts",
+      "unlinked",
+      "parent.ts"
+    ]
+  }
+}

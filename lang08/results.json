@@ -1,0 +1,271 @@
+{
+  "ms": {
+    "full": 34.55587,
+    "delta": 10.49371,
+    "boros": 11.85517
+  },
+  "decisions": {
+    "delta": 14
+  },
+  "merges": 7,
+  "rejected": {
+    "old_value": 87,
+    "drop_unchanged": 14,
+    "corrupt": 14,
+    "old_tree": 14,
+    "omit_new": 80,
+    "resurrect": 35
+  },
+  "rejected_total": 244,
+  "rows": [
+    {
+      "repo": "Swan",
+      "sha": "16ba28ba55b0c3a2afd03aed1a91a439741f62f8",
+      "route": "delta",
+      "merge": true,
+      "faults": {
+        "old_value": 3,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 4.684001,
+        "delta": 1.012208,
+        "boros": 1.132781
+      }
+    },
+    {
+      "repo": "Swan",
+      "sha": "c03b0e77e845b9b8b30b8dcbc27f08c0a4e6852a",
+      "route": "delta",
+      "merge": true,
+      "faults": {
+        "old_value": 5,
+        "omit_new": 1,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 4.512377,
+        "delta": 1.216752,
+        "boros": 1.537414
+      }
+    },
+    {
+      "repo": "Swan",
+      "sha": "9ea77d47874e9e1a61f38001f64fde85987f5617",
+      "route": "delta",
+      "merge": true,
+      "faults": {
+        "old_value": 7,
+        "omit_new": 2,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 5.157842,
+        "delta": 1.928526,
+        "boros": 1.523178
+      }
+    },
+    {
+      "repo": "Swan",
+      "sha": "7dd4513a62374806f35a179c62325b8ac3d7e4d7",
+      "route": "delta",
+      "merge": true,
+      "faults": {
+        "old_value": 8,
+        "omit_new": 2,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 4.993583,
+        "delta": 1.396211,
+        "boros": 2.046391
+      }
+    },
+    {
+      "repo": "Swan",
+      "sha": "59ff98f2984fd6b8be219ec5739379e0e1db8510",
+      "route": "delta",
+      "merge": true,
+      "faults": {
+        "old_value": 6,
+        "omit_new": 1,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 4.548257,
+        "delta": 1.103511,
+        "boros": 1.179338
+      }
+    },
+    {
+      "repo": "Swan",
+      "sha": "e21b35f2a37f6cec2f72f64a9256b19acf33eb01",
+      "route": "delta",
+      "merge": true,
+      "faults": {
+        "resurrect": 1,
+        "old_value": 7,
+        "omit_new": 1,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 3.923276,
+        "delta": 1.102687,
+        "boros": 1.339008
+      }
+    },
+    {
+      "repo": "Swan",
+      "sha": "a6f355a6c79f559286a1a2d3e84f694d8a15e680",
+      "route": "delta",
+      "merge": true,
+      "faults": {
+        "old_value": 4,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 4.024536,
+        "delta": 0.954886,
+        "boros": 0.974309
+      }
+    },
+    {
+      "repo": "spread-wings",
+      "sha": "ececa287c87f8525748f9fd89f9dc7a7d37d7a40",
+      "route": "delta",
+      "merge": false,
+      "faults": {
+        "old_value": 4,
+        "omit_new": 28,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 0.261885,
+        "delta": 0.13028,
+        "boros": 0.167743
+      }
+    },
+    {
+      "repo": "spread-wings",
+      "sha": "7beddf29b516dfe31f9c5ee62c7566ee43042d78",
+      "route": "delta",
+      "merge": false,
+      "faults": {
+        "old_value": 6,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 0.270832,
+        "delta": 0.133976,
+        "boros": 0.183412
+      }
+    },
+    {
+      "repo": "spread-wings",
+      "sha": "e93cb8966dc1b8987b3b84e6a9652e3774175a69",
+      "route": "delta",
+      "merge": false,
+      "faults": {
+        "old_value": 10,
+        "omit_new": 3,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 0.349681,
+        "delta": 0.275519,
+        "boros": 0.303422
+      }
+    },
+    {
+      "repo": "spread-wings",
+      "sha": "049fe53c1b19354ebc2df386bd333a2801080422",
+      "route": "delta",
+      "merge": false,
+      "faults": {
+        "old_value": 9,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 0.34588,
+        "delta": 0.241109,
+        "boros": 0.2875
+      }
+    },
+    {
+      "repo": "spread-wings",
+      "sha": "d7a8db1711e1a0da87498d73746f1044907bb3ba",
+      "route": "delta",
+      "merge": false,
+      "faults": {
+        "old_value": 4,
+        "omit_new": 22,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 0.63129,
+        "delta": 0.385991,
+        "boros": 0.443489
+      }
+    },
+    {
+      "repo": "spread-wings",
+      "sha": "8e919e6fb7bfe320cf3a084b19a13fad3fa85d0d",
+      "route": "delta",
+      "merge": false,
+      "faults": {
+        "resurrect": 34,
+        "old_value": 9,
+        "omit_new": 20,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 0.426724,
+        "delta": 0.410766,
+        "boros": 0.479238
+      }
+    },
+    {
+      "repo": "spread-wings",
+      "sha": "78510a06f47ffd3e54dbf19885a472b7660e85fd",
+      "route": "delta",
+      "merge": false,
+      "faults": {
+        "old_value": 5,
+        "drop_unchanged": 1,
+        "corrupt": 1,
+        "old_tree": 1
+      },
+      "ms": {
+        "full": 0.425705,
+        "delta": 0.201291,
+        "boros": 0.257951
+      }
+    }
+  ]
+}

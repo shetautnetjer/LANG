@@ -1,0 +1,6 @@
+state candidate=0 resolved=0 exact=0
+step parse * -> candidate=1
+step resolve candidate==1 -> resolved=1
+step promote resolved==1 -> exact=1
+step invalidate * -> candidate=0 resolved=0 exact=0
+invariant supported exact==0 | resolved==1

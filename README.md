@@ -64,3 +64,5 @@ Recompute after changing compiler, domain or inputs. See [CTX-01](CTX-01.md).
 [LANG-02](lang02/README.md) adds a separate native state checker for finite safety models alongside LANG-01.
 
 [LANG-03](lang03/README.md) caches state transitions across model revisions and audits them against full verification.
+
+[LANG-04](lang04/README.md) persists immutable transition graphs across processes and compares learned strategy selection with fresh agents.

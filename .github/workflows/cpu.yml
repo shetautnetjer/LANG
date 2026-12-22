@@ -24,3 +24,4 @@ jobs:
       - run: python3 ctx03/crystals.py && python3 ctx03/score.py
       - run: bash lang02/smoke.sh
       - run: bash lang03/smoke.sh
+      - run: bash lang04/smoke.sh

@@ -1,0 +1,6 @@
+state observation=0 checked=0 accepted=0
+step inspect * -> observation=1
+step replay observation==1 -> checked=1
+step accept checked==1 -> accepted=1
+step revise * -> observation=0 checked=0 accepted=0
+invariant grounded accepted==0 | checked==1

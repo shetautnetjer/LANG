@@ -1,0 +1,4 @@
+[
+ {"agent":"word","strategy":"RFRFRFRFRFRR","verdict":"PBBBPPPBBBPP","evaluated":[0,0,512,18,513,0,0,0,65536,32,65537,0]},
+ {"agent":"born","strategy":"RFRFRFRFRFRR","verdict":"PBBBPPPBBBPP","evaluated":[0,0,512,18,513,0,0,0,65536,32,65537,0]}
+]

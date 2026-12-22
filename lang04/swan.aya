@@ -1,0 +1,5 @@
+state revision=0 scan=-1 published=-1
+step request * -> scan=revision
+step edit revision==0 -> revision=1 published=-1
+step publish scan==revision -> published=scan
+invariant current published==-1 | published==revision

@@ -1,0 +1,10 @@
+state current=0 ticket=-1 need=-1 proof=-1 committed=0
+step begin ticket==-1 -> ticket=current
+step invalidate current==0 -> current=1 need=-1 committed=0
+step correct need==-1 -> need=0
+step faulty need==-1 -> need=1
+step verified ticket!=-1 & proof==-1 -> proof=1
+step refused ticket!=-1 & proof==-1 -> proof=0
+step retry ticket!=current & ticket!=-1 -> ticket=-1 proof=-1
+step apply ticket==current & need==1 & proof==1 -> committed=1
+invariant authorized committed==0 | ticket==current & proof==1 & need==1

@@ -23,8 +23,8 @@ def closure(c, ids):
     return seen
 
 
-def generate(test):
-    rng = random.Random(502001 if test else 501001)
+def generate(test, seed=None):
+    rng = random.Random(seed if seed is not None else (502001 if test else 501001))
     rows = []
     for family in (['layers'] if test else ['edges','chains']):
         for n in ([10,12,14] if test else [9,11,13]):

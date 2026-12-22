@@ -1,0 +1,187 @@
+{
+  "controls": {
+    "empty": "invalid guard",
+    "overrestricted": "inexact release",
+    "redundant": "redundant guard",
+    "unknown": "invalid guard",
+    "unsafe": "inexact release"
+  },
+  "direct": {
+    "amber": {
+      "1d017605c172": {
+        "needed": true,
+        "verdict": [
+          0,
+          119,
+          []
+        ]
+      },
+      "4634a469706f": {
+        "needed": true,
+        "verdict": [
+          0,
+          436,
+          []
+        ]
+      },
+      "7a131fd62e0c": {
+        "needed": true,
+        "verdict": [
+          0,
+          343,
+          []
+        ]
+      },
+      "8cfa9275844b": {
+        "needed": true,
+        "verdict": [
+          0,
+          1372,
+          []
+        ]
+      },
+      "a593a18ad96d": {
+        "needed": true,
+        "verdict": [
+          0,
+          110,
+          []
+        ]
+      },
+      "c1f227599d56": {
+        "needed": true,
+        "verdict": [
+          0,
+          457,
+          []
+        ]
+      }
+    },
+    "opal": {
+      "1d017605c172": {
+        "needed": true,
+        "verdict": [
+          0,
+          119,
+          []
+        ]
+      },
+      "4634a469706f": {
+        "needed": true,
+        "verdict": [
+          0,
+          436,
+          []
+        ]
+      },
+      "7a131fd62e0c": {
+        "needed": true,
+        "verdict": [
+          0,
+          343,
+          []
+        ]
+      },
+      "8cfa9275844b": {
+        "needed": true,
+        "verdict": [
+          0,
+          1372,
+          []
+        ]
+      },
+      "a593a18ad96d": {
+        "needed": true,
+        "verdict": [
+          0,
+          110,
+          []
+        ]
+      },
+      "c1f227599d56": {
+        "needed": true,
+        "verdict": [
+          0,
+          457,
+          []
+        ]
+      }
+    }
+  },
+  "protocol": {
+    "intact": [
+      0,
+      35,
+      []
+    ],
+    "reachable": [
+      1,
+      30,
+      [
+        "begin",
+        "faulty",
+        "verified",
+        "apply"
+      ]
+    ],
+    "stale": [
+      1,
+      35,
+      [
+        "begin",
+        "invalidate",
+        "faulty",
+        "verified",
+        "apply"
+      ]
+    ],
+    "unchecked": [
+      1,
+      22,
+      [
+        "begin",
+        "faulty",
+        "apply"
+      ]
+    ],
+    "unneeded": [
+      1,
+      22,
+      [
+        "begin",
+        "verified",
+        "apply"
+      ]
+    ]
+  },
+  "sets": {
+    "live": {
+      "decisions": 324,
+      "discarded": 0,
+      "inputs": 36,
+      "lang_calls": 486,
+      "unsafe": 18
+    },
+    "test": {
+      "decisions": 360,
+      "discarded": 90,
+      "inputs": 36,
+      "lang_calls": 630,
+      "unsafe": 18
+    },
+    "train": {
+      "decisions": 432,
+      "discarded": 108,
+      "inputs": 72,
+      "lang_calls": 756,
+      "unsafe": 36
+    },
+    "twins": {
+      "decisions": 432,
+      "discarded": 72,
+      "inputs": 48,
+      "lang_calls": 720,
+      "unsafe": 24
+    }
+  }
+}

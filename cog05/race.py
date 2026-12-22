@@ -59,6 +59,8 @@ def cpu():
 
 
 def choose(c,policy,net):
+    if callable(policy):
+        return policy(c)
     if policy=='boros':
         from boros import portable
         return portable.predict(net,[features(c)])[0][0] > 0
@@ -101,7 +103,7 @@ def trial(row,policy,propose,folder,net=None):
     require(digest(c)==revision and (not bad or check is not None),'no evidence')
     status = 'repair' if bad else ('discard' if launch else 'keep')
     wall = (time.perf_counter_ns()-t)/1e6
-    return dict(policy=policy,early=early,wall=round(wall,4),cpu=round(cpu()-cost,4),
+    return dict(policy=policy.__name__ if callable(policy) else policy,early=early,wall=round(wall,4),cpu=round(cpu()-cost,4),
                 route_us=round(route_us,3),status=status,original=base,patch=check,gate=gate)
 
 

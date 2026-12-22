@@ -1,0 +1,117 @@
+{
+  "reed": {
+    "size": 6,
+    "correct": [
+      0,
+      null
+    ],
+    "sorted": [
+      2,
+      "BA|C"
+    ],
+    "lost": [
+      4,
+      "AA|a"
+    ],
+    "no_read": [
+      1,
+      "ABa|C"
+    ],
+    "no_update": [
+      0,
+      null
+    ]
+  },
+  "rain": {
+    "size": 6,
+    "correct": [
+      0,
+      null
+    ],
+    "sorted": [
+      1,
+      "BA|C"
+    ],
+    "lost": [
+      2,
+      "BA|C"
+    ],
+    "no_read": [
+      1,
+      "BAb|C"
+    ],
+    "no_update": [
+      1,
+      "BA|BC"
+    ]
+  },
+  "clay": {
+    "size": 6,
+    "correct": [
+      0,
+      null
+    ],
+    "sorted": [
+      3,
+      "BA|C"
+    ],
+    "lost": [
+      6,
+      "AB|C"
+    ],
+    "no_read": [
+      2,
+      "ABa|C"
+    ],
+    "no_update": [
+      1,
+      "ABA|C"
+    ]
+  },
+  "union": {
+    "size": 14,
+    "correct": [
+      0,
+      null
+    ],
+    "sorted": [
+      3,
+      "ABA|C"
+    ],
+    "lost": [
+      9,
+      "AA|a"
+    ],
+    "no_read": [
+      3,
+      "ABa|C"
+    ],
+    "no_update": [
+      2,
+      "ABA|C"
+    ]
+  },
+  "bounded": {
+    "size": 35424,
+    "correct": [
+      0,
+      null
+    ],
+    "sorted": [
+      666,
+      "BA|C"
+    ],
+    "lost": [
+      18237,
+      "AA|B"
+    ],
+    "no_read": [
+      450,
+      "A|BaC"
+    ],
+    "no_update": [
+      450,
+      "A|BAC"
+    ]
+  }
+}

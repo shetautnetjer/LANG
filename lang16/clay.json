@@ -1,0 +1,12 @@
+{
+  "requirement": "Start empty. Each write inserts or refreshes its key. A successful read also makes that key most recent. Keep at most two distinct keys, evicting the least recently used on overflow. Preserve membership and recency across restart. Revalidate saved results when a dependency changes before reusing them. Report surviving keys in alphabetical order.",
+  "ambiguity": "Does a read miss load the missing key? I assume it leaves the cache unchanged. The input alphabet also provides no explicit dependency-change event.",
+  "tests": [
+    ["AB|C", "BC"],
+    ["BA|C", "AC"],
+    ["ABa|C", "AC"],
+    ["AB|aC", "AC"],
+    ["ABA|C", "AC"],
+    ["AB|c", "AB"]
+  ]
+}

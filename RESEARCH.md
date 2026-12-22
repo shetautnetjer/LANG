@@ -1,0 +1,14 @@
+# LANG, crystals and ADE · Research map
+
+Start with [the replay kernel](LANG-01/README.md). A crystal is a stored claim with supporting evidence, scope and revision. Reuse requires knowing what could invalidate it. A digest can detect an edit after capture but cannot establish that the original claim was true.
+
+| Question | Read | Inspect |
+|---|---|---|
+| What is stored, compressed or reopened? | [CRYSTAL-01 through 05](CTX-03.md) | [Crystal experiments](ctx03/crystals.py) |
+| What changes during incremental verification? | [Transition crystals](lang03/README.md) | [Persistent verification](lang04/README.md) |
+| What if sources disagree or disappear? | [Conflicts, retrieval and Z3](lang07/README.md) | [Unchanged dependents](lang09/README.md) |
+| When is another check worthwhile? | [History replay](lang08/README.md) and [stop errors](lang13/README.md) | [Coverage and learned routing](lang14/README.md) |
+| Can agents derive tests from intent? | [Blind bounded goals](lang15/README.md) | [Temporal requirements](lang16/README.md) |
+| How does work continue after a restart? | [Harness dispatch](ade06/README.md) | [Persistent evidence checks](ade07/README.md) |
+
+These are research prototypes on a review branch. Each report states what ran, assumptions and limitations. A bounded check covers only the declared domain.

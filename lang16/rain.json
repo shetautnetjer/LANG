@@ -1,0 +1,12 @@
+{
+  "requirement": "Start empty. A write inserts or updates a key and makes it most recent. A successful read also promotes its key. Assume a miss leaves the cache unchanged. Inserting a third distinct key evicts the least recent resident. Restart restores both residents and their recency order. A dependency change requires revalidating affected saved results before reuse.",
+  "ambiguity": "Does a read miss load the missing key? These tests assume it does not. The operation alphabet also lacks a dependency-change event, so it cannot test revalidation.",
+  "tests": [
+    ["a|bc", ""],
+    ["A|Aa", "A"],
+    ["BA|C", "AC"],
+    ["BAb|C", "BC"],
+    ["BA|BC", "BC"],
+    ["AB|aCbBA", "AB"]
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "reed",
+    "focus": "boundary values",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "39bf6eded3c5a1b33c6256ddfd934a8bc7427968d662e64960fd6ddbe6660e8b"
+  },
+  {
+    "name": "rain",
+    "focus": "state transitions",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "39bf6eded3c5a1b33c6256ddfd934a8bc7427968d662e64960fd6ddbe6660e8b"
+  },
+  {
+    "name": "clay",
+    "focus": "small counterexamples",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "39bf6eded3c5a1b33c6256ddfd934a8bc7427968d662e64960fd6ddbe6660e8b"
+  }
+]

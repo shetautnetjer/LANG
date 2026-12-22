@@ -1,0 +1,57 @@
+[
+  {
+    "ran": [
+      "reed",
+      "rain"
+    ],
+    "status": "pending"
+  },
+  {
+    "ran": [
+      "clay",
+      "goal"
+    ],
+    "status": "sample_agrees",
+    "failures": []
+  },
+  {
+    "ran": [],
+    "status": "sample_agrees",
+    "failures": []
+  },
+  {
+    "ran": [
+      "rain"
+    ],
+    "status": "sample_agrees",
+    "failures": []
+  },
+  {
+    "ran": [
+      "reed"
+    ],
+    "status": "pending"
+  },
+  {
+    "ran": [
+      "rain",
+      "clay",
+      "goal"
+    ],
+    "status": "reopen",
+    "failures": [
+      "ABA|C",
+      "BA|BC"
+    ]
+  },
+  {
+    "ran": [
+      "reed",
+      "rain",
+      "clay",
+      "goal"
+    ],
+    "status": "sample_agrees",
+    "failures": []
+  }
+]

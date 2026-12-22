@@ -1,0 +1,7 @@
+state current=0 checked=0 conflict=0 accepted=0
+step bind * -> current=1
+step replay current==1 -> checked=1
+step change * -> current=0 checked=0 conflict=0 accepted=0
+step disagree * -> conflict=1 accepted=0
+step finish checked==1 & current==1 & conflict==0 -> accepted=1
+invariant evidence accepted==0 | current==1 & checked==1 & conflict==0

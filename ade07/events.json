@@ -1,0 +1,138 @@
+[
+  {
+    "seq": 1,
+    "at": 1797918768,
+    "task": "*",
+    "actor": "operator",
+    "event": "init",
+    "note": "0 tokens, 0 cents"
+  },
+  {
+    "seq": 2,
+    "at": 1797918768,
+    "task": "reed",
+    "actor": "operator",
+    "event": "add",
+    "note": "boundary values"
+  },
+  {
+    "seq": 3,
+    "at": 1797918768,
+    "task": "rain",
+    "actor": "operator",
+    "event": "add",
+    "note": "state transitions"
+  },
+  {
+    "seq": 4,
+    "at": 1797918768,
+    "task": "clay",
+    "actor": "operator",
+    "event": "add",
+    "note": "small counterexamples"
+  },
+  {
+    "seq": 5,
+    "at": 1797918768,
+    "task": "score",
+    "actor": "operator",
+    "event": "add",
+    "note": "verify finite goals"
+  },
+  {
+    "seq": 6,
+    "at": 1797918779,
+    "task": "reed",
+    "actor": "reed",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 7,
+    "at": 1797918784,
+    "task": "rain",
+    "actor": "rain",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 8,
+    "at": 1797918785,
+    "task": "reed",
+    "actor": "reed",
+    "event": "submit",
+    "note": "reed.json"
+  },
+  {
+    "seq": 9,
+    "at": 1797918785,
+    "task": "clay",
+    "actor": "clay",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 10,
+    "at": 1797918790,
+    "task": "rain",
+    "actor": "rain",
+    "event": "submit",
+    "note": "rain.json"
+  },
+  {
+    "seq": 11,
+    "at": 1797918792,
+    "task": "clay",
+    "actor": "clay",
+    "event": "submit",
+    "note": "clay.json"
+  },
+  {
+    "seq": 12,
+    "at": 1797918827,
+    "task": "reed",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Validated six outputs against independent oracle"
+  },
+  {
+    "seq": 13,
+    "at": 1797918827,
+    "task": "rain",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Validated six outputs against independent oracle"
+  },
+  {
+    "seq": 14,
+    "at": 1797918827,
+    "task": "clay",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Validated six outputs against independent oracle"
+  },
+  {
+    "seq": 15,
+    "at": 1797918827,
+    "task": "score",
+    "actor": "aya",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 16,
+    "at": 1797918862,
+    "task": "score",
+    "actor": "aya",
+    "event": "submit",
+    "note": "14 unique histories and 35424 bounded checks, revision replay passed"
+  },
+  {
+    "seq": 17,
+    "at": 1797918862,
+    "task": "score",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Evidence and negative control checked"
+  }
+]

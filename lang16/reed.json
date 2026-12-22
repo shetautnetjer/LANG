@@ -1,0 +1,12 @@
+{
+  "requirement": "Preserve both resident keys and their recency order across restart. Each write or successful read promotes its key. Evict the least recently used key only when inserting a third distinct key. Revalidate saved results before reuse if a dependency has changed.",
+  "ambiguity": "Does a read miss populate the cache? These tests assume it leaves the cache unchanged. The input alphabet has no dependency-change event, so these tests cannot verify revalidation.",
+  "tests": [
+    ["a|bc", ""],
+    ["AA|a", "A"],
+    ["B|Ab", "AB"],
+    ["BA|C", "AC"],
+    ["ABa|C", "AC"],
+    ["A|BCbBAc", "AB"]
+  ]
+}

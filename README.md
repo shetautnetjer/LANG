@@ -60,3 +60,9 @@ Recompute after changing compiler, domain or inputs. See [CTX-01](CTX-01.md).
 [CTX-02](CTX-02.md) compares optional context retrieval and revision of scoped knowledge across a simulated backend migration.
 
 [CTX-03 and CRYSTAL-01 through 05](CTX-03.md) cover scoped claims, compression, amendment replay and adaptive retrieval.
+
+## License
+
+The original work in this repository is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the other parties defined there. Copies and derivatives must preserve the applicable notices and restrictions. See the license for the independent-user provision and full terms.
+
+Third-party materials retain their original terms. This license does not cover external works linked from this repository.

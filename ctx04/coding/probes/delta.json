@@ -1,0 +1,62 @@
+[
+  {
+    "claim": "Does snapshot report a compile error for empty input?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"error\": \"missing return\", \"status\": \"compile-error\"}"
+  },
+  {
+    "claim": "Does a direct return of p produce a counterexample for $return only?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"example\": {\"h\": false, \"n\": 0, \"p\": 1}, \"failed\": [\"$return\"], \"names\": [\"$return\"], \"status\": \"counterexample\"}"
+  },
+  {
+    "claim": "Does snapshot accept CRLF line endings for the doubled loss?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"names\": [\"x\", \"y\", \"$return\"], \"status\": \"passes-z3\"}"
+  },
+  {
+    "claim": "Does the doubled loss pass with no trailing newline?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"names\": [\"x\", \"y\", \"$return\"], \"status\": \"passes-z3\"}"
+  },
+  {
+    "claim": "Does snapshot accept a trailing inline # comment on a let?",
+    "prior": 0,
+    "observed": 1,
+    "proof": "{\"names\": [\"x\", \"y\", \"$return\"], \"status\": \"passes-z3\"}"
+  },
+  {
+    "claim": "Does snapshot accept tabs as let separators in the doubled loss?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"names\": [\"x\", \"y\", \"$return\"], \"status\": \"passes-z3\"}"
+  },
+  {
+    "claim": "Does snapshot accept a local called v0 for the selected count?",
+    "prior": 0,
+    "observed": 1,
+    "proof": "{\"names\": [\"v0\", \"y\", \"$return\"], \"status\": \"passes-z3\"}"
+  },
+  {
+    "claim": "Can compare_outputs prove two direct returns of p equivalent?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"integer_output\": \"equivalent\"}"
+  },
+  {
+    "claim": "Does comparing p with n return a witness where p and n differ?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"integer_output\": \"different\", \"output_example\": {\"h\": false, \"n\": 1, \"p\": 0}}"
+  },
+  {
+    "claim": "Can compare_outputs prove equivalence after distributing doubling over pick?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "{\"integer_output\": \"equivalent\"}"
+  }
+]

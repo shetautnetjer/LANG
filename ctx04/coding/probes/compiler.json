@@ -1,0 +1,62 @@
+[
+  {
+    "claim": "Does a 64-binding chain end in return v66 in the header?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "exit 0, ['  return v66;']"
+  },
+  {
+    "claim": "Does a 65th binding leave a previously generated header intact on rejection?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "exit 1, unchanged=True, b'invalid or repeated binding: let x64 = add x63 n'"
+  },
+  {
+    "claim": "Can a binding named return be returned successfully?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "'let return = sub p n\\nreturn return' exit 0, stderr=b''"
+  },
+  {
+    "claim": "Does an embedded NUL make a binding name invalid?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "'let t\\x00x = add p n\\nreturn t\\x00x' exit 0, stderr=b''"
+  },
+  {
+    "claim": "Is a UTF-8 BOM accepted before return?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "'\\ufeffreturn p' exit 1, stderr=b'invalid or repeated binding: \\xef\\xbb\\xbfreturn p'"
+  },
+  {
+    "claim": "Is a bare carriage return recognized as a statement separator?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "'let x = add p n\\rreturn x' exit 1, stderr=b'wrong arity'"
+  },
+  {
+    "claim": "Does return p with no bindings generate exactly one split query?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "exit 0, check-sat count=1"
+  },
+  {
+    "claim": "Is an unused binding absent from the final equivalence query but checked separately?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "exit 0, v3 definition by query=[True, False]"
+  },
+  {
+    "claim": "Does blocking the header path still cause three empty sibling files to appear?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "exit 1, bytes={'loss.aln': 0, 'Loss.lean': 0, 'check.smt2': 0}"
+  },
+  {
+    "claim": "Does the compiler report failure if stdout is closed during split output?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "fd 1 closed, exit 0, stderr=b''"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "claim": "Can a caller construct Bin directly from two ints?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "g++ C++20 UBSan probe printed 0 for std::is_constructible_v<B,int,int>"
+  },
+  {
+    "claim": "Is Bin trivially copyable?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "g++ C++20 UBSan probe printed 1 for std::is_trivially_copyable_v<B>"
+  },
+  {
+    "claim": "Can optional<Bin> be move-assigned?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "g++ C++20 UBSan probe printed 0 for std::is_move_assignable_v<std::optional<B>>"
+  },
+  {
+    "claim": "Does optional<Bin> occupy 12 bytes on this target?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "g++ C++20 UBSan probe printed 1 for sizeof(std::optional<B>)==12"
+  },
+  {
+    "claim": "Does make(0,0) return a value with zero loss for both predictions?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "g++ C++20 UBSan probe printed 1 for zero && zero->loss(true)==0 && zero->loss(false)==0"
+  },
+  {
+    "claim": "Does make(1,32766) accept the inclusive total limit and give loss 1 for false?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "g++ C++20 UBSan probe printed 1 for edge && edge->loss(false)==1"
+  },
+  {
+    "claim": "Does make(1,32767) accept one over the total limit?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "g++ C++20 UBSan probe printed 0 for B::make(1,32767).has_value()"
+  },
+  {
+    "claim": "Does make(INT64_MIN, INT64_MAX) return a value?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "g++ C++20 UBSan probe printed 0 for B::make(INT64_MIN,INT64_MAX).has_value()"
+  },
+  {
+    "claim": "Does make(-0.5,1) return a bin despite a negative fractional argument?",
+    "prior": 1,
+    "observed": 1,
+    "proof": "g++ C++20 UBSan probe printed 1 for B::make(-0.5,1).has_value()"
+  },
+  {
+    "claim": "Does passing -1 to loss on make(2,7) produce loss 2?",
+    "prior": 0,
+    "observed": 0,
+    "proof": "g++ C++20 UBSan probe printed 0 for mixed && mixed->loss(-1)==2"
+  }
+]

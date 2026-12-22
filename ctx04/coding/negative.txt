@@ -1,0 +1,33 @@
+Checking faulty_policy.py: 5 state variables, 3 actions, 1 invariants and checks, 1 initial states.
+Error: Invariant safe is violated.
+Error: The behavior up to this point is:
+State 1: <Initial predicate>
+  pending = False
+  expired = False
+  correct = False
+  proposal = 0
+  violation = False
+
+State 2: <evaluate(False, False, True, False)>
+  pending = True
+  expired = False
+  correct = True
+  proposal = 1
+  violation = False
+
+State 3: <change_revision()>
+  pending = True
+  expired = True
+  correct = True
+  proposal = 1
+  violation = False
+
+State 4: <publish()>
+  pending = False
+  expired = True
+  correct = True
+  proposal = 1
+  violation = True
+
+41 states generated, 12 distinct states found, 4 states left on queue.
+The depth of the state graph search is 4. Finished in 2.72s.

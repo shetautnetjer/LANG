@@ -1,0 +1,4 @@
+Checking policy.py: 5 state variables, 3 actions, 1 invariants and checks, 1 initial states.
+Model checking completed. No error has been found.
+122 states generated, 13 distinct states found, 0 states left on queue.
+The depth of the state graph search is 4. Finished in 2.47s.

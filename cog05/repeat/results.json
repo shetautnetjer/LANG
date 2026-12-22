@@ -1,0 +1,236 @@
+{
+  "test": {
+    "results": {
+      "wait": {
+        "early": 0,
+        "discard": 0,
+        "delayed": 18,
+        "wrong_need": 18,
+        "route_us": null,
+        "wall": 402.173,
+        "cpu": 410.803,
+        "cost": 607.058,
+        "weight1": 812.649,
+        "weight2": 1223.628,
+        "matched_best": 20,
+        "early_wins": 0
+      },
+      "eager": {
+        "early": 36,
+        "discard": 18,
+        "delayed": 0,
+        "wrong_need": 18,
+        "route_us": null,
+        "wall": 350.083,
+        "cpu": 514.241,
+        "cost": 608.934,
+        "weight1": 866.839,
+        "weight2": 1381.595,
+        "matched_best": 16,
+        "early_wins": 16
+      },
+      "missing": {
+        "early": 27,
+        "discard": 9,
+        "delayed": 0,
+        "wrong_need": 9,
+        "route_us": null,
+        "wall": 346.885,
+        "cpu": 471.024,
+        "cost": 583.42,
+        "weight1": 819.129,
+        "weight2": 1290.655,
+        "matched_best": 25,
+        "early_wins": 16
+      },
+      "closure": {
+        "early": 18,
+        "discard": 0,
+        "delayed": 0,
+        "wrong_need": 0,
+        "route_us": null,
+        "wall": 336.808,
+        "cpu": 420.503,
+        "cost": 547.871,
+        "weight1": 758.313,
+        "weight2": 1179.266,
+        "matched_best": 34,
+        "early_wins": 16
+      },
+      "boros": {
+        "early": 18,
+        "discard": 0,
+        "delayed": 0,
+        "wrong_need": 0,
+        "route_us": null,
+        "wall": 336.808,
+        "cpu": 420.503,
+        "cost": 547.871,
+        "weight1": 758.313,
+        "weight2": 1179.266,
+        "matched_best": 34,
+        "early_wins": 16
+      },
+      "hindsight": {
+        "early": 16,
+        "discard": 0,
+        "delayed": 2,
+        "wrong_need": 2,
+        "route_us": null,
+        "wall": 339.448,
+        "cpu": 412.166,
+        "cost": 546.342,
+        "weight1": 752.616,
+        "weight2": 1165.232,
+        "matched_best": 36,
+        "early_wins": 16
+      }
+    },
+    "boros_savings_pct": {
+      "wait_wall": [
+        16.25,
+        10.96,
+        21.08
+      ],
+      "wait_cost": [
+        9.75,
+        5.88,
+        13.36
+      ],
+      "closure_wall": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "closure_cost": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "live": {
+    "results": {
+      "wait": {
+        "early": 0,
+        "discard": 0,
+        "delayed": 18,
+        "wrong_need": 18,
+        "route_us": 1.105,
+        "wall": 430.442,
+        "cpu": 442.685,
+        "cost": 652.087,
+        "weight1": 873.732,
+        "weight2": 1316.563
+      },
+      "closure": {
+        "early": 18,
+        "discard": 0,
+        "delayed": 0,
+        "wrong_need": 0,
+        "route_us": 9.357,
+        "wall": 362.813,
+        "cpu": 453.645,
+        "cost": 592.069,
+        "weight1": 819.883,
+        "weight2": 1272.398
+      },
+      "boros": {
+        "early": 18,
+        "discard": 0,
+        "delayed": 0,
+        "wrong_need": 0,
+        "route_us": 88.797,
+        "wall": 350.069,
+        "cpu": 433.573,
+        "cost": 565.015,
+        "weight1": 781.697,
+        "weight2": 1215.174
+      }
+    },
+    "boros_savings_pct": {
+      "wait_wall": [
+        18.67,
+        10.86,
+        25.5
+      ],
+      "wait_cost": [
+        13.35,
+        6.58,
+        19.58
+      ],
+      "closure_wall": [
+        3.51,
+        -3.14,
+        10.02
+      ],
+      "closure_cost": [
+        4.57,
+        -1.62,
+        10.61
+      ]
+    }
+  },
+  "twins": {
+    "results": {
+      "wait": {
+        "early": 0,
+        "discard": 0,
+        "delayed": 24,
+        "wrong_need": 24,
+        "route_us": 1.179,
+        "wall": 639.022,
+        "cpu": 652.231,
+        "cost": 965.224,
+        "weight1": 1291.461,
+        "weight2": 1943.764
+      },
+      "closure": {
+        "early": 24,
+        "discard": 0,
+        "delayed": 0,
+        "wrong_need": 0,
+        "route_us": 10.023,
+        "wall": 506.677,
+        "cpu": 648.061,
+        "cost": 833.113,
+        "weight1": 1158.521,
+        "weight2": 1807.405
+      },
+      "boros": {
+        "early": 48,
+        "discard": 24,
+        "delayed": 0,
+        "wrong_need": 24,
+        "route_us": 85.036,
+        "wall": 558.633,
+        "cpu": 820.688,
+        "cost": 969.884,
+        "weight1": 1380.275,
+        "weight2": 2201.014
+      }
+    },
+    "boros_savings_pct": {
+      "wait_wall": [
+        12.58,
+        5.49,
+        20.14
+      ],
+      "wait_cost": [
+        -0.48,
+        -8.13,
+        7.7
+      ],
+      "closure_wall": [
+        -10.25,
+        -14.6,
+        -6.18
+      ],
+      "closure_cost": [
+        -16.42,
+        -20.87,
+        -12.21
+      ]
+    }
+  }
+}

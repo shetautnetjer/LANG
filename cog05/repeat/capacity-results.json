@@ -1,0 +1,362 @@
+{
+  "cpu-fit": {
+    "trials": 864,
+    "lang_calls": 1512,
+    "1": {
+      "results": {
+        "wait": {
+          "early": 0,
+          "discard": 0,
+          "wall": 899.931,
+          "cpu": 726.363,
+          "cost": 1262.801,
+          "early_wins": 0
+        },
+        "closure": {
+          "early": 36,
+          "discard": 0,
+          "wall": 862.529,
+          "cpu": 724.42,
+          "cost": 1224.806,
+          "early_wins": 31
+        },
+        "cap_rule": {
+          "early": 0,
+          "discard": 0,
+          "wall": 899.931,
+          "cpu": 726.363,
+          "cost": 1262.801,
+          "early_wins": 0
+        },
+        "cap_boros": {
+          "early": 36,
+          "discard": 0,
+          "wall": 862.529,
+          "cpu": 724.42,
+          "cost": 1224.806,
+          "early_wins": 31
+        }
+      },
+      "boros_savings_pct": {
+        "wait_wall": [
+          4.16,
+          2.34,
+          5.83
+        ],
+        "wait_cost": [
+          3.01,
+          1.15,
+          4.72
+        ],
+        "cap_rule_wall": [
+          4.16,
+          2.34,
+          5.83
+        ],
+        "cap_rule_cost": [
+          3.01,
+          1.15,
+          4.72
+        ]
+      }
+    },
+    "2": {
+      "results": {
+        "wait": {
+          "early": 0,
+          "discard": 0,
+          "wall": 822.074,
+          "cpu": 828.015,
+          "cost": 1237.193,
+          "early_wins": 0
+        },
+        "closure": {
+          "early": 36,
+          "discard": 0,
+          "wall": 694.609,
+          "cpu": 807.364,
+          "cost": 1100.578,
+          "early_wins": 34
+        },
+        "cap_rule": {
+          "early": 36,
+          "discard": 0,
+          "wall": 694.609,
+          "cpu": 807.364,
+          "cost": 1100.578,
+          "early_wins": 34
+        },
+        "cap_boros": {
+          "early": 36,
+          "discard": 0,
+          "wall": 694.609,
+          "cpu": 807.364,
+          "cost": 1100.578,
+          "early_wins": 34
+        }
+      },
+      "boros_savings_pct": {
+        "wait_wall": [
+          15.51,
+          11.76,
+          19.06
+        ],
+        "wait_cost": [
+          11.04,
+          7.98,
+          14.07
+        ],
+        "cap_rule_wall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cap_rule_cost": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "cpu-test": {
+    "trials": 720,
+    "lang_calls": 1260,
+    "1": {
+      "results": {
+        "wait": {
+          "early": 0,
+          "discard": 0,
+          "wall": 454.709,
+          "cpu": 368.661,
+          "cost": 636.895,
+          "early_wins": 0
+        },
+        "closure": {
+          "early": 18,
+          "discard": 0,
+          "wall": 440.375,
+          "cpu": 368.069,
+          "cost": 623.504,
+          "early_wins": 12
+        },
+        "cap_rule": {
+          "early": 0,
+          "discard": 0,
+          "wall": 454.709,
+          "cpu": 368.661,
+          "cost": 636.895,
+          "early_wins": 0
+        },
+        "cap_boros": {
+          "early": 18,
+          "discard": 0,
+          "wall": 440.375,
+          "cpu": 368.069,
+          "cost": 623.504,
+          "early_wins": 12
+        }
+      },
+      "boros_savings_pct": {
+        "wait_wall": [
+          3.15,
+          1.31,
+          4.98
+        ],
+        "wait_cost": [
+          2.1,
+          0.44,
+          3.77
+        ],
+        "cap_rule_wall": [
+          3.15,
+          1.31,
+          4.98
+        ],
+        "cap_rule_cost": [
+          2.1,
+          0.44,
+          3.77
+        ]
+      }
+    },
+    "2": {
+      "results": {
+        "wait": {
+          "early": 0,
+          "discard": 0,
+          "wall": 408.074,
+          "cpu": 414.981,
+          "cost": 616.47,
+          "early_wins": 0
+        },
+        "closure": {
+          "early": 18,
+          "discard": 0,
+          "wall": 365.622,
+          "cpu": 409.148,
+          "cost": 568.982,
+          "early_wins": 16
+        },
+        "cap_rule": {
+          "early": 18,
+          "discard": 0,
+          "wall": 365.622,
+          "cpu": 409.148,
+          "cost": 568.982,
+          "early_wins": 16
+        },
+        "cap_boros": {
+          "early": 18,
+          "discard": 0,
+          "wall": 365.622,
+          "cpu": 409.148,
+          "cost": 568.982,
+          "early_wins": 16
+        }
+      },
+      "boros_savings_pct": {
+        "wait_wall": [
+          10.4,
+          6.83,
+          13.7
+        ],
+        "wait_cost": [
+          7.7,
+          4.44,
+          10.72
+        ],
+        "cap_rule_wall": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cap_rule_cost": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "cpu-live": {
+    "trials": 864,
+    "lang_calls": 1296,
+    "1": {
+      "results": {
+        "wait": {
+          "early": 0,
+          "discard": 0,
+          "wall": 464.648,
+          "cpu": 377.988,
+          "cost": 653.082,
+          "median_route_us": 1.26
+        },
+        "closure": {
+          "early": 18,
+          "discard": 0,
+          "wall": 446.496,
+          "cpu": 374.334,
+          "cost": 632.375,
+          "median_route_us": 8.551
+        },
+        "cap_rule": {
+          "early": 0,
+          "discard": 0,
+          "wall": 471.076,
+          "cpu": 382.243,
+          "cost": 663.766,
+          "median_route_us": 1.127
+        },
+        "cap_boros": {
+          "early": 18,
+          "discard": 0,
+          "wall": 447.701,
+          "cpu": 377.1,
+          "cost": 636.5,
+          "median_route_us": 97.772
+        }
+      },
+      "boros_savings_pct": {
+        "wait_wall": [
+          3.65,
+          -0.1,
+          6.97
+        ],
+        "wait_cost": [
+          2.54,
+          -1.04,
+          5.8
+        ],
+        "cap_rule_wall": [
+          4.96,
+          1.04,
+          8.72
+        ],
+        "cap_rule_cost": [
+          4.11,
+          0.37,
+          7.89
+        ]
+      }
+    },
+    "2": {
+      "results": {
+        "wait": {
+          "early": 0,
+          "discard": 0,
+          "wall": 401.026,
+          "cpu": 402.533,
+          "cost": 602.969,
+          "median_route_us": 1.268
+        },
+        "closure": {
+          "early": 18,
+          "discard": 0,
+          "wall": 319.641,
+          "cpu": 391.403,
+          "cost": 514.443,
+          "median_route_us": 8.009
+        },
+        "cap_rule": {
+          "early": 18,
+          "discard": 0,
+          "wall": 334.9,
+          "cpu": 395.914,
+          "cost": 532.119,
+          "median_route_us": 9.217
+        },
+        "cap_boros": {
+          "early": 18,
+          "discard": 0,
+          "wall": 343.361,
+          "cpu": 396.681,
+          "cost": 543.177,
+          "median_route_us": 97.555
+        }
+      },
+      "boros_savings_pct": {
+        "wait_wall": [
+          14.38,
+          7.89,
+          19.86
+        ],
+        "wait_cost": [
+          9.92,
+          4.52,
+          14.54
+        ],
+        "cap_rule_wall": [
+          -2.53,
+          -7.42,
+          1.97
+        ],
+        "cap_rule_cost": [
+          -2.08,
+          -6.99,
+          2.3
+        ]
+      }
+    }
+  }
+}

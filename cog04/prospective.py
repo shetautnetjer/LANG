@@ -38,8 +38,13 @@ def predict_before(base,root):
 
 
 def verify(plan,report):
+    require(report["initial"]["binaries"]==report["final"]["binaries"],"control drift")
+    for c in ("initial","final"):
+        checks=report[c]["test"]
+        require(list(checks)==TARGETS and all(v[0]==0 for v in checks.values()),"control failure")
     require(len(report["rows"])==len(plan["source"])==12,"missing revision")
     for i,row in enumerate(report["rows"]):
+        require(i==row["case"] and list(row["binaries"])==TARGETS[:4],"receipt mismatch")
         require(row["source_sha256"]==plan["source"][i],"change drift")
         require(list(row["test"])==plan["run_order"][i],"execution order mismatch")
     y=np.array([[int(row["test"][j][0]!=0) for j in TARGETS] for row in report["rows"]])
@@ -58,8 +63,8 @@ if __name__=="__main__":
         save(path,predict_before(args.base,root))
     else:
         plan=json.loads(path.read_text())
+        fresh=predict_before(args.base,root)
+        require(fresh==plan,"plan drift")
         if args.mode=="build":
-            fresh=predict_before(args.base,root)
-            require(fresh["binding"]==plan["binding"] and fresh["run_order"]==plan["run_order"],"plan drift")
             collect(root,plan["run_order"])
         print(json.dumps(verify(plan,json.loads((root/"receipts.json").read_text())),indent=2))

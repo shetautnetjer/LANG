@@ -24,3 +24,5 @@ These are research prototypes on a review branch. Each report states what ran, a
 [COG-02](cog02/README.md) compares two SDK repairs on independent cases and tests cross-revision reuse in a fresh workflow and a real SDK rebuild. A stale-input control shows why the caller must verify dependency manifests.
 
 [COG-03](cog03/README.md) discovers hidden input dependencies, tests Boros against observed reads and replays the specialist in C++ and PyTorch on CPU.
+
+[COG-04](cog04/README.md) trains and retires advisory Boros models on real SDK builds. [Research notes](cog04/STUDY.md) test ideas from NablaPO, PDE-JEPA, NeDO, Soma and ReJEPA, including a separate numerical check against an iteration budget.

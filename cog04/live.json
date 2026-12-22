@@ -1,0 +1,20 @@
+{
+  "boros": {
+    "failing": 8,
+    "first_hits": 6,
+    "mean_checks_to_failure": 1.375,
+    "passing_before_failure": 3
+  },
+  "history": {
+    "failing": 8,
+    "first_hits": 7,
+    "mean_checks_to_failure": 1.25,
+    "passing_before_failure": 2
+  },
+  "proxy": {
+    "failing": 8,
+    "first_hits": 7,
+    "mean_checks_to_failure": 1.125,
+    "passing_before_failure": 1
+  }
+}

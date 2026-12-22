@@ -1,0 +1,439 @@
+{
+  "used": 14,
+  "hits": 72,
+  "total": 72,
+  "cases": [
+    {
+      "limit": 0.2584709335117265,
+      "use": true,
+      "hit": true,
+      "steps": 7
+    },
+    {
+      "limit": 0.2175410536310262,
+      "use": true,
+      "hit": true,
+      "steps": 6
+    },
+    {
+      "limit": 0.1821263239425087,
+      "use": true,
+      "hit": true,
+      "steps": 6
+    },
+    {
+      "limit": 0.22200034912434222,
+      "use": true,
+      "hit": true,
+      "steps": 6
+    },
+    {
+      "limit": 0.22300380518714044,
+      "use": true,
+      "hit": true,
+      "steps": 6
+    },
+    {
+      "limit": 0.1912188516674429,
+      "use": true,
+      "hit": true,
+      "steps": 6
+    },
+    {
+      "limit": 0.1654078532110536,
+      "use": true,
+      "hit": true,
+      "steps": 6
+    },
+    {
+      "limit": 0.22313175253913245,
+      "use": true,
+      "hit": true,
+      "steps": 6
+    },
+    {
+      "limit": 0.5047128940806184,
+      "use": true,
+      "hit": true,
+      "steps": 10
+    },
+    {
+      "limit": 0.4532837984476807,
+      "use": true,
+      "hit": true,
+      "steps": 9
+    },
+    {
+      "limit": 0.4767068382520831,
+      "use": true,
+      "hit": true,
+      "steps": 10
+    },
+    {
+      "limit": 0.6437818047991993,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.45554895510334154,
+      "use": true,
+      "hit": true,
+      "steps": 11
+    },
+    {
+      "limit": 0.46444105329677343,
+      "use": true,
+      "hit": true,
+      "steps": 11
+    },
+    {
+      "limit": 0.5622365759478861,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.4777176470948932,
+      "use": true,
+      "hit": true,
+      "steps": 11
+    },
+    {
+      "limit": 0.8987232202918782,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.8036169369001036,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.8267504399436701,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.9319050973284623,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.8395239391085405,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.9082560541863312,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.7716361486521495,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 0.8641541055749318,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.2284762570522405,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.1190820933570431,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.12629931661807,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.0096349679041554,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.1346285873230428,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.088779663981387,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.1623865309203845,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.1458426211239416,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.4913613836591864,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.4502655078618507,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.602180071837031,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.2862046263447944,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.496577597278719,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.5143993111839238,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.564752481854875,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.578490165848527,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.249434621992711,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.9817671380053725,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.8909295363074268,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.9246141437881927,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.090411268732458,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.3435769357019696,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.7802126224236108,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.4419407203593249,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.9983576932359786,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.0404462378789336,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.3362209633936835,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.226026911972626,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.6267409946272626,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.1852135637472303,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.1317674742700765,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.484849405794564,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.1962454902557704,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.6721829890364477,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.9580251228332304,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 1.8515149833175937,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.6172444593763786,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.7592494402592873,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.513093272046244,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.3136591548427083,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 3.054482995035369,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.847048660420123,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.5669630163356434,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.6995550050446098,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 3.06269663607241,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 3.2875497253560577,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 2.6106022185812168,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    },
+    {
+      "limit": 3.0485001317372458,
+      "use": false,
+      "hit": true,
+      "steps": 16
+    }
+  ]
+}

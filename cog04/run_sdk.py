@@ -86,6 +86,6 @@ def collect(root,scheduled=None):
     assert all(v[0]==0 for v in restored["test"].values())
     (root/"receipts.json").write_text(json.dumps(dict(initial=initial,rows=rows,
         final=restored,compiler=checked(["c++","-dumpfullversion"],work).decode().strip()),separators=(',',':'))+'\n')
-    print(len(rows),"revisions",sum(any(v[0]!=0 for v in r["test"].values()) for r in rows),"with failures")
+    print(len(rows),"revisions",sum(any(v[0]!=0 for v in r["test"].values()) for r in rows),"with failures",file=sys.stderr)
 if __name__=="__main__":
     collect(Path(sys.argv[1]).resolve())

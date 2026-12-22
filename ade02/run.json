@@ -1,0 +1,114 @@
+{
+  "tokens": null,
+  "billing": null,
+  "artifacts": {
+    "garden.json": "51a9c0ed9390c997eb02a6a3b881ad6909ce097a7a40ee6900451b13b3bf5e53",
+    "travel.json": "29f0f2003e65f9572db4130dd2313dbbf01ba433fc0560d23db587f71ae6ecd6"
+  },
+  "history": [
+    {
+      "seq": 1,
+      "at": 1797913375,
+      "task": "*",
+      "actor": "operator",
+      "event": "init",
+      "note": "0 tokens, 0 cents"
+    },
+    {
+      "seq": 2,
+      "at": 1797913375,
+      "task": "garden",
+      "actor": "operator",
+      "event": "add",
+      "note": "Author held-out garden routing fixture under lang11/garden.json. Submit path and coverage note. Unmetered context."
+    },
+    {
+      "seq": 3,
+      "at": 1797913375,
+      "task": "travel",
+      "actor": "operator",
+      "event": "add",
+      "note": "Author held-out travel routing fixture under lang11/travel.json. Submit path and coverage note. Unmetered context."
+    },
+    {
+      "seq": 4,
+      "at": 1797913375,
+      "task": "reviewer",
+      "actor": "operator",
+      "event": "add",
+      "note": "Independently evaluate fixture validity and runtime evidence"
+    },
+    {
+      "seq": 5,
+      "at": 1797913385,
+      "task": "garden",
+      "actor": "garden",
+      "event": "start",
+      "note": "reserved"
+    },
+    {
+      "seq": 6,
+      "at": 1797913390,
+      "task": "travel",
+      "actor": "travel",
+      "event": "start",
+      "note": "reserved"
+    },
+    {
+      "seq": 7,
+      "at": 1797913404,
+      "task": "garden",
+      "actor": "garden",
+      "event": "submit",
+      "note": "lang11/garden.json verified 12 cases, 6 positives and 6 lookalikes covering direct and registry reads, split key, constant and two-resource combinations"
+    },
+    {
+      "seq": 8,
+      "at": 1797913409,
+      "task": "travel",
+      "actor": "travel",
+      "event": "submit",
+      "note": "lang11/travel.json \u2014 12 fictional routes, 6 hits and 6 lookalikes verified in Node. Direct and registry reads, split key, constant and two-resource cases."
+    },
+    {
+      "seq": 9,
+      "at": 1797913478,
+      "task": "garden",
+      "actor": "operator",
+      "event": "accept",
+      "note": "Aya automated fixture check passed for garden: 12 cases, 6 affected, 6 controls. No human release approval."
+    },
+    {
+      "seq": 10,
+      "at": 1797913478,
+      "task": "travel",
+      "actor": "operator",
+      "event": "accept",
+      "note": "Aya automated fixture check passed for travel: 12 cases, 6 affected, 6 controls. No human release approval."
+    },
+    {
+      "seq": 11,
+      "at": 1797913489,
+      "task": "reviewer",
+      "actor": "review",
+      "event": "start",
+      "note": "reserved"
+    },
+    {
+      "seq": 12,
+      "at": 1797913510,
+      "task": "reviewer",
+      "actor": "review",
+      "event": "submit",
+      "note": "Independent Python AST + dictionary mutation oracle agreed with Node on all 24 outputs, read paths and faults. Each suite has 6 edits + 6 deletions. Verified all six count summaries against stored selections. Boros missed both split keys (4 faults). Guard alone equals hybrid (16 probes, 4 wasted). Alternating labels, paired mutations and regex spacing sensitivity limit generalization. Timings include Node startup."
+    },
+    {
+      "seq": 13,
+      "at": 1797913547,
+      "task": "reviewer",
+      "actor": "operator",
+      "event": "accept",
+      "note": "Aya accepted independent count check. Whitespace regression cases added. No release approval."
+    }
+  ]
+}

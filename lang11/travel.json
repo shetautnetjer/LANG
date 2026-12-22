@@ -1,0 +1,111 @@
+[
+  {
+    "id": "findMidnightFerry",
+    "input": "overnight",
+    "changed": "sailings",
+    "description": "Find the last ferry leaving Moonberry Wharf",
+    "body": "read('sailings')",
+    "registry": {}
+  },
+  {
+    "id": "quoteCanalPass",
+    "input": "weekend",
+    "changed": "passes",
+    "description": "Quote a weekend canal pass for Copperfin visitors",
+    "body": "read('passengers')",
+    "registry": {}
+  },
+  {
+    "id": "chooseHillShuttle",
+    "input": "express",
+    "changed": "shuttles",
+    "description": "Select the express shuttle up Larkspur Ridge",
+    "body": "lookup('rapid')",
+    "registry": {
+      "rapid": "shuttles",
+      "local": "stops"
+    }
+  },
+  {
+    "id": "checkIslandBerth",
+    "input": "reserve",
+    "changed": "berths",
+    "description": "Check the reserved dock for Glasswing Island arrivals",
+    "body": "lookup('dock')",
+    "registry": {
+      "dock": "piers",
+      "overflow": "berths"
+    }
+  },
+  {
+    "id": "listValleyStops",
+    "input": "scenic",
+    "changed": "stations",
+    "description": "List rail stops along the Willowmoon Valley",
+    "body": "read('sta' + 'tions')",
+    "registry": {}
+  },
+  {
+    "id": "showTrailNotice",
+    "input": "winter",
+    "changed": "closures",
+    "description": "Show the winter notice for Mistbell Trail walkers",
+    "body": "'Check closures at the ranger hut'",
+    "registry": {}
+  },
+  {
+    "id": "planHarborTransfer",
+    "input": "combined",
+    "changed": "tramways",
+    "description": "Connect the Starfall ferry to a downtown tram",
+    "body": "read('ferries') + ' to ' + lookup('city')",
+    "registry": {
+      "city": "tramways"
+    }
+  },
+  {
+    "id": "compareRidgeRoutes",
+    "input": "alternate",
+    "changed": "routes",
+    "description": "Compare walking and cycling options across Emberleaf Ridge",
+    "body": "read('footpaths') + ' or ' + read('bikeways')",
+    "registry": {}
+  },
+  {
+    "id": "locateAirshipGate",
+    "input": "boarding",
+    "changed": "terminals",
+    "description": "Locate the departure gate for Zephyrplum airships",
+    "body": "lookup('departure')",
+    "registry": {
+      "departure": "terminals",
+      "arrival": "gates"
+    }
+  },
+  {
+    "id": "estimateCoachFare",
+    "input": "discount",
+    "changed": "fares",
+    "description": "Estimate a reduced coach fare to Fernspark Village",
+    "body": "lookup('fares')",
+    "registry": {
+      "fares": "discounts"
+    }
+  },
+  {
+    "id": "checkBridgeAccess",
+    "input": "stepfree",
+    "changed": "ramps",
+    "description": "Check step free access across Sunpetal Bridge",
+    "body": "read('ramps')",
+    "registry": {}
+  },
+  {
+    "id": "displayLagoonMap",
+    "input": "offline",
+    "changed": "maps",
+    "description": "Display a saved navigation chart for Velvetide Lagoon",
+    "body": "'Lagoon maps: ' + read('charts')",
+    "registry": {}
+  }
+]

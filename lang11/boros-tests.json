@@ -1,0 +1,67 @@
+[
+  {
+    "id": "planIrrigation",
+    "input": "drought",
+    "expected": "base:valves"
+  },
+  {
+    "id": "chooseMulch",
+    "input": "winter",
+    "expected": "base:straw"
+  },
+  {
+    "id": "locateTrowels",
+    "input": "shed",
+    "expected": "base:bins"
+  },
+  {
+    "id": "pairPollinators",
+    "input": "orchard",
+    "expected": "base:trees / base:bloom"
+  },
+  {
+    "id": "showHarvestWindow",
+    "input": "late",
+    "expected": "Last harvest: base:dates"
+  },
+  {
+    "id": "assignTrellis",
+    "input": "climbing",
+    "expected": "base:frames: base:vines"
+  },
+  {
+    "id": "checkFrostCover",
+    "input": "overnight",
+    "expected": "base:forecast base:fleece"
+  },
+  {
+    "id": "findMidnightFerry",
+    "input": "overnight",
+    "expected": "base:sailings"
+  },
+  {
+    "id": "chooseHillShuttle",
+    "input": "express",
+    "expected": "base:shuttles"
+  },
+  {
+    "id": "checkIslandBerth",
+    "input": "reserve",
+    "expected": "base:piers"
+  },
+  {
+    "id": "planHarborTransfer",
+    "input": "combined",
+    "expected": "base:ferries to base:tramways"
+  },
+  {
+    "id": "locateAirshipGate",
+    "input": "boarding",
+    "expected": "base:terminals"
+  },
+  {
+    "id": "checkBridgeAccess",
+    "input": "stepfree",
+    "expected": "base:ramps"
+  }
+]

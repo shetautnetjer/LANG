@@ -1,0 +1,115 @@
+[
+  {
+    "id": "planIrrigation",
+    "input": "drought",
+    "changed": "valves",
+    "description": "Choose the valve sequence for dry weather.",
+    "body": "read('valves')",
+    "registry": {}
+  },
+  {
+    "id": "listSeedPackets",
+    "input": "reserve",
+    "changed": "seeds",
+    "description": "List seed packets held for a second sowing.",
+    "body": "read('seedlings')",
+    "registry": {}
+  },
+  {
+    "id": "chooseMulch",
+    "input": "winter",
+    "changed": "straw",
+    "description": "Choose a winter covering for tender roots.",
+    "body": "lookup('cover')",
+    "registry": {
+      "cover": "straw",
+      "path": "chips"
+    }
+  },
+  {
+    "id": "locateTrowels",
+    "input": "shed",
+    "changed": "tools",
+    "description": "Find the storage bin for spare trowels.",
+    "body": "lookup('tools')",
+    "registry": {
+      "tools": "bins",
+      "inventory": "tools"
+    }
+  },
+  {
+    "id": "estimateCompost",
+    "input": "raised",
+    "changed": "compost",
+    "description": "Estimate compost needs for raised vegetable beds.",
+    "body": "read('com' + 'post')",
+    "registry": {}
+  },
+  {
+    "id": "printGateSign",
+    "input": "closed",
+    "changed": "hours",
+    "description": "Print a sign for a closed garden.",
+    "body": "'Check posted hours before entering.'",
+    "registry": {}
+  },
+  {
+    "id": "pairPollinators",
+    "input": "orchard",
+    "changed": "bloom",
+    "description": "Match orchard trees by overlapping bloom periods.",
+    "body": "read('trees') + ' / ' + read('bloom')",
+    "registry": {}
+  },
+  {
+    "id": "mapHerbBeds",
+    "input": "shade",
+    "changed": "basil",
+    "description": "Map the herbs planted in partial shade.",
+    "body": "lookup('north') + ', ' + lookup('east')",
+    "registry": {
+      "north": "mint",
+      "east": "parsley",
+      "south": "basil"
+    }
+  },
+  {
+    "id": "showHarvestWindow",
+    "input": "late",
+    "changed": "dates",
+    "description": "Show the final picking dates for autumn crops.",
+    "body": "'Last harvest: ' + lookup('autumn')",
+    "registry": {
+      "autumn": "dates"
+    }
+  },
+  {
+    "id": "selectPottingMix",
+    "input": "indoor",
+    "changed": "peat",
+    "description": "Select a soil blend for indoor containers.",
+    "body": "'Peat alternative: ' + read('coir')",
+    "registry": {}
+  },
+  {
+    "id": "assignTrellis",
+    "input": "climbing",
+    "changed": "frames",
+    "description": "Assign climbing vines to available support frames.",
+    "body": "lookup('support') + ': ' + read('vines')",
+    "registry": {
+      "support": "frames"
+    }
+  },
+  {
+    "id": "checkFrostCover",
+    "input": "overnight",
+    "changed": "covers",
+    "description": "Check the overnight frost protection for seedlings.",
+    "body": "read('forecast') + ' ' + lookup('fabric')",
+    "registry": {
+      "fabric": "fleece",
+      "backup": "covers"
+    }
+  }
+]

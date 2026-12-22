@@ -1,0 +1,2 @@
+ALL 78 CHECKS PASSED
+{"command":"self-test","content_sha256":"b14f9ffca187d734bde061ecef90c9fd15e0957ae8d8ba66042be518f96a7e6c","engine":"adi-harness-cpp20","format_version":"1.0","ok":true,"result":{"authority_fail_closed":true,"conv_skipped_retrieval":true,"math_unit_mismatch_caught_zero_llm":true}}

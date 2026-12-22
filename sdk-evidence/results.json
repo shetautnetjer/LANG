@@ -1,0 +1,45 @@
+{
+  "totals": {
+    "static": {
+      "checks": 8,
+      "miss": 28,
+      "affected": 36,
+      "total": 120
+    },
+    "observed": {
+      "checks": 48,
+      "miss": 0,
+      "affected": 36,
+      "total": 120
+    },
+    "explore": {
+      "checks": 54,
+      "miss": 0,
+      "affected": 36,
+      "total": 120
+    },
+    "outage": {
+      "checks": 32,
+      "miss": 16,
+      "affected": 36,
+      "total": 120
+    },
+    "fallback": {
+      "checks": 120,
+      "miss": 0,
+      "affected": 36,
+      "total": 120
+    }
+  },
+  "routes": [
+    [
+      "PREMISE_CHECK"
+    ],
+    [
+      "PREMISE_CHECK"
+    ],
+    [
+      "PREMISE_CHECK"
+    ]
+  ]
+}

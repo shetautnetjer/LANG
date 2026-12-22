@@ -1,0 +1,53 @@
+--- a/src/math_faculties.cpp
++++ b/src/math_faculties.cpp
+@@ -145,6 +145,10 @@
+             }
+             bt.action = static_cast<int>(t.get_int("action", 0));
+             bt.prob = t.get_double("prob", 1.0);
++            if (const auto* kind = t.get("edge_kind"); kind && !kind->is_string()) {
++                if (err) *err = "edge_kind must be a string";
++                return std::nullopt;
++            }
+             bt.edge_kind = t.get_string("edge_kind", "observed");
+             bt.precondition_ok = t.get_bool("precondition_ok", true);
+             req.transitions.push_back(std::move(bt));
+@@ -205,7 +209,7 @@
+             ++res.filtered_invalid_edges;
+             continue;
+         }
+-        if (!req.allow_predicted_edges && t.edge_kind == "predicted") {
++        if (t.edge_kind != "observed" && !(req.allow_predicted_edges && t.edge_kind == "predicted")) {
+             ++res.filtered_invalid_edges;
+             continue;
+         }
+--- a/tests/test_adi_cog.cpp
++++ b/tests/test_adi_cog.cpp
+@@ -287,6 +287,28 @@
+     test_json_utf16_surrogates();
+     test_bellman_reachability_solver();
+     test_iterative_corrector();
++    adi::BellmanRequest probe;
++    probe.num_states = 2;
++    probe.goal_states = {1};
++    probe.transitions = {{0, 0, 1, 1.0, "inferred", true}};
++    for (bool enabled : {false, true}) {
++        probe.allow_predicted_edges = enabled;
++        auto r = adi::BellmanReachabilitySolver::solve(probe);
++        check(r.ok && r.filtered_invalid_edges == 1 && r.observed_edges_used == 0 &&
++              r.values[0] == 0.0, "unknown edge must never count as observed");
++    }
++    adi::JsonObject edge;
++    edge["from"] = 0;
++    edge["to"] = 1;
++    edge["edge_kind"] = false;
++    adi::JsonObject input;
++    input["num_states"] = 2;
++    input["transitions"] = adi::JsonArray{edge};
++    check(!adi::BellmanRequest::from_json(input), "reject non-string provenance");
++    edge.erase("edge_kind");
++    input["transitions"] = adi::JsonArray{edge};
++    auto legacy = adi::BellmanRequest::from_json(input);
++    check(legacy && legacy->transitions.at(0).edge_kind == "observed", "legacy omitted kind");
+ 
+     std::cout << "ALL " << g_tests_run << " CHECKS PASSED\n";
+     return 0;

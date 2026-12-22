@@ -13,4 +13,13 @@ python learn.py
 python audit.py | cmp - audit.json
 python report.py | cmp - results.json
 python capacity_report.py | cmp - capacity-results.json
-echo "COG-05 replay passed"
+cp -r repeat "$tmp/rep"
+cp -r workers direct *.py protocol.aya "$tmp/rep/"
+(
+  cd "$tmp/rep"
+  python learn.py
+  python audit.py | cmp - "$OLDPWD/audit.json"
+  python report.py | cmp - results.json
+  python capacity_report.py | cmp - capacity-results.json
+)
+echo "COG-05 replay passed for both measurements"

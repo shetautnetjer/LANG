@@ -26,3 +26,5 @@ These are research prototypes on a review branch. Each report states what ran, a
 [COG-03](cog03/README.md) discovers hidden input dependencies, tests Boros against observed reads and replays the specialist in C++ and PyTorch on CPU.
 
 [COG-04](cog04/README.md) trains and retires advisory Boros models on real SDK builds. [Research notes](cog04/STUDY.md) test ideas from NablaPO, PDE-JEPA, NeDO, Soma and ReJEPA, including a separate numerical check against an iteration budget.
+
+[COG-05](cog05/README.md) tests whether early repair work pays off. It includes five fresh agents, two CPU Boros policies, live LANG checks, matched dependency counterexamples, a capacity study and a [NeuralSplice review](cog05/NEURALSPLICE.md).

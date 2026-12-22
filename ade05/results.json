@@ -1,0 +1,123 @@
+{
+  "0": {
+    "first": {
+      "checks": 16,
+      "miss": [
+        "path",
+        "map"
+      ],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "all": {
+      "checks": 106,
+      "miss": [],
+      "control_alerts": 1,
+      "recovered": 0
+    },
+    "4": {
+      "checks": 68,
+      "miss": [
+        "path",
+        "map"
+      ],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "6": {
+      "checks": 49,
+      "miss": [
+        "path",
+        "map"
+      ],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "8": {
+      "checks": 48,
+      "miss": [
+        "path",
+        "map"
+      ],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "10": {
+      "checks": 69,
+      "miss": [
+        "path"
+      ],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "contract": {
+      "checks": 20,
+      "miss": [],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "guarded": {
+      "checks": 78,
+      "miss": [],
+      "control_alerts": 0,
+      "recovered": 1
+    }
+  },
+  "-1": {
+    "first": {
+      "checks": 16,
+      "miss": [
+        "date",
+        "width"
+      ],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "all": {
+      "checks": 76,
+      "miss": [],
+      "control_alerts": 1,
+      "recovered": 0
+    },
+    "4": {
+      "checks": 63,
+      "miss": [
+        "date"
+      ],
+      "control_alerts": 1,
+      "recovered": 0
+    },
+    "6": {
+      "checks": 52,
+      "miss": [
+        "path"
+      ],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "8": {
+      "checks": 46,
+      "miss": [],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "10": {
+      "checks": 68,
+      "miss": [],
+      "control_alerts": 1,
+      "recovered": 0
+    },
+    "contract": {
+      "checks": 20,
+      "miss": [],
+      "control_alerts": 0,
+      "recovered": 0
+    },
+    "guarded": {
+      "checks": 74,
+      "miss": [],
+      "control_alerts": 1,
+      "recovered": 0
+    }
+  }
+}

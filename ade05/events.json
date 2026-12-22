@@ -1,0 +1,170 @@
+[
+  {
+    "seq": 1,
+    "at": 1797916199,
+    "task": "*",
+    "actor": "operator",
+    "event": "init",
+    "note": "0 tokens, 0 cents"
+  },
+  {
+    "seq": 2,
+    "at": 1797916199,
+    "task": "river",
+    "actor": "operator",
+    "event": "add",
+    "note": "Propose ranked functional tests from intent"
+  },
+  {
+    "seq": 3,
+    "at": 1797916199,
+    "task": "sky",
+    "actor": "operator",
+    "event": "add",
+    "note": "Propose ranked functional tests from intent"
+  },
+  {
+    "seq": 4,
+    "at": 1797916199,
+    "task": "dune",
+    "actor": "operator",
+    "event": "add",
+    "note": "Propose ranked functional tests from intent"
+  },
+  {
+    "seq": 5,
+    "at": 1797916199,
+    "task": "observe",
+    "actor": "operator",
+    "event": "add",
+    "note": "Validate proposals and measure behavior"
+  },
+  {
+    "seq": 6,
+    "at": 1797916199,
+    "task": "decide",
+    "actor": "operator",
+    "event": "add",
+    "note": "Check branch evidence against goals"
+  },
+  {
+    "seq": 7,
+    "at": 1797916210,
+    "task": "river",
+    "actor": "river",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 8,
+    "at": 1797916212,
+    "task": "sky",
+    "actor": "sky",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 9,
+    "at": 1797916217,
+    "task": "dune",
+    "actor": "dune",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 10,
+    "at": 1797916224,
+    "task": "river",
+    "actor": "river",
+    "event": "submit",
+    "note": "river.json 32 proposals"
+  },
+  {
+    "seq": 11,
+    "at": 1797916226,
+    "task": "sky",
+    "actor": "sky",
+    "event": "submit",
+    "note": "sky.json 32 proposals"
+  },
+  {
+    "seq": 12,
+    "at": 1797916234,
+    "task": "dune",
+    "actor": "dune",
+    "event": "submit",
+    "note": "dune.json 32 proposals"
+  },
+  {
+    "seq": 13,
+    "at": 1797916279,
+    "task": "river",
+    "actor": "operator",
+    "event": "accept",
+    "note": "32 distinct inputs validated"
+  },
+  {
+    "seq": 14,
+    "at": 1797916279,
+    "task": "sky",
+    "actor": "operator",
+    "event": "accept",
+    "note": "32 distinct inputs validated"
+  },
+  {
+    "seq": 15,
+    "at": 1797916279,
+    "task": "dune",
+    "actor": "operator",
+    "event": "accept",
+    "note": "32 distinct inputs validated"
+  },
+  {
+    "seq": 16,
+    "at": 1797916279,
+    "task": "observe",
+    "actor": "aya",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 17,
+    "at": 1797917269,
+    "task": "observe",
+    "actor": "aya",
+    "event": "submit",
+    "note": "324 executions across twelve tags"
+  },
+  {
+    "seq": 18,
+    "at": 1797917269,
+    "task": "observe",
+    "actor": "operator",
+    "event": "accept",
+    "note": "smoke agreement and contract differences checked"
+  },
+  {
+    "seq": 19,
+    "at": 1797917269,
+    "task": "decide",
+    "actor": "aya",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 20,
+    "at": 1797917310,
+    "task": "decide",
+    "actor": "aya",
+    "event": "submit",
+    "note": "16 routed outcomes, ordering sensitivity"
+  },
+  {
+    "seq": 21,
+    "at": 1797917310,
+    "task": "decide",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Replay and two gate mutants checked"
+  }
+]

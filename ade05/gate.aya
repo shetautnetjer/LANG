@@ -1,0 +1,7 @@
+state intent=0 tested=0 conflict=0 closed=0
+step goal * -> intent=1
+step check intent==1 -> tested=1
+step disagree * -> conflict=1 closed=0
+step change * -> intent=0 tested=0 conflict=0 closed=0
+step finish intent==1 & tested==1 & conflict==0 -> closed=1
+invariant evidence closed==0 | intent==1 & tested==1 & conflict==0

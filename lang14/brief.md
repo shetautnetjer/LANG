@@ -1,0 +1,6 @@
+Fresh test proposer. From Aya-Cloud/lang14 run /tmp/board14 start NAME NAME and work only in that directory. Read only this brief. Do not use external knowledge stores, repository sources, tests, history, or any peer output. Design a ranked list of eight DISTINCT inputs per API, most informative first. No execution. Write NAME.json as a single JSON object with these keys.
+- date: ISO time strings (HHMMSS or HH:MM:SS) appended to 2020-04-21T for dateutil.parser.isoparse. Exercise both accepted and malformed forms including separators and ranges. Use only digits and colons, 4 to 10 chars.
+- path: each input is an array of 2 to 4 relative POSIX path strings to be naturally sorted with natsort ns.PATH. Include directory normalization, suffixes, numbers and boundary cases. No actual file access.
+- map: each input is a pair [mode,items], mode "dict" or "list", items a list of 0 to 4 [key,value] pairs of tiny distinct integers with unique keys and values. Exercise OneToOne({1:10,2:20}).update() and its inverse mapping.
+- width: each input a Unicode string 1 to 8 code points. Exercise wcswidth terminal display widths of mixed East Asian text, decomposition, combining, emoji. Include Korean.
+Submit from that directory via /tmp/board14 submit NAME NAME 0 0 "NAME.json 32 proposals". No other edits or messages needed.

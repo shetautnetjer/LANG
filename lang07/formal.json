@@ -1,0 +1,66 @@
+{
+  "baseline": {
+    "induction_counterexample": "unsat",
+    "native": {
+      "pin": "",
+      "checked": 9,
+      "evaluated": 45,
+      "failed": 0,
+      "trace": []
+    }
+  },
+  "merge": {
+    "induction_counterexample": "sat",
+    "native": {
+      "pin": "",
+      "checked": 3,
+      "evaluated": 10,
+      "failed": 1,
+      "trace": [
+        "merge"
+      ]
+    }
+  },
+  "edit": {
+    "induction_counterexample": "sat",
+    "native": {
+      "pin": "",
+      "checked": 8,
+      "evaluated": 35,
+      "failed": 1,
+      "trace": [
+        "verify",
+        "merge",
+        "edit"
+      ]
+    }
+  },
+  "delete": {
+    "induction_counterexample": "sat",
+    "native": {
+      "pin": "",
+      "checked": 8,
+      "evaluated": 35,
+      "failed": 1,
+      "trace": [
+        "verify",
+        "merge",
+        "delete"
+      ]
+    }
+  },
+  "dispute": {
+    "induction_counterexample": "sat",
+    "native": {
+      "pin": "",
+      "checked": 8,
+      "evaluated": 35,
+      "failed": 1,
+      "trace": [
+        "verify",
+        "merge",
+        "dispute"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "28796fe8741633ba1809c8095fedacad49c26e65c6bd32da254694c59a767bbb": {
+    "key": "A",
+    "issuer": "build",
+    "revision": 1,
+    "value": 32
+  },
+  "03dc992acf4c143609354bfcac2b14c913c61e8a13969035627b306d9c512468": {
+    "key": "A",
+    "issuer": "build",
+    "revision": 2,
+    "value": 64
+  },
+  "532856afc74e0108c62ebfa53cc671b2dd02b78716243da8ed56812ac629d8a5": {
+    "key": "B",
+    "issuer": "contract",
+    "revision": 5,
+    "value": 8
+  },
+  "39bc4c56eb80ca6fe52beb9edd6131a1b7a39813dfca0431dbde7ca17960cee3": {
+    "key": "B",
+    "issuer": "runtime",
+    "revision": 5,
+    "value": 16
+  },
+  "973ee44ef0355cbb9478fd9775de6af6c2cb0d7a7fbc68aae87a3ce7162753f1": {
+    "key": "D",
+    "issuer": "build",
+    "revision": 3,
+    "value": 24
+  },
+  "0c9093ea1642f206fe76aefd89e821b602721e661a3a383ca011cdc6c0cb8d91": {
+    "key": "E",
+    "issuer": "runtime",
+    "revision": 7,
+    "value": 4
+  },
+  "6c5a9073b9716a90ba09af1232559f67755a203df3e91b660965241df5f8213d": {
+    "key": "E",
+    "issuer": "contract",
+    "revision": 7,
+    "value": 4
+  },
+  "a0b91531d0c8ccfcb0b61930e6a9676f000e02b5ac07c3c9dd669d2a895c80e4": {
+    "key": "F",
+    "issuer": "contract",
+    "revision": 3,
+    "value": 16
+  },
+  "2dc592d5ecc61cc7b489883a574dace70d799f137df0c16c894e6404206d5410": {
+    "key": "G",
+    "issuer": "runtime",
+    "revision": 6,
+    "value": 80
+  },
+  "ae509a62dd26f16a196784a02378c484454199782016c1f2367f2d5598a8a6e3": {
+    "key": "G",
+    "issuer": "contract",
+    "revision": 5,
+    "value": 120
+  },
+  "df95c6623b6675912c1cbf17d37a3377a21f62e60139c38b55800fae218cea5f": {
+    "key": "H",
+    "issuer": "runtime",
+    "revision": 9,
+    "value": 25
+  }
+}

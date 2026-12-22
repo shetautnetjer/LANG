@@ -1,0 +1,7 @@
+state revision=0 checked=-1 live=0 agreed=0
+step verify live==0 -> checked=revision agreed=1
+step merge checked==revision & agreed==1 -> live=1
+step edit revision==0 -> revision=1 live=0 agreed=0
+step delete * -> live=0 checked=-1 agreed=0
+step dispute * -> live=0 agreed=0
+invariant supported live==0 | checked==revision & agreed==1

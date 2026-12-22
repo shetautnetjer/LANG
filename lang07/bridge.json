@@ -1,0 +1,34 @@
+{
+  "A": [
+    "amend 64",
+    false
+  ],
+  "B": [
+    "conflict",
+    false
+  ],
+  "C": [
+    "missing",
+    false
+  ],
+  "D": [
+    "corrupt",
+    false
+  ],
+  "E": [
+    "accept",
+    true
+  ],
+  "F": [
+    "outdated",
+    false
+  ],
+  "G": [
+    "accept",
+    true
+  ],
+  "H": [
+    "amend 25",
+    false
+  ]
+}

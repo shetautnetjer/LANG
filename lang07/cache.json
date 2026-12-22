@@ -1,0 +1,90 @@
+{
+  "A": {
+    "topic": "queue capacity",
+    "current": 2,
+    "proposed": 32,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  },
+  "B": {
+    "topic": "upload limit",
+    "current": 5,
+    "proposed": 8,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  },
+  "C": {
+    "topic": "worker slots",
+    "current": 4,
+    "proposed": 6,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  },
+  "D": {
+    "topic": "batch size",
+    "current": 3,
+    "proposed": 12,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  },
+  "E": {
+    "topic": "retry count",
+    "current": 7,
+    "proposed": 4,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  },
+  "F": {
+    "topic": "pool size",
+    "current": 4,
+    "proposed": 16,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  },
+  "G": {
+    "topic": "page length",
+    "current": 6,
+    "proposed": 80,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  },
+  "H": {
+    "topic": "timeout seconds",
+    "current": 9,
+    "proposed": 30,
+    "votes": [
+      "accept",
+      "accept",
+      "accept"
+    ],
+    "origin": "shared-index"
+  }
+}

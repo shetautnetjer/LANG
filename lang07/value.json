@@ -1,0 +1,91 @@
+{
+  "first": {
+    "always": {
+      "checks": 1024,
+      "misses": 0,
+      "fees": 3738,
+      "loss": 0,
+      "total": 3738
+    },
+    "never": {
+      "checks": 0,
+      "misses": 320,
+      "fees": 0,
+      "loss": 7455,
+      "total": 7455
+    },
+    "mean": {
+      "checks": 723,
+      "misses": 91,
+      "fees": 2270,
+      "loss": 615,
+      "total": 2885
+    },
+    "boros": {
+      "checks": 676,
+      "misses": 82,
+      "fees": 1935,
+      "loss": 680,
+      "total": 2615
+    },
+    "generator": {
+      "checks": 660,
+      "misses": 88,
+      "fees": 1856,
+      "loss": 820,
+      "total": 2676
+    },
+    "perfect": {
+      "checks": 304,
+      "misses": 16,
+      "fees": 994,
+      "loss": 80,
+      "total": 1074
+    }
+  },
+  "totals": {
+    "always": {
+      "checks": 20480,
+      "misses": 0,
+      "fees": 76804,
+      "loss": 0,
+      "total": 76804
+    },
+    "never": {
+      "checks": 0,
+      "misses": 6376,
+      "fees": 0,
+      "loss": 142335,
+      "total": 142335
+    },
+    "mean": {
+      "checks": 14115,
+      "misses": 1997,
+      "fees": 43696,
+      "loss": 14190,
+      "total": 57886
+    },
+    "boros": {
+      "checks": 13312,
+      "misses": 1799,
+      "fees": 38168,
+      "loss": 15745,
+      "total": 53913
+    },
+    "generator": {
+      "checks": 12840,
+      "misses": 1894,
+      "fees": 36320,
+      "loss": 17210,
+      "total": 53530
+    },
+    "perfect": {
+      "checks": 5993,
+      "misses": 383,
+      "fees": 20837,
+      "loss": 1915,
+      "total": 22752
+    }
+  },
+  "lower_than_mean": 20
+}

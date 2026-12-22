@@ -1,0 +1,169 @@
+{
+  "literal": {
+    "sql": {
+      "first": 16,
+      "top3": 16,
+      "median_us": 3.74,
+      "miss": []
+    },
+    "graph": {
+      "first": 0,
+      "top3": 0,
+      "median_us": 0.19,
+      "miss": [
+        "queue capacity",
+        "upload limit",
+        "worker slots",
+        "batch size",
+        "retry count",
+        "pool size",
+        "page length",
+        "timeout seconds",
+        "retention period",
+        "snapshot frequency",
+        "learning rate",
+        "token budget",
+        "replica count",
+        "cache expiration",
+        "disk quota",
+        "merge threshold"
+      ]
+    },
+    "neural": {
+      "first": 16,
+      "top3": 16,
+      "median_us": 1044.51,
+      "miss": []
+    },
+    "hybrid": {
+      "first": 16,
+      "top3": 16,
+      "median_us": 3.79,
+      "miss": []
+    }
+  },
+  "paraphrase": {
+    "sql": {
+      "first": 0,
+      "top3": 0,
+      "median_us": 18.09,
+      "miss": [
+        "queue capacity",
+        "upload limit",
+        "worker slots",
+        "batch size",
+        "retry count",
+        "pool size",
+        "page length",
+        "timeout seconds",
+        "retention period",
+        "snapshot frequency",
+        "learning rate",
+        "token budget",
+        "replica count",
+        "cache expiration",
+        "disk quota",
+        "merge threshold"
+      ]
+    },
+    "graph": {
+      "first": 0,
+      "top3": 0,
+      "median_us": 0.19,
+      "miss": [
+        "queue capacity",
+        "upload limit",
+        "worker slots",
+        "batch size",
+        "retry count",
+        "pool size",
+        "page length",
+        "timeout seconds",
+        "retention period",
+        "snapshot frequency",
+        "learning rate",
+        "token budget",
+        "replica count",
+        "cache expiration",
+        "disk quota",
+        "merge threshold"
+      ]
+    },
+    "neural": {
+      "first": 10,
+      "top3": 14,
+      "median_us": 1484.8,
+      "miss": [
+        "queue capacity",
+        "batch size",
+        "pool size",
+        "page length",
+        "retention period",
+        "token budget"
+      ]
+    },
+    "hybrid": {
+      "first": 10,
+      "top3": 14,
+      "median_us": 1702.64,
+      "miss": [
+        "queue capacity",
+        "batch size",
+        "pool size",
+        "page length",
+        "retention period",
+        "token budget"
+      ]
+    }
+  },
+  "old_link": {
+    "sql": {
+      "first": 0,
+      "top3": 0,
+      "median_us": 18.96,
+      "miss": [
+        "queue capacity",
+        "upload limit",
+        "worker slots",
+        "batch size",
+        "retry count",
+        "pool size",
+        "page length",
+        "timeout seconds",
+        "retention period",
+        "snapshot frequency",
+        "learning rate",
+        "token budget",
+        "replica count",
+        "cache expiration",
+        "disk quota",
+        "merge threshold"
+      ]
+    },
+    "graph": {
+      "first": 16,
+      "top3": 16,
+      "median_us": 5.38,
+      "miss": []
+    },
+    "neural": {
+      "first": 10,
+      "top3": 14,
+      "median_us": 1523.05,
+      "miss": [
+        "queue capacity",
+        "batch size",
+        "pool size",
+        "page length",
+        "retention period",
+        "token budget"
+      ]
+    },
+    "hybrid": {
+      "first": 16,
+      "top3": 16,
+      "median_us": 5.59,
+      "miss": []
+    }
+  }
+}

@@ -1,0 +1,24 @@
+all 30 cases 6 failures
+full 3528.33 ms inc 980.00 ms early 3031.40 ms ratio 3.60x saved 72.22%
+evaluated 4874318/30421345 reused 83.98%
+tokens 11156 -> 4743 saved 57.48% verdict only 174
+edits 27 cases 6 failures
+full 3110.86 ms inc 503.42 ms early 2507.03 ms ratio 6.18x saved 83.82%
+evaluated 1622059/27169086 reused 94.03%
+tokens 10045 -> 3632 saved 63.84% verdict only 162
+failures 6 cases 6 failures
+full 943.30 ms inc 196.73 ms early 123.74 ms ratio 4.79x saved 79.14%
+evaluated 1056787/7561305 reused 86.02%
+tokens 2252 -> 917 saved 59.28% verdict only 78
+join 9 cases 2 failures
+full 1074.87 ms inc 107.03 ms early 923.05 ms ratio 10.04x saved 90.04%
+evaluated 262165/9011355 reused 97.09%
+tokens 4122 -> 1384 saved 66.42% verdict only 82
+refresh 9 cases 2 failures
+full 1258.44 ms inc 237.58 ms early 1011.04 ms ratio 5.30x saved 81.12%
+evaluated 573440/10416128 reused 94.49%
+tokens 2748 -> 1107 saved 59.72% verdict only 40
+delivery 9 cases 2 failures
+full 777.55 ms inc 158.81 ms early 572.95 ms ratio 4.90x saved 79.58%
+evaluated 786454/7741603 reused 89.84%
+tokens 3175 -> 1141 saved 64.06% verdict only 40

@@ -62,3 +62,5 @@ Recompute after changing compiler, domain or inputs. See [CTX-01](CTX-01.md).
 [CTX-03 and CRYSTAL-01 through 05](CTX-03.md) cover scoped claims, compression, amendment replay and adaptive retrieval.
 
 [LANG-02](lang02/README.md) adds a separate native state checker for finite safety models alongside LANG-01.
+
+[LANG-03](lang03/README.md) caches state transitions across model revisions and audits them against full verification.

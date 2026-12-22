@@ -1,0 +1,6 @@
+state sent=0 applied=0 ack=0 duplicate=0
+step transmit * -> sent=1
+step receive sent==1 & applied==0 -> applied=1
+step retry sent==1 & applied==1 & ack==0 -> duplicate=1
+step confirm applied==1 -> ack=1
+invariant once duplicate==0

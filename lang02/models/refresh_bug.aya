@@ -1,0 +1,6 @@
+state revision=0 pending=-1 trusted=-1
+step begin_read * -> pending=revision
+step amend revision==0 -> revision=1 trusted=-1
+step publish pending!=-1 -> trusted=pending pending=-1
+step discard pending!=revision -> pending=-1
+invariant fresh trusted==-1 | trusted==revision

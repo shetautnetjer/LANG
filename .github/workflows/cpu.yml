@@ -22,3 +22,4 @@ jobs:
       - run: python3 ctx02/grade.py
       - run: python3 ctx02/crystal.py | diff - ctx02/trace.jsonl
       - run: python3 ctx03/crystals.py && python3 ctx03/score.py
+      - run: bash lang02/smoke.sh

@@ -1,0 +1,24 @@
+{"trial": 0, "name": "mutex_bug", "engine": "native", "ms": 3.1826, "trace": ["enter_a", "enter_b"], "out": "violated exclusive 2 enter_a enter_b\n"}
+{"trial": 0, "name": "barrier_bug", "engine": "native", "ms": 4.5142, "trace": ["finish_w0", "finish_w1", "finish_w2", "finish_w3", "finish_w4", "finish_w5", "finish_w6", "finish_w7", "finish_w8", "commit"], "out": "violated joined 10 finish_w0 finish_w1 finish_w2 finish_w3 finish_w4 finish_w5 finish_w6 finish_w7 finish_w8 commit\n"}
+{"trial": 0, "name": "delivery_ok", "engine": "native", "ms": 2.174, "trace": [], "out": "No error once 4 states\n"}
+{"trial": 0, "name": "refresh_bug", "engine": "native", "ms": 2.404, "trace": ["begin_read", "amend", "publish"], "out": "violated fresh 3 begin_read amend publish\n"}
+{"trial": 0, "name": "delivery_bug", "engine": "native", "ms": 2.421, "trace": ["transmit", "receive", "retry"], "out": "violated once 3 transmit receive retry\n"}
+{"trial": 0, "name": "refresh_ok", "engine": "native", "ms": 2.5438, "trace": [], "out": "No error fresh 9 states\n"}
+{"trial": 0, "name": "barrier_ok", "engine": "native", "ms": 4.4788, "trace": [], "out": "No error joined 1025 states\n"}
+{"trial": 0, "name": "mutex_ok", "engine": "native", "ms": 3.5113, "trace": [], "out": "No error exclusive 3 states\n"}
+{"trial": 1, "name": "refresh_ok", "engine": "native", "ms": 3.0433, "trace": [], "out": "No error fresh 9 states\n"}
+{"trial": 1, "name": "delivery_ok", "engine": "native", "ms": 2.1809, "trace": [], "out": "No error once 4 states\n"}
+{"trial": 1, "name": "mutex_ok", "engine": "native", "ms": 4.5083, "trace": [], "out": "No error exclusive 3 states\n"}
+{"trial": 1, "name": "delivery_bug", "engine": "native", "ms": 2.2333, "trace": ["transmit", "receive", "retry"], "out": "violated once 3 transmit receive retry\n"}
+{"trial": 1, "name": "barrier_ok", "engine": "native", "ms": 5.7306, "trace": [], "out": "No error joined 1025 states\n"}
+{"trial": 1, "name": "barrier_bug", "engine": "native", "ms": 4.2996, "trace": ["finish_w0", "finish_w1", "finish_w2", "finish_w3", "finish_w4", "finish_w5", "finish_w6", "finish_w7", "finish_w8", "commit"], "out": "violated joined 10 finish_w0 finish_w1 finish_w2 finish_w3 finish_w4 finish_w5 finish_w6 finish_w7 finish_w8 commit\n"}
+{"trial": 1, "name": "mutex_bug", "engine": "native", "ms": 3.0058, "trace": ["enter_a", "enter_b"], "out": "violated exclusive 2 enter_a enter_b\n"}
+{"trial": 1, "name": "refresh_bug", "engine": "native", "ms": 2.3772, "trace": ["begin_read", "amend", "publish"], "out": "violated fresh 3 begin_read amend publish\n"}
+{"trial": 2, "name": "delivery_ok", "engine": "native", "ms": 2.3599, "trace": [], "out": "No error once 4 states\n"}
+{"trial": 2, "name": "barrier_bug", "engine": "native", "ms": 6.4163, "trace": ["finish_w0", "finish_w1", "finish_w2", "finish_w3", "finish_w4", "finish_w5", "finish_w6", "finish_w7", "finish_w8", "commit"], "out": "violated joined 10 finish_w0 finish_w1 finish_w2 finish_w3 finish_w4 finish_w5 finish_w6 finish_w7 finish_w8 commit\n"}
+{"trial": 2, "name": "delivery_bug", "engine": "native", "ms": 2.5958, "trace": ["transmit", "receive", "retry"], "out": "violated once 3 transmit receive retry\n"}
+{"trial": 2, "name": "barrier_ok", "engine": "native", "ms": 9.8117, "trace": [], "out": "No error joined 1025 states\n"}
+{"trial": 2, "name": "mutex_bug", "engine": "native", "ms": 6.4421, "trace": ["enter_a", "enter_b"], "out": "violated exclusive 2 enter_a enter_b\n"}
+{"trial": 2, "name": "refresh_ok", "engine": "native", "ms": 4.7656, "trace": [], "out": "No error fresh 9 states\n"}
+{"trial": 2, "name": "refresh_bug", "engine": "native", "ms": 6.0642, "trace": ["begin_read", "amend", "publish"], "out": "violated fresh 3 begin_read amend publish\n"}
+{"trial": 2, "name": "mutex_ok", "engine": "native", "ms": 15.7048, "trace": [], "out": "No error exclusive 3 states\n"}

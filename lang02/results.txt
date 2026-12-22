@@ -1,0 +1,9 @@
+states, action applications 2088 22709
+native [4.514, 5.731, 2.421, 2.181, 3.183, 4.508, 2.404, 3.043]
+sum medians ms 27.985 source 923 raw 92 source+raw 1015 compact 56 source+compact 979
+python [493.828, 535.095, 263.196, 239.123, 213.5, 222.386, 202.157, 217.214]
+sum medians ms 2386.499 source 1433 raw 1872 source+raw 3305 compact 56 source+compact 1489
+warm [656.37, 746.708, 373.885, 320.454, 317.127, 339.199, 279.747, 359.5]
+sum medians ms 3392.99 source 1433 raw 1855 source+raw 3288 compact 56 source+compact 1489
+tlc [3693.624, 3001.855, 1719.303, 1654.701, 1566.882, 1934.417, 1486.927, 1630.89]
+sum medians ms 16688.599 source 1433 raw 1855 source+raw 3288 compact 56 source+compact 1489

@@ -1,0 +1,6 @@
+state a=0 b=0
+step enter_a b==0 -> a=1
+step enter_b * -> b=1
+step exit_a * -> a=0
+step exit_b * -> b=0
+invariant exclusive a==0 | b==0

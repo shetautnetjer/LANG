@@ -1,0 +1,13 @@
+state w0=0 w1=0 w2=0 w3=0 w4=0 w5=0 w6=0 w7=0 w8=0 w9=0 done=0
+step finish_w0 * -> w0=1
+step finish_w1 * -> w1=1
+step finish_w2 * -> w2=1
+step finish_w3 * -> w3=1
+step finish_w4 * -> w4=1
+step finish_w5 * -> w5=1
+step finish_w6 * -> w6=1
+step finish_w7 * -> w7=1
+step finish_w8 * -> w8=1
+step finish_w9 * -> w9=1
+step commit w0==1 & w1==1 & w2==1 & w3==1 & w4==1 & w5==1 & w6==1 & w7==1 & w8==1 & w9==1 -> done=1
+invariant joined done==0 | w0==1 & w1==1 & w2==1 & w3==1 & w4==1 & w5==1 & w6==1 & w7==1 & w8==1 & w9==1

@@ -1,0 +1,130 @@
+[
+  {
+    "edit": {},
+    "checked": [
+      "fresh",
+      "chosen",
+      "allowed",
+      "published"
+    ],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "local",
+      "ttl"
+    ]
+  },
+  {
+    "edit": {
+      "age": 8
+    },
+    "checked": [
+      "fresh",
+      "chosen",
+      "allowed",
+      "published"
+    ],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "mintrust",
+      "remote",
+      "trust",
+      "ttl"
+    ]
+  },
+  {
+    "edit": {
+      "remote": 4
+    },
+    "checked": [
+      "chosen",
+      "published"
+    ],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "mintrust",
+      "remote",
+      "trust",
+      "ttl"
+    ]
+  },
+  {
+    "edit": {
+      "local": 3
+    },
+    "checked": [],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "mintrust",
+      "remote",
+      "trust",
+      "ttl"
+    ]
+  },
+  {
+    "edit": {
+      "trust": 1
+    },
+    "checked": [
+      "allowed",
+      "published"
+    ],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "mintrust",
+      "trust",
+      "ttl"
+    ]
+  },
+  {
+    "edit": {
+      "remote": 7
+    },
+    "checked": [
+      "chosen"
+    ],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "mintrust",
+      "trust",
+      "ttl"
+    ]
+  },
+  {
+    "edit": {
+      "age": 1
+    },
+    "checked": [
+      "fresh",
+      "chosen",
+      "allowed",
+      "published"
+    ],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "local",
+      "ttl"
+    ]
+  },
+  {
+    "edit": {
+      "local": 6
+    },
+    "checked": [
+      "chosen",
+      "published"
+    ],
+    "wrong": [],
+    "published_reads": [
+      "age",
+      "local",
+      "ttl"
+    ]
+  }
+]

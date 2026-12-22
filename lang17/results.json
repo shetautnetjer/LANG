@@ -1,0 +1,265 @@
+{
+  "probes": {
+    "lake": 36,
+    "elm": 36,
+    "flint": 36
+  },
+  "structural": {
+    "lake": {
+      "found": 57,
+      "false": 0,
+      "missing": []
+    },
+    "elm": {
+      "found": 57,
+      "false": 0,
+      "missing": []
+    },
+    "flint": {
+      "found": 57,
+      "false": 0,
+      "missing": []
+    },
+    "union": {
+      "found": 57,
+      "false": 0,
+      "missing": []
+    },
+    "majority": {
+      "found": 57,
+      "false": 0,
+      "missing": []
+    },
+    "single_effect": {
+      "found": 33,
+      "false": 0,
+      "missing": [
+        [
+          "active",
+          "retry"
+        ],
+        [
+          "allowed",
+          "age"
+        ],
+        [
+          "allowed",
+          "mintrust"
+        ],
+        [
+          "allowed",
+          "trust"
+        ],
+        [
+          "allowed",
+          "ttl"
+        ],
+        [
+          "backlog",
+          "retry"
+        ],
+        [
+          "backlog",
+          "work"
+        ],
+        [
+          "charge",
+          "retry"
+        ],
+        [
+          "chosen",
+          "remote"
+        ],
+        [
+          "full",
+          "bonus"
+        ],
+        [
+          "full",
+          "limit"
+        ],
+        [
+          "full",
+          "load"
+        ],
+        [
+          "published",
+          "mintrust"
+        ],
+        [
+          "published",
+          "remote"
+        ],
+        [
+          "published",
+          "trust"
+        ],
+        [
+          "served",
+          "bonus"
+        ],
+        [
+          "served",
+          "limit"
+        ],
+        [
+          "served",
+          "load"
+        ],
+        [
+          "space",
+          "bonus"
+        ],
+        [
+          "space",
+          "limit"
+        ],
+        [
+          "space",
+          "load"
+        ],
+        [
+          "waiting",
+          "bonus"
+        ],
+        [
+          "waiting",
+          "limit"
+        ],
+        [
+          "waiting",
+          "load"
+        ]
+      ]
+    }
+  },
+  "total": 57,
+  "all": {
+    "full": {
+      "checks": 2004,
+      "misses": 0,
+      "extra": 1280
+    },
+    "effects": {
+      "checks": 1011,
+      "misses": 22,
+      "extra": 309
+    },
+    "majority": {
+      "checks": 1545,
+      "misses": 0,
+      "extra": 821
+    },
+    "union": {
+      "checks": 1545,
+      "misses": 0,
+      "extra": 821
+    },
+    "reads": {
+      "checks": 1341,
+      "misses": 0,
+      "extra": 617
+    },
+    "boros": {
+      "checks": 1035,
+      "misses": 8,
+      "extra": 319
+    },
+    "guarded": {
+      "checks": 1351,
+      "misses": 0,
+      "extra": 627
+    }
+  },
+  "unseen": {
+    "full": {
+      "checks": 1784,
+      "misses": 0,
+      "extra": 1134
+    },
+    "effects": {
+      "checks": 917,
+      "misses": 22,
+      "extra": 289
+    },
+    "majority": {
+      "checks": 1394,
+      "misses": 0,
+      "extra": 744
+    },
+    "union": {
+      "checks": 1394,
+      "misses": 0,
+      "extra": 744
+    },
+    "reads": {
+      "checks": 1216,
+      "misses": 0,
+      "extra": 566
+    },
+    "boros": {
+      "checks": 941,
+      "misses": 8,
+      "extra": 299
+    },
+    "guarded": {
+      "checks": 1226,
+      "misses": 0,
+      "extra": 576
+    }
+  },
+  "deletes": {
+    "full": {
+      "checks": 84,
+      "misses": 0,
+      "extra": 37
+    },
+    "effects": {
+      "checks": 33,
+      "misses": 14,
+      "extra": 0
+    },
+    "majority": {
+      "checks": 57,
+      "misses": 0,
+      "extra": 10
+    },
+    "union": {
+      "checks": 57,
+      "misses": 0,
+      "extra": 10
+    },
+    "reads": {
+      "checks": 47,
+      "misses": 0,
+      "extra": 0
+    },
+    "boros": {
+      "checks": 57,
+      "misses": 0,
+      "extra": 10
+    },
+    "guarded": {
+      "checks": 57,
+      "misses": 0,
+      "extra": 10
+    }
+  },
+  "fits": {
+    "dispatch": {
+      "rows": 2831,
+      "report": "fc37c788f257d874f41589327ac0ab9205c1f44af7986c9c5c08ceb713de0786",
+      "model": "c905def8a91225bd6f08df24c3d3057dabe1a228019ec3d71e039d00c7fde3b7"
+    },
+    "archive": {
+      "rows": 2954,
+      "report": "00edf0a9cea380e18d78d73a754dfb00f5a7a3d8d56e599876cce179ce6b0f4a",
+      "model": "b49eacd177cc2893217fe63f213ceefc6fe0c51f2a11bfeb044940a616316e53"
+    },
+    "queue": {
+      "rows": 2567,
+      "report": "34f556795bce35347faef4df312047c4a35bce1a512033efdffd088754271137",
+      "model": "d939ba40332992c7ac7c0af65fe149e7d2579286fce60885047359e8f54a7d6d"
+    }
+  }
+}

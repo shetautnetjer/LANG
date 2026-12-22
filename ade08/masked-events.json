@@ -1,0 +1,138 @@
+[
+  {
+    "seq": 1,
+    "at": 1797919193,
+    "task": "*",
+    "actor": "operator",
+    "event": "init",
+    "note": "0 tokens, 0 cents"
+  },
+  {
+    "seq": 2,
+    "at": 1797919193,
+    "task": "arch",
+    "actor": "operator",
+    "event": "add",
+    "note": "independent discovery"
+  },
+  {
+    "seq": 3,
+    "at": 1797919193,
+    "task": "snow",
+    "actor": "operator",
+    "event": "add",
+    "note": "independent discovery"
+  },
+  {
+    "seq": 4,
+    "at": 1797919193,
+    "task": "bay",
+    "actor": "operator",
+    "event": "add",
+    "note": "independent discovery"
+  },
+  {
+    "seq": 5,
+    "at": 1797919193,
+    "task": "score",
+    "actor": "operator",
+    "event": "add",
+    "note": "verify finite goals"
+  },
+  {
+    "seq": 6,
+    "at": 1797919205,
+    "task": "arch",
+    "actor": "arch",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 7,
+    "at": 1797919208,
+    "task": "snow",
+    "actor": "snow",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 8,
+    "at": 1797919212,
+    "task": "bay",
+    "actor": "bay",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 9,
+    "at": 1797919234,
+    "task": "snow",
+    "actor": "snow",
+    "event": "submit",
+    "note": "snow.json"
+  },
+  {
+    "seq": 10,
+    "at": 1797919251,
+    "task": "bay",
+    "actor": "bay",
+    "event": "submit",
+    "note": "bay.json"
+  },
+  {
+    "seq": 11,
+    "at": 1797919254,
+    "task": "arch",
+    "actor": "arch",
+    "event": "submit",
+    "note": "arch.json"
+  },
+  {
+    "seq": 12,
+    "at": 1797919286,
+    "task": "arch",
+    "actor": "operator",
+    "event": "accept",
+    "note": "36 probe outcomes and 12 baseline values verified"
+  },
+  {
+    "seq": 13,
+    "at": 1797919286,
+    "task": "bay",
+    "actor": "operator",
+    "event": "accept",
+    "note": "36 probe outcomes and 12 baseline values verified"
+  },
+  {
+    "seq": 14,
+    "at": 1797919286,
+    "task": "snow",
+    "actor": "operator",
+    "event": "accept",
+    "note": "36 probe outcomes and 12 baseline values verified"
+  },
+  {
+    "seq": 15,
+    "at": 1797919286,
+    "task": "score",
+    "actor": "aya",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 16,
+    "at": 1797919286,
+    "task": "score",
+    "actor": "aya",
+    "event": "submit",
+    "note": "2004 decisions scored"
+  },
+  {
+    "seq": 17,
+    "at": 1797919286,
+    "task": "score",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Verified three fits and replay"
+  }
+]

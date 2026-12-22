@@ -1,0 +1,6 @@
+state source=0 reads=0 pending=0 stale=0
+step switch * -> source=1 pending=1
+step replay pending==1 -> reads=1 pending=0 stale=0
+step edit source==1 & reads==0 -> stale=1
+step detect source==1 & reads==1 -> pending=1
+invariant reusable pending==1 | stale==0

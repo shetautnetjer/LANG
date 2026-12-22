@@ -1,0 +1,549 @@
+{
+  "probes": {
+    "arch": 36,
+    "bay": 36,
+    "snow": 36
+  },
+  "structural": {
+    "arch": {
+      "found": 52,
+      "false": 2,
+      "missing": [
+        [
+          "active",
+          "slots"
+        ],
+        [
+          "allowed",
+          "age"
+        ],
+        [
+          "allowed",
+          "ttl"
+        ],
+        [
+          "backlog",
+          "slots"
+        ],
+        [
+          "charge",
+          "slots"
+        ]
+      ]
+    },
+    "bay": {
+      "found": 38,
+      "false": 2,
+      "missing": [
+        [
+          "active",
+          "retry"
+        ],
+        [
+          "allowed",
+          "age"
+        ],
+        [
+          "allowed",
+          "trust"
+        ],
+        [
+          "backlog",
+          "retry"
+        ],
+        [
+          "charge",
+          "retry"
+        ],
+        [
+          "chosen",
+          "ttl"
+        ],
+        [
+          "fresh",
+          "ttl"
+        ],
+        [
+          "full",
+          "bonus"
+        ],
+        [
+          "full",
+          "cap"
+        ],
+        [
+          "full",
+          "load"
+        ],
+        [
+          "full",
+          "reserve"
+        ],
+        [
+          "published",
+          "mintrust"
+        ],
+        [
+          "published",
+          "ttl"
+        ],
+        [
+          "served",
+          "limit"
+        ],
+        [
+          "served",
+          "load"
+        ],
+        [
+          "space",
+          "limit"
+        ],
+        [
+          "space",
+          "load"
+        ],
+        [
+          "waiting",
+          "limit"
+        ],
+        [
+          "waiting",
+          "load"
+        ]
+      ]
+    },
+    "snow": {
+      "found": 35,
+      "false": 0,
+      "missing": [
+        [
+          "active",
+          "retry"
+        ],
+        [
+          "active",
+          "slots"
+        ],
+        [
+          "allowed",
+          "mintrust"
+        ],
+        [
+          "backlog",
+          "retry"
+        ],
+        [
+          "backlog",
+          "slots"
+        ],
+        [
+          "charge",
+          "retry"
+        ],
+        [
+          "charge",
+          "slots"
+        ],
+        [
+          "full",
+          "bonus"
+        ],
+        [
+          "full",
+          "cap"
+        ],
+        [
+          "full",
+          "limit"
+        ],
+        [
+          "full",
+          "load"
+        ],
+        [
+          "full",
+          "reserve"
+        ],
+        [
+          "published",
+          "mintrust"
+        ],
+        [
+          "served",
+          "bonus"
+        ],
+        [
+          "served",
+          "limit"
+        ],
+        [
+          "served",
+          "load"
+        ],
+        [
+          "space",
+          "bonus"
+        ],
+        [
+          "space",
+          "limit"
+        ],
+        [
+          "space",
+          "load"
+        ],
+        [
+          "waiting",
+          "bonus"
+        ],
+        [
+          "waiting",
+          "limit"
+        ],
+        [
+          "waiting",
+          "load"
+        ]
+      ]
+    },
+    "union": {
+      "found": 57,
+      "false": 4,
+      "missing": []
+    },
+    "majority": {
+      "found": 39,
+      "false": 0,
+      "missing": [
+        [
+          "active",
+          "retry"
+        ],
+        [
+          "active",
+          "slots"
+        ],
+        [
+          "allowed",
+          "age"
+        ],
+        [
+          "backlog",
+          "retry"
+        ],
+        [
+          "backlog",
+          "slots"
+        ],
+        [
+          "charge",
+          "retry"
+        ],
+        [
+          "charge",
+          "slots"
+        ],
+        [
+          "full",
+          "bonus"
+        ],
+        [
+          "full",
+          "cap"
+        ],
+        [
+          "full",
+          "load"
+        ],
+        [
+          "full",
+          "reserve"
+        ],
+        [
+          "published",
+          "mintrust"
+        ],
+        [
+          "served",
+          "limit"
+        ],
+        [
+          "served",
+          "load"
+        ],
+        [
+          "space",
+          "limit"
+        ],
+        [
+          "space",
+          "load"
+        ],
+        [
+          "waiting",
+          "limit"
+        ],
+        [
+          "waiting",
+          "load"
+        ]
+      ]
+    },
+    "single_effect": {
+      "found": 27,
+      "false": 0,
+      "missing": [
+        [
+          "active",
+          "retry"
+        ],
+        [
+          "active",
+          "slots"
+        ],
+        [
+          "allowed",
+          "age"
+        ],
+        [
+          "allowed",
+          "mintrust"
+        ],
+        [
+          "allowed",
+          "trust"
+        ],
+        [
+          "allowed",
+          "ttl"
+        ],
+        [
+          "backlog",
+          "retry"
+        ],
+        [
+          "backlog",
+          "slots"
+        ],
+        [
+          "backlog",
+          "work"
+        ],
+        [
+          "charge",
+          "retry"
+        ],
+        [
+          "charge",
+          "slots"
+        ],
+        [
+          "chosen",
+          "remote"
+        ],
+        [
+          "full",
+          "bonus"
+        ],
+        [
+          "full",
+          "cap"
+        ],
+        [
+          "full",
+          "limit"
+        ],
+        [
+          "full",
+          "load"
+        ],
+        [
+          "full",
+          "reserve"
+        ],
+        [
+          "published",
+          "mintrust"
+        ],
+        [
+          "published",
+          "remote"
+        ],
+        [
+          "published",
+          "trust"
+        ],
+        [
+          "served",
+          "bonus"
+        ],
+        [
+          "served",
+          "limit"
+        ],
+        [
+          "served",
+          "load"
+        ],
+        [
+          "space",
+          "bonus"
+        ],
+        [
+          "space",
+          "limit"
+        ],
+        [
+          "space",
+          "load"
+        ],
+        [
+          "waiting",
+          "bonus"
+        ],
+        [
+          "waiting",
+          "limit"
+        ],
+        [
+          "waiting",
+          "load"
+        ],
+        [
+          "waiting",
+          "need"
+        ]
+      ]
+    }
+  },
+  "total": 57,
+  "all": {
+    "full": {
+      "checks": 2004,
+      "misses": 0,
+      "extra": 1280
+    },
+    "effects": {
+      "checks": 851,
+      "misses": 88,
+      "extra": 215
+    },
+    "majority": {
+      "checks": 1167,
+      "misses": 59,
+      "extra": 502
+    },
+    "union": {
+      "checks": 1629,
+      "misses": 0,
+      "extra": 905
+    },
+    "reads": {
+      "checks": 1341,
+      "misses": 0,
+      "extra": 617
+    },
+    "boros": {
+      "checks": 985,
+      "misses": 58,
+      "extra": 319
+    },
+    "guarded": {
+      "checks": 1344,
+      "misses": 0,
+      "extra": 620
+    }
+  },
+  "unseen": {
+    "full": {
+      "checks": 1832,
+      "misses": 0,
+      "extra": 1171
+    },
+    "effects": {
+      "checks": 784,
+      "misses": 88,
+      "extra": 211
+    },
+    "majority": {
+      "checks": 1078,
+      "misses": 59,
+      "extra": 476
+    },
+    "union": {
+      "checks": 1499,
+      "misses": 0,
+      "extra": 838
+    },
+    "reads": {
+      "checks": 1239,
+      "misses": 0,
+      "extra": 578
+    },
+    "boros": {
+      "checks": 912,
+      "misses": 58,
+      "extra": 309
+    },
+    "guarded": {
+      "checks": 1242,
+      "misses": 0,
+      "extra": 581
+    }
+  },
+  "deletes": {
+    "full": {
+      "checks": 84,
+      "misses": 0,
+      "extra": 37
+    },
+    "effects": {
+      "checks": 27,
+      "misses": 20,
+      "extra": 0
+    },
+    "majority": {
+      "checks": 39,
+      "misses": 16,
+      "extra": 8
+    },
+    "union": {
+      "checks": 61,
+      "misses": 0,
+      "extra": 14
+    },
+    "reads": {
+      "checks": 47,
+      "misses": 0,
+      "extra": 0
+    },
+    "boros": {
+      "checks": 50,
+      "misses": 0,
+      "extra": 3
+    },
+    "guarded": {
+      "checks": 50,
+      "misses": 0,
+      "extra": 3
+    }
+  },
+  "fits": {
+    "dispatch": {
+      "rows": 2831,
+      "report": "0aca7fc25542ff550eccb8b5655f2672e6ea456e322817601e5d1c978f8b0ffb",
+      "model": "e9363963f748326dffcee3b90497cc3b03073e4b6cbe3ea8ef649e34700fd4da"
+    },
+    "archive": {
+      "rows": 2954,
+      "report": "65cc904466efcba04b7d7143ea800e6179acbb8c47c78eed825442971f9d6d82",
+      "model": "3af91550428c98ba568637468f12d6974919f4d2575f75d03801795fac187fb3"
+    },
+    "queue": {
+      "rows": 2567,
+      "report": "50417023a515fba3182d35e3570cc33ec6eff2e2d0e855c6f658d667b9884d0b",
+      "model": "33c138bb87b034fe44261cb117b81539a35648d35948f1baea07c01c09e8ec1b"
+    }
+  }
+}

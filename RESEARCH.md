@@ -12,3 +12,7 @@ Start with [the replay kernel](LANG-01/README.md). A crystal is a stored claim w
 | How does work continue after a restart? | [Harness dispatch](ade06/README.md) | [Persistent evidence checks](ade07/README.md) |
 
 These are research prototypes on a review branch. Each report states what ran, assumptions and limitations. A bounded check covers only the declared domain.
+
+## Discovering dependencies
+
+[LANG-17](lang17/README.md) compares six independent agents, observed reads and Boros on reopening decisions. [ADE-08](ade08/README.md) shows why the record of a claim's dependencies must change when execution takes a new path.

@@ -1,0 +1,125 @@
+{
+  "dispatch": {
+    "space": [
+      6,
+      [
+        "cap",
+        "reserve",
+        "bonus",
+        "load",
+        "limit"
+      ]
+    ],
+    "served": [
+      6,
+      [
+        "cap",
+        "reserve",
+        "bonus",
+        "load",
+        "limit",
+        "need"
+      ]
+    ],
+    "waiting": [
+      0,
+      [
+        "cap",
+        "reserve",
+        "bonus",
+        "load",
+        "limit",
+        "need"
+      ]
+    ],
+    "full": [
+      1,
+      [
+        "cap",
+        "reserve",
+        "bonus",
+        "load",
+        "limit",
+        "need"
+      ]
+    ]
+  },
+  "archive": {
+    "fresh": [
+      1,
+      [
+        "age",
+        "ttl"
+      ]
+    ],
+    "chosen": [
+      1,
+      [
+        "age",
+        "ttl",
+        "local",
+        "remote"
+      ]
+    ],
+    "allowed": [
+      1,
+      [
+        "age",
+        "ttl",
+        "trust",
+        "mintrust"
+      ]
+    ],
+    "published": [
+      1,
+      [
+        "age",
+        "ttl",
+        "local",
+        "remote",
+        "trust",
+        "mintrust"
+      ]
+    ]
+  },
+  "queue": {
+    "jobs": [
+      3,
+      [
+        "batch",
+        "work"
+      ]
+    ],
+    "active": [
+      3,
+      [
+        "batch",
+        "work",
+        "slots",
+        "errors",
+        "retry"
+      ]
+    ],
+    "backlog": [
+      0,
+      [
+        "batch",
+        "work",
+        "slots",
+        "errors",
+        "retry"
+      ]
+    ],
+    "charge": [
+      6,
+      [
+        "batch",
+        "work",
+        "slots",
+        "errors",
+        "retry",
+        "cost"
+      ]
+    ]
+  }
+}

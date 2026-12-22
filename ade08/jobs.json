@@ -1,0 +1,26 @@
+[
+  {
+    "name": "lake",
+    "focus": "independent discovery",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "3ef468866d84d6ff2877ca2efaa193468644f2ecdc3e563fd648d8797cb64f19"
+  },
+  {
+    "name": "elm",
+    "focus": "independent discovery",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "3ef468866d84d6ff2877ca2efaa193468644f2ecdc3e563fd648d8797cb64f19"
+  },
+  {
+    "name": "flint",
+    "focus": "independent discovery",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "3ef468866d84d6ff2877ca2efaa193468644f2ecdc3e563fd648d8797cb64f19"
+  }
+]

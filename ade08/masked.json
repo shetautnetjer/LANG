@@ -1,0 +1,26 @@
+[
+  {
+    "name": "arch",
+    "focus": "independent discovery",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "9bb7fa3ed9efe8afbb56aa76a5999ae6d6be3bb035389094060e7450f66d4960"
+  },
+  {
+    "name": "snow",
+    "focus": "independent discovery",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "9bb7fa3ed9efe8afbb56aa76a5999ae6d6be3bb035389094060e7450f66d4960"
+  },
+  {
+    "name": "bay",
+    "focus": "independent discovery",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "9bb7fa3ed9efe8afbb56aa76a5999ae6d6be3bb035389094060e7450f66d4960"
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "seq": 1,
+    "at": 1797919114,
+    "task": "*",
+    "actor": "operator",
+    "event": "init",
+    "note": "0 tokens, 0 cents"
+  },
+  {
+    "seq": 2,
+    "at": 1797919114,
+    "task": "lake",
+    "actor": "operator",
+    "event": "add",
+    "note": "independent discovery"
+  },
+  {
+    "seq": 3,
+    "at": 1797919114,
+    "task": "elm",
+    "actor": "operator",
+    "event": "add",
+    "note": "independent discovery"
+  },
+  {
+    "seq": 4,
+    "at": 1797919114,
+    "task": "flint",
+    "actor": "operator",
+    "event": "add",
+    "note": "independent discovery"
+  },
+  {
+    "seq": 5,
+    "at": 1797919114,
+    "task": "score",
+    "actor": "operator",
+    "event": "add",
+    "note": "verify finite goals"
+  },
+  {
+    "seq": 6,
+    "at": 1797919125,
+    "task": "lake",
+    "actor": "lake",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 7,
+    "at": 1797919130,
+    "task": "elm",
+    "actor": "elm",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 8,
+    "at": 1797919134,
+    "task": "flint",
+    "actor": "flint",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 9,
+    "at": 1797919144,
+    "task": "lake",
+    "actor": "lake",
+    "event": "submit",
+    "note": "lake.json"
+  },
+  {
+    "seq": 10,
+    "at": 1797919145,
+    "task": "elm",
+    "actor": "elm",
+    "event": "submit",
+    "note": "elm.json"
+  },
+  {
+    "seq": 11,
+    "at": 1797919154,
+    "task": "flint",
+    "actor": "flint",
+    "event": "submit",
+    "note": "flint.json"
+  },
+  {
+    "seq": 12,
+    "at": 1797919193,
+    "task": "lake",
+    "actor": "operator",
+    "event": "accept",
+    "note": "36 probes replayed, 12 baseline claims checked"
+  },
+  {
+    "seq": 13,
+    "at": 1797919193,
+    "task": "elm",
+    "actor": "operator",
+    "event": "accept",
+    "note": "36 probes replayed, 12 baseline claims checked"
+  },
+  {
+    "seq": 14,
+    "at": 1797919193,
+    "task": "flint",
+    "actor": "operator",
+    "event": "accept",
+    "note": "36 probes replayed, 12 baseline claims checked"
+  },
+  {
+    "seq": 15,
+    "at": 1797919193,
+    "task": "score",
+    "actor": "aya",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 16,
+    "at": 1797919286,
+    "task": "score",
+    "actor": "aya",
+    "event": "submit",
+    "note": "2004 decisions rerun identical"
+  },
+  {
+    "seq": 17,
+    "at": 1797919286,
+    "task": "score",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Verified three fits and replay"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "clean": {
+    "n": 183,
+    "fts": {
+      "top1": 183,
+      "top5": 183,
+      "median_us": 92.71
+    },
+    "tfidf": {
+      "top1": 59,
+      "top5": 183,
+      "median_us": 432.88
+    },
+    "fusion": {
+      "top1": 183,
+      "top5": 183,
+      "median_us": 745.72
+    },
+    "exact_then_vector": {
+      "top1": 183,
+      "top5": 183,
+      "median_us": 4.93
+    }
+  },
+  "typo": {
+    "n": 183,
+    "fts": {
+      "top1": 23,
+      "top5": 115,
+      "median_us": 80.55
+    },
+    "tfidf": {
+      "top1": 107,
+      "top5": 183,
+      "median_us": 429.05
+    },
+    "fusion": {
+      "top1": 113,
+      "top5": 182,
+      "median_us": 731.59
+    },
+    "exact_then_vector": {
+      "top1": 107,
+      "top5": 183,
+      "median_us": 514.96
+    }
+  },
+  "source": {
+    "n": 8,
+    "fts": {
+      "top1": 0,
+      "top5": 0,
+      "median_us": 28.55
+    },
+    "tfidf": {
+      "top1": 0,
+      "top5": 0,
+      "median_us": 490.51
+    },
+    "fusion": {
+      "top1": 0,
+      "top5": 0,
+      "median_us": 674.78
+    },
+    "exact_then_vector": {
+      "top1": 0,
+      "top5": 0,
+      "median_us": 5.2
+    },
+    "parent": {
+      "top1": 8,
+      "top5": 8,
+      "median_us": 10.29
+    }
+  }
+}

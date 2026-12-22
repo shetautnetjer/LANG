@@ -1,0 +1,66 @@
+{
+  "J": {
+    "combine_bytes": 14,
+    "main_bytes": 46,
+    "add_present": false,
+    "mul_present": false,
+    "rattle": true,
+    "lang": true
+  },
+  "K": {
+    "combine_bytes": 14,
+    "main_bytes": 45,
+    "add_present": false,
+    "mul_present": false,
+    "rattle": true,
+    "lang": true
+  },
+  "L": {
+    "combine_bytes": 14,
+    "main_bytes": 45,
+    "add_present": true,
+    "mul_present": false,
+    "rattle": false,
+    "lang": false
+  },
+  "M": {
+    "combine_bytes": 15,
+    "main_bytes": 45,
+    "add_present": false,
+    "mul_present": false,
+    "rattle": false,
+    "lang": true
+  },
+  "N": {
+    "combine_bytes": 14,
+    "main_bytes": 45,
+    "add_present": false,
+    "mul_present": true,
+    "rattle": true,
+    "lang": false
+  },
+  "P": {
+    "combine_bytes": 14,
+    "main_bytes": 44,
+    "add_present": false,
+    "mul_present": false,
+    "rattle": true,
+    "lang": true
+  },
+  "Q": {
+    "combine_bytes": 0,
+    "main_bytes": 45,
+    "add_present": false,
+    "mul_present": false,
+    "rattle": false,
+    "lang": false
+  },
+  "S": {
+    "combine_bytes": 14,
+    "main_bytes": 45,
+    "add_present": true,
+    "mul_present": true,
+    "rattle": false,
+    "lang": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "format.ts": "373e53012f22cb0289d27660ef537d877e1e552aae6f88854585a1f52899f66a",
+  "hooks.test.ts": "0ecd27e147553d22e4b34d895ecf08f193b88b271a13ff65b5f5bc91d877c5c5",
+  "index.ts": "4672cfc4178d312e131e2ba0cbfcef9b06da4f13d2018eccd3d41c22f3c4be16",
+  "kinds.ts": "63696ea7e4da5591baabd2fd15cc86b3debec24135f1fc840c37037a377ff953",
+  "main.ts": "cb59ead4c4e5fb20aa56f7c0f945d81f9a73fc26c84ca0143e4e390363ffc660",
+  "report.ts": "5df361a077ef40fb9d1d6fb01dd4a3563d2c85f27f1a5c19b5d9ac1ae8e344af",
+  "store.test.ts": "ad6f9721c9ef6112ee41daef65d81493e0873bdd1c6aca9fac4774f4dc19f7ea",
+  "store.ts": "2af97559949d0cec32d2347698ce475211580af96ca47eaf05e783203d75fe9d"
+}

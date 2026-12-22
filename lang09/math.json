@@ -1,0 +1,17 @@
+{
+  "claim":"For every integer x satisfying the given bounds, define y=x+1, z=2*y. Then z>=6.",
+  "base":{"min":2,"max":9},
+  "cases":{
+    "M1":{"min":1,"max":9},
+    "M2":{"max":9},
+    "M3":{"min":4,"max":9},
+    "M4":{"min":2},
+    "M5":{"min":10,"max":9},
+    "M6":{"min":2,"max":9,"scale":1},
+    "M7":{"min":2,"max":9,"offset":0},
+    "M8":{"min":2,"max":9,"memo":"unrelated"},
+    "M9":{"min":2,"max":9,"offset":null},
+    "M10":{"min":3,"max":9,"offset":0}
+  },
+  "schema":"Replace bounds completely per case. offset and scale modify the definitions y=x+offset and z=scale*y. Omitted offset and scale default to 1 and 2. Null deletes that definition. Keep the target z>=6 unchanged. Report unsupported on missing definitions, conflict for inconsistent assumptions, false on a counterexample and true otherwise."
+}

@@ -1,0 +1,178 @@
+{
+  "base": {
+    "reopen": false,
+    "seeds": [],
+    "trace": [],
+    "verdict": "pass",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": false
+  },
+  "C1": {
+    "reopen": true,
+    "seeds": [
+      "store"
+    ],
+    "trace": [
+      "via_store_to_report",
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "type_error",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C2": {
+    "reopen": true,
+    "seeds": [
+      "report",
+      "store"
+    ],
+    "trace": [
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "type_error",
+    "removed": [
+      [
+        "store",
+        "report"
+      ]
+    ],
+    "missing_edge_reopen": true,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C3": {
+    "reopen": true,
+    "seeds": [
+      "store"
+    ],
+    "trace": [
+      "via_store_to_report",
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "wrong_output",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C4": {
+    "reopen": true,
+    "seeds": [
+      "store"
+    ],
+    "trace": [
+      "via_store_to_report",
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "pass",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C5": {
+    "reopen": true,
+    "seeds": [
+      "store"
+    ],
+    "trace": [
+      "via_store_to_report",
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "pass",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C6": {
+    "reopen": true,
+    "seeds": [
+      "report",
+      "store"
+    ],
+    "trace": [
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "type_error",
+    "removed": [
+      [
+        "store",
+        "report"
+      ]
+    ],
+    "missing_edge_reopen": true,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C7": {
+    "reopen": false,
+    "seeds": [
+      "format"
+    ],
+    "trace": [],
+    "verdict": "pass",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": false
+  },
+  "C8": {
+    "reopen": true,
+    "seeds": [
+      "store"
+    ],
+    "trace": [
+      "via_store_to_report",
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "type_error",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C9": {
+    "reopen": true,
+    "seeds": [
+      "store"
+    ],
+    "trace": [
+      "via_store_to_report",
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "pass",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  },
+  "C10": {
+    "reopen": true,
+    "seeds": [
+      "store"
+    ],
+    "trace": [
+      "via_store_to_report",
+      "via_report_to_summary",
+      "via_summary_to_testSummary"
+    ],
+    "verdict": "wrong_output",
+    "removed": [],
+    "missing_edge_reopen": false,
+    "swan_report_stale": false,
+    "swan_store_stale": true
+  }
+}

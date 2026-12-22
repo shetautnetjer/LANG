@@ -1,0 +1,149 @@
+{
+  "M1": {
+    "reopen": true,
+    "seeds": [
+      "min"
+    ],
+    "trace": [
+      "via_min_to_x",
+      "via_x_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "false",
+    "witness": {
+      "x": 1,
+      "y": 2,
+      "z": 4
+    }
+  },
+  "M2": {
+    "reopen": true,
+    "seeds": [
+      "min"
+    ],
+    "trace": [
+      "via_min_to_x",
+      "via_x_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "false",
+    "witness": {
+      "x": -1,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "M3": {
+    "reopen": true,
+    "seeds": [
+      "min"
+    ],
+    "trace": [
+      "via_min_to_x",
+      "via_x_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "true",
+    "witness": null
+  },
+  "M4": {
+    "reopen": true,
+    "seeds": [
+      "max"
+    ],
+    "trace": [
+      "via_max_to_x",
+      "via_x_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "true",
+    "witness": null
+  },
+  "M5": {
+    "reopen": true,
+    "seeds": [
+      "min"
+    ],
+    "trace": [
+      "via_min_to_x",
+      "via_x_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "conflict",
+    "witness": null
+  },
+  "M6": {
+    "reopen": true,
+    "seeds": [
+      "scale"
+    ],
+    "trace": [
+      "via_scale_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "false",
+    "witness": {
+      "x": 2,
+      "y": 3,
+      "z": 3
+    }
+  },
+  "M7": {
+    "reopen": true,
+    "seeds": [
+      "offset"
+    ],
+    "trace": [
+      "via_offset_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "false",
+    "witness": {
+      "x": 2,
+      "y": 2,
+      "z": 4
+    }
+  },
+  "M8": {
+    "reopen": false,
+    "seeds": [
+      "memo"
+    ],
+    "trace": [],
+    "verdict": "true",
+    "witness": null
+  },
+  "M9": {
+    "reopen": true,
+    "seeds": [
+      "offset"
+    ],
+    "trace": [
+      "via_offset_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "unsupported",
+    "witness": null
+  },
+  "M10": {
+    "reopen": true,
+    "seeds": [
+      "min",
+      "offset"
+    ],
+    "trace": [
+      "via_offset_to_y",
+      "via_y_to_z",
+      "via_z_to_claim"
+    ],
+    "verdict": "true",
+    "witness": null
+  }
+}

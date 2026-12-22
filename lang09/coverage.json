@@ -1,0 +1,108 @@
+{
+  "baseline_files": [
+    "report.ts",
+    "store.test.ts",
+    "store.ts"
+  ],
+  "decisions": {
+    "C1": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C2": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": true,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C3": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C4": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C5": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C6": {
+      "files": [
+        "report.ts",
+        "store.test.ts"
+      ],
+      "raw": true,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C7": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": false,
+      "unsafe_reuse": false
+    },
+    "C8": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C9": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": true,
+      "unsafe_reuse": false
+    },
+    "C10": {
+      "files": [
+        "report.ts",
+        "store.test.ts",
+        "store.ts"
+      ],
+      "raw": false,
+      "fallback": true,
+      "unsafe_reuse": false
+    }
+  }
+}

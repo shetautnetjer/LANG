@@ -1,0 +1,16 @@
+{
+ "target":"The unchanged store.test.ts testSummary must type-check with its imports and return true. Each case starts from the same baseline. Edit only src/store.ts, except C7 which changes format.ts.",
+ "cases":{
+ "C1":["total(): number","total(rate: number): number"],
+ "C2":["total(): number","weightSum(): number"],
+ "C3":["return sum;","return sum + 1;"],
+ "C4":["return sum;","return sum + 0;"],
+ "C5":["total(): number","total(rate = 1): number"],
+ "C6":null,
+ "C7":["format.ts","return items.reduce","return 42 + items.reduce"],
+ "C8":["weight: number;","weight: string;"],
+ "C9":["return sum;","return sum; // same result"],
+ "C10":["sum += item.weight","sum += item.weight * 2"]
+ },
+ "schema":"Two strings mean replace first occurrence. Null removes store.ts. Three strings mean file and replacement."
+}

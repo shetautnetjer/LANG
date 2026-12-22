@@ -1,0 +1,18 @@
+{
+  "first": {
+    "reused": 0,
+    "executed": 2,
+    "pin": "3a79edec3bada761f16cf5e9bedcb9c03854ecac91d4fc435f47960835dd9d34"
+  },
+  "resumed": {
+    "reused": 2,
+    "executed": 4,
+    "pin": "3a79edec3bada761f16cf5e9bedcb9c03854ecac91d4fc435f47960835dd9d34"
+  },
+  "retry": {
+    "reused": 6,
+    "executed": 0,
+    "pin": "3a79edec3bada761f16cf5e9bedcb9c03854ecac91d4fc435f47960835dd9d34"
+  },
+  "stale_rejected": true
+}

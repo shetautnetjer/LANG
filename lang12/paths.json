@@ -1,0 +1,85 @@
+{
+  "extra_after_rules": 6,
+  "input_space": 480,
+  "methods": {
+    "amber": {
+      "detected": 19,
+      "missed": [
+        "schedule.park"
+      ],
+      "tests": 24
+    },
+    "indigo": {
+      "detected": 19,
+      "missed": [
+        "restore.rebuild"
+      ],
+      "tests": 24
+    },
+    "jade": {
+      "detected": 19,
+      "missed": [
+        "restore.rebuild"
+      ],
+      "tests": 24
+    },
+    "majority": {
+      "detected": 19,
+      "missed": [
+        "restore.rebuild"
+      ],
+      "tests": 24
+    },
+    "one_factor": {
+      "detected": 14,
+      "missed": [
+        "catalog.translated",
+        "quote.bundle",
+        "quote.freight",
+        "restore.patch",
+        "schedule.fast",
+        "schedule.resume"
+      ],
+      "tests": 48
+    },
+    "smoke": {
+      "detected": 7,
+      "missed": [
+        "catalog.refresh",
+        "catalog.reuse",
+        "catalog.translated",
+        "quote.bundle",
+        "quote.express",
+        "quote.ferry",
+        "quote.freight",
+        "restore.patch",
+        "restore.rebuild",
+        "restore.tree",
+        "schedule.fast",
+        "schedule.park",
+        "schedule.resume"
+      ],
+      "tests": 12
+    },
+    "union": {
+      "detected": 20,
+      "missed": [],
+      "tests": 25
+    }
+  },
+  "votes": {
+    "catalog.refresh": 3,
+    "catalog.reuse": 3,
+    "catalog.translated": 3,
+    "quote.bundle": 3,
+    "quote.express": 3,
+    "quote.ferry": 3,
+    "quote.freight": 3,
+    "restore.patch": 3,
+    "restore.rebuild": 1,
+    "restore.tree": 3,
+    "schedule.fast": 3,
+    "schedule.park": 2,
+    "schedule.resume": 3
+  }
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "fn": "quote",
+    "args": {
+      "n": 7,
+      "member": true,
+      "rush": true
+    },
+    "expected": "bundle"
+  },
+  {
+    "fn": "quote",
+    "args": {
+      "n": 10,
+      "region": "island",
+      "rush": true
+    },
+    "expected": "ferry"
+  },
+  {
+    "fn": "quote",
+    "args": {
+      "n": 12,
+      "rush": true
+    },
+    "expected": "freight"
+  },
+  {
+    "fn": "quote",
+    "args": {
+      "n": 11,
+      "rush": true
+    },
+    "expected": "express"
+  },
+  {
+    "fn": "schedule",
+    "args": {
+      "n": 5,
+      "offline": true,
+      "retry": true
+    },
+    "expected": "resume"
+  },
+  {
+    "fn": "schedule",
+    "args": {
+      "n": 4,
+      "offline": true,
+      "retry": true
+    },
+    "expected": "park"
+  },
+  {
+    "fn": "schedule",
+    "args": {
+      "n": 3,
+      "tier": "pro"
+    },
+    "expected": "fast"
+  },
+  {
+    "fn": "catalog",
+    "args": {
+      "n": 10,
+      "cached": true
+    },
+    "expected": "refresh"
+  },
+  {
+    "fn": "catalog",
+    "args": {
+      "n": 10,
+      "cached": true,
+      "pinned": true,
+      "lang": "fr"
+    },
+    "expected": "translated"
+  },
+  {
+    "fn": "catalog",
+    "args": {
+      "n": 9,
+      "cached": true
+    },
+    "expected": "reuse"
+  },
+  {
+    "fn": "restore",
+    "args": {
+      "n": 8,
+      "delta": true,
+      "verified": true,
+      "kind": "folder"
+    },
+    "expected": "patch"
+  },
+  {
+    "fn": "restore",
+    "args": {
+      "n": 10,
+      "kind": "folder",
+      "delta": true
+    },
+    "expected": "tree"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "normal": {
+    "pin": "",
+    "checked": 10,
+    "evaluated": 60,
+    "failed": 0,
+    "trace": []
+  },
+  "stale_score": {
+    "pin": "",
+    "checked": 15,
+    "evaluated": 84,
+    "failed": 1,
+    "trace": [
+      "submitA",
+      "submitJ",
+      "submitI",
+      "verify",
+      "change",
+      "publish"
+    ]
+  },
+  "vote_only": {
+    "pin": "",
+    "checked": 9,
+    "evaluated": 48,
+    "failed": 1,
+    "trace": [
+      "submitA",
+      "submitJ",
+      "publish"
+    ]
+  }
+}

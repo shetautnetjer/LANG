@@ -1,0 +1,8 @@
+state amber=0 jade=0 indigo=0 scored=0 released=0
+step submitA * -> amber=1
+step submitJ * -> jade=1
+step submitI * -> indigo=1
+step verify amber==1 & jade==1 & indigo==1 -> scored=1
+step change * -> scored=0 released=0 amber=0 jade=0 indigo=0
+step publish scored==1 -> released=1
+invariant supported released==0 | amber==1 & jade==1 & indigo==1 & scored==1

@@ -1,0 +1,65 @@
+{
+  "scores": {
+    "quote.bundle": 1.0097556806712977,
+    "quote.ferry": 1.284835018051306,
+    "quote.freight": 0.30390923281538235,
+    "quote.express": 0.2075698793500767,
+    "quote.normal": 0.0562534920790122,
+    "schedule.resume": 0.5143581469232488,
+    "schedule.park": 0.17328864315180437,
+    "schedule.fast": 0.6333326994947862,
+    "schedule.direct": 0.27046273325621356,
+    "schedule.queue": 0.03663699776441964,
+    "catalog.refresh": 0.39829508188054036,
+    "catalog.translated": 0.6694025373359616,
+    "catalog.paged": 0.30390923281538235,
+    "catalog.reuse": 0.2075698793500767,
+    "catalog.list": 0.0562534920790122,
+    "restore.patch": 1.0670513365308163,
+    "restore.tree": 0.1346331162716202,
+    "restore.rebuild": 0.19059168751462485,
+    "restore.stream": 0.0731989366250691,
+    "restore.copy": 0.0562534920790122
+  },
+  "gaps": [
+    "catalog.translated",
+    "quote.bundle",
+    "quote.freight",
+    "restore.patch",
+    "schedule.fast",
+    "schedule.resume"
+  ],
+  "boros": {
+    "requests": 6,
+    "proposals": 6,
+    "detected": 19,
+    "missed": [
+      "quote.freight"
+    ],
+    "unneeded": [
+      "quote.ferry"
+    ]
+  },
+  "all_candidates": {
+    "requests": 13,
+    "proposals": 13,
+    "detected": 20,
+    "missed": [],
+    "unneeded": [
+      "catalog.refresh",
+      "catalog.reuse",
+      "quote.express",
+      "quote.ferry",
+      "restore.rebuild",
+      "restore.tree",
+      "schedule.park"
+    ]
+  },
+  "measured_coverage": {
+    "requests": 6,
+    "proposals": 6,
+    "detected": 20,
+    "missed": [],
+    "unneeded": []
+  }
+}

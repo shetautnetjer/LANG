@@ -1,0 +1,138 @@
+[
+  {
+    "seq": 1,
+    "at": 1797914732,
+    "task": "*",
+    "actor": "operator",
+    "event": "init",
+    "note": "0 tokens, 0 cents"
+  },
+  {
+    "seq": 2,
+    "at": 1797914732,
+    "task": "coral",
+    "actor": "operator",
+    "event": "add",
+    "note": "Design ordered regression inputs across three APIs"
+  },
+  {
+    "seq": 3,
+    "at": 1797914732,
+    "task": "lime",
+    "actor": "operator",
+    "event": "add",
+    "note": "Design ordered regression inputs across three APIs"
+  },
+  {
+    "seq": 4,
+    "at": 1797914732,
+    "task": "iris",
+    "actor": "operator",
+    "event": "add",
+    "note": "Design ordered regression inputs across three APIs"
+  },
+  {
+    "seq": 5,
+    "at": 1797914732,
+    "task": "replay",
+    "actor": "operator",
+    "event": "add",
+    "note": "Verify differential results"
+  },
+  {
+    "seq": 6,
+    "at": 1797914743,
+    "task": "coral",
+    "actor": "coral",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 7,
+    "at": 1797914747,
+    "task": "lime",
+    "actor": "lime",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 8,
+    "at": 1797914749,
+    "task": "coral",
+    "actor": "coral",
+    "event": "submit",
+    "note": "coral.json 18 proposals"
+  },
+  {
+    "seq": 9,
+    "at": 1797914751,
+    "task": "iris",
+    "actor": "iris",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 10,
+    "at": 1797914753,
+    "task": "lime",
+    "actor": "lime",
+    "event": "submit",
+    "note": "lime.json 18 proposals"
+  },
+  {
+    "seq": 11,
+    "at": 1797914757,
+    "task": "iris",
+    "actor": "iris",
+    "event": "submit",
+    "note": "iris.json 18 proposals"
+  },
+  {
+    "seq": 12,
+    "at": 1797914790,
+    "task": "coral",
+    "actor": "operator",
+    "event": "accept",
+    "note": "18 distinct within-worker inputs replayed across release pairs"
+  },
+  {
+    "seq": 13,
+    "at": 1797914790,
+    "task": "iris",
+    "actor": "operator",
+    "event": "accept",
+    "note": "18 distinct within-worker inputs replayed across release pairs"
+  },
+  {
+    "seq": 14,
+    "at": 1797914790,
+    "task": "lime",
+    "actor": "operator",
+    "event": "accept",
+    "note": "18 distinct within-worker inputs replayed across release pairs"
+  },
+  {
+    "seq": 15,
+    "at": 1797914790,
+    "task": "replay",
+    "actor": "aya",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 16,
+    "at": 1797915288,
+    "task": "replay",
+    "actor": "aya",
+    "event": "submit",
+    "note": "70 release pairs. Raw model missed four. Advisory only."
+  },
+  {
+    "seq": 17,
+    "at": 1797915289,
+    "task": "replay",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Validated replay. No automatic clearance."
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "click": [
+    ["flag",true,false],
+    ["text","",null],
+    ["flag",false,true],
+    ["text","abc",""],
+    ["text","","abc"],
+    ["text"," ",null]
+  ],
+  "packaging": [
+    ["<2.0rc1"],
+    [">1.0a1"],
+    ["<1.0.dev1"],
+    [">2.0b2.post1"],
+    ["!=1.0rc1"],
+    ["===legacy"]
+  ],
+  "more": [
+    [[1,2],false,true,"custom"],
+    [[2,1,1],true,true,"custom"],
+    [[1,1],false,true,"custom"],
+    [[2,1],true,true,"custom"],
+    [[0,1,0],false,true,"custom"],
+    [[0,0,1],true,true,"custom"]
+  ]
+}

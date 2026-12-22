@@ -1,0 +1,204 @@
+{
+  "reports": {
+    "click": {
+      "rows": 913,
+      "report": "e7f61caa9749abcf6a94da8857d111ca7b550b0296871f385655b8166dac506d",
+      "model": "92bfc9c949e461d09401fd4836b0d359820511e188286b3de889443c1d1ef7ae"
+    },
+    "more": {
+      "rows": 820,
+      "report": "bc8b7353c627c2125ca9f0c548a6eaec03d866d83579abc875406c9a3dd852b4",
+      "model": "103a64e2f667ff4b32cbf3ff105ccff270a8e0508e47c136869031f01c3c5e75"
+    },
+    "packaging": {
+      "rows": 939,
+      "report": "1e1afe6205558427cc3e6123f6774246bb93fc6ee08b334ae6b4f40d15dbcbe2",
+      "model": "004c9cee8c1c25b915986edd35fc666d4e5afd85708dbac533e30e182cb719f4"
+    },
+    "click-weighted": {
+      "rows": 1642,
+      "report": "73a61aded7f0d851075e56164898273cbb8f375fbf0f2c206fdc7b8b3539e80d",
+      "model": "b40b8b1b43fbfdc2e31a09a205110e2b8bd6a252c9eb87be73063e39713aad93"
+    },
+    "more-weighted": {
+      "rows": 2152,
+      "report": "2bbd5de401233f1ce097d06300cf440f466f457b5f0abf04f4f377437085ed95",
+      "model": "d216f89e7fe9fe3ffa5815b07b0fd94f2f4c68481a08600fceedcc0e96e7ca82"
+    },
+    "packaging-weighted": {
+      "rows": 2190,
+      "report": "f8ff090566343a86d880472f81209f541522737aad169b3d49677eee305b2f61",
+      "model": "7067fa3742d12a668b9f38df110b0f6a979575a6e164ba2224e7a266e2757d04"
+    }
+  },
+  "results": {
+    "ranked": {
+      "smoke": {
+        "pairs": [
+          4,
+          4
+        ],
+        "detected": 0,
+        "missed": [
+          "flag",
+          "more",
+          "packaging",
+          "text"
+        ]
+      },
+      "rules": {
+        "pairs": [
+          16,
+          16
+        ],
+        "detected": 0,
+        "missed": [
+          "flag",
+          "more",
+          "packaging",
+          "text"
+        ]
+      },
+      "coral": {
+        "pairs": [
+          8,
+          22
+        ],
+        "detected": 4,
+        "missed": []
+      },
+      "majority": {
+        "pairs": [
+          12,
+          58
+        ],
+        "detected": 4,
+        "missed": []
+      },
+      "union": {
+        "pairs": [
+          8,
+          40
+        ],
+        "detected": 4,
+        "missed": []
+      },
+      "boros": {
+        "pairs": [
+          4,
+          4
+        ],
+        "detected": 0,
+        "missed": [
+          "flag",
+          "more",
+          "packaging",
+          "text"
+        ]
+      },
+      "first-only": {
+        "pairs": [
+          8,
+          8
+        ],
+        "detected": 4,
+        "missed": []
+      },
+      "weighted": {
+        "pairs": [
+          8,
+          12
+        ],
+        "detected": 4,
+        "missed": []
+      }
+    },
+    "reverse": {
+      "smoke": {
+        "pairs": [
+          4,
+          4
+        ],
+        "detected": 0,
+        "missed": [
+          "flag",
+          "more",
+          "packaging",
+          "text"
+        ]
+      },
+      "rules": {
+        "pairs": [
+          16,
+          16
+        ],
+        "detected": 0,
+        "missed": [
+          "flag",
+          "more",
+          "packaging",
+          "text"
+        ]
+      },
+      "coral": {
+        "pairs": [
+          12,
+          22
+        ],
+        "detected": 4,
+        "missed": []
+      },
+      "majority": {
+        "pairs": [
+          24,
+          58
+        ],
+        "detected": 4,
+        "missed": []
+      },
+      "union": {
+        "pairs": [
+          15,
+          40
+        ],
+        "detected": 4,
+        "missed": []
+      },
+      "boros": {
+        "pairs": [
+          4,
+          4
+        ],
+        "detected": 0,
+        "missed": [
+          "flag",
+          "more",
+          "packaging",
+          "text"
+        ]
+      },
+      "first-only": {
+        "pairs": [
+          8,
+          8
+        ],
+        "detected": 2,
+        "missed": [
+          "more",
+          "text"
+        ]
+      },
+      "weighted": {
+        "pairs": [
+          10,
+          12
+        ],
+        "detected": 2,
+        "missed": [
+          "more",
+          "text"
+        ]
+      }
+    }
+  }
+}

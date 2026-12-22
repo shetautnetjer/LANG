@@ -1,0 +1,70 @@
+{"repo": "click", "target": "text", "worker": "rules", "rank": 0, "args": ["text", "ok", null], "old": ["value", "[default: ok]"], "fixed": ["value", "[default: ok]"]}
+{"repo": "click", "target": "text", "worker": "rules", "rank": 1, "args": ["text", "1", null], "old": ["value", "[default: 1]"], "fixed": ["value", "[default: 1]"]}
+{"repo": "click", "target": "text", "worker": "rules", "rank": 2, "args": ["text", " ", null], "old": ["value", "[default:  ]"], "fixed": ["value", "[default:  ]"]}
+{"repo": "click", "target": "text", "worker": "rules", "rank": 3, "args": ["text", "0", null], "old": ["value", "[default: 0]"], "fixed": ["value", "[default: 0]"]}
+{"repo": "click", "target": "flag", "worker": "rules", "rank": 4, "args": ["flag", true, null], "old": ["value", "[default: x]"], "fixed": ["value", "[default: x]"]}
+{"repo": "click", "target": "flag", "worker": "rules", "rank": 5, "args": ["flag", true, true], "old": ["value", "[default: x]"], "fixed": ["value", "[default: x]"]}
+{"repo": "click", "target": "flag", "worker": "rules", "rank": 6, "args": ["flag", false, null], "old": ["value", "[default: no-x]"], "fixed": ["value", "[default: no-x]"]}
+{"repo": "click", "target": "flag", "worker": "rules", "rank": 7, "args": ["flag", false, false], "old": ["value", "[default: no-x]"], "fixed": ["value", "[default: no-x]"]}
+{"repo": "click", "target": "flag", "worker": "coral", "rank": 0, "args": ["flag", true, false], "old": ["value", "[default: x]"], "fixed": ["value", "[default: no-x]"]}
+{"repo": "click", "target": "text", "worker": "coral", "rank": 1, "args": ["text", "", null], "old": ["value", ""], "fixed": ["value", "[default: \"\"]"]}
+{"repo": "click", "target": "flag", "worker": "coral", "rank": 2, "args": ["flag", false, true], "old": ["value", "[default: no-x]"], "fixed": ["value", "[default: x]"]}
+{"repo": "click", "target": "text", "worker": "coral", "rank": 3, "args": ["text", "abc", ""], "old": ["value", ""], "fixed": ["value", "[default: \"\"]"]}
+{"repo": "click", "target": "text", "worker": "coral", "rank": 4, "args": ["text", "", "abc"], "old": ["value", "[default: abc]"], "fixed": ["value", "[default: abc]"]}
+{"repo": "click", "target": "text", "worker": "coral", "rank": 5, "args": ["text", " ", null], "old": ["value", "[default:  ]"], "fixed": ["value", "[default:  ]"]}
+{"repo": "click", "target": "flag", "worker": "lime", "rank": 0, "args": ["flag", true, false], "old": ["value", "[default: x]"], "fixed": ["value", "[default: no-x]"]}
+{"repo": "click", "target": "flag", "worker": "lime", "rank": 1, "args": ["flag", false, true], "old": ["value", "[default: no-x]"], "fixed": ["value", "[default: x]"]}
+{"repo": "click", "target": "text", "worker": "lime", "rank": 2, "args": ["text", "", null], "old": ["value", ""], "fixed": ["value", "[default: \"\"]"]}
+{"repo": "click", "target": "text", "worker": "lime", "rank": 3, "args": ["text", "fallback", ""], "old": ["value", ""], "fixed": ["value", "[default: \"\"]"]}
+{"repo": "click", "target": "text", "worker": "lime", "rank": 4, "args": ["text", "", "0"], "old": ["value", "[default: 0]"], "fixed": ["value", "[default: 0]"]}
+{"repo": "click", "target": "text", "worker": "lime", "rank": 5, "args": ["text", " ", null], "old": ["value", "[default:  ]"], "fixed": ["value", "[default:  ]"]}
+{"repo": "click", "target": "flag", "worker": "iris", "rank": 0, "args": ["flag", true, false], "old": ["value", "[default: x]"], "fixed": ["value", "[default: no-x]"]}
+{"repo": "click", "target": "text", "worker": "iris", "rank": 1, "args": ["text", "", null], "old": ["value", ""], "fixed": ["value", "[default: \"\"]"]}
+{"repo": "click", "target": "flag", "worker": "iris", "rank": 2, "args": ["flag", false, true], "old": ["value", "[default: no-x]"], "fixed": ["value", "[default: x]"]}
+{"repo": "click", "target": "text", "worker": "iris", "rank": 3, "args": ["text", "fallback", ""], "old": ["value", ""], "fixed": ["value", "[default: \"\"]"]}
+{"repo": "click", "target": "text", "worker": "iris", "rank": 4, "args": ["text", "", "mapped"], "old": ["value", "[default: mapped]"], "fixed": ["value", "[default: mapped]"]}
+{"repo": "click", "target": "text", "worker": "iris", "rank": 5, "args": ["text", " ", " "], "old": ["value", "[default:  ]"], "fixed": ["value", "[default:  ]"]}
+{"repo": "packaging", "target": "packaging", "worker": "rules", "rank": 0, "args": [">=1"], "old": ["value", false], "fixed": ["value", false]}
+{"repo": "packaging", "target": "packaging", "worker": "rules", "rank": 1, "args": ["==1.0rc1"], "old": ["value", true], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "rules", "rank": 2, "args": ["<2"], "old": ["value", false], "fixed": ["value", false]}
+{"repo": "packaging", "target": "packaging", "worker": "rules", "rank": 3, "args": [">1"], "old": ["value", false], "fixed": ["value", false]}
+{"repo": "packaging", "target": "packaging", "worker": "coral", "rank": 0, "args": ["<2.0rc1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "coral", "rank": 1, "args": [">1.0a1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "coral", "rank": 2, "args": ["<1.0.dev1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "coral", "rank": 3, "args": [">2.0b2.post1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "coral", "rank": 4, "args": ["!=1.0rc1"], "old": ["value", false], "fixed": ["value", false]}
+{"repo": "packaging", "target": "packaging", "worker": "coral", "rank": 5, "args": ["===legacy"], "old": ["raises", "InvalidVersion"], "fixed": ["raises", "InvalidVersion"]}
+{"repo": "packaging", "target": "packaging", "worker": "lime", "rank": 0, "args": ["<2.0rc1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "lime", "rank": 1, "args": [">1.0a1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "lime", "rank": 2, "args": ["<1.2.dev0"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "lime", "rank": 3, "args": [">1!2.0.post1.dev2"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "lime", "rank": 4, "args": ["!=3.1b1"], "old": ["value", false], "fixed": ["value", false]}
+{"repo": "packaging", "target": "packaging", "worker": "lime", "rank": 5, "args": ["===legacy"], "old": ["raises", "InvalidVersion"], "fixed": ["raises", "InvalidVersion"]}
+{"repo": "packaging", "target": "packaging", "worker": "iris", "rank": 0, "args": ["<2.0rc1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "iris", "rank": 1, "args": [">1.0a1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "iris", "rank": 2, "args": ["===legacy"], "old": ["raises", "InvalidVersion"], "fixed": ["raises", "InvalidVersion"]}
+{"repo": "packaging", "target": "packaging", "worker": "iris", "rank": 3, "args": ["!=1.0b2"], "old": ["value", false], "fixed": ["value", false]}
+{"repo": "packaging", "target": "packaging", "worker": "iris", "rank": 4, "args": ["<1.0.dev1"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "packaging", "target": "packaging", "worker": "iris", "rank": 5, "args": [">2.0.post1.dev3"], "old": ["value", false], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "rules", "rank": 0, "args": [[1, 2], false, false, "int"], "old": ["value", true], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "rules", "rank": 1, "args": [[], false, true, "int"], "old": ["value", true], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "rules", "rank": 2, "args": [[2, 1], true, true, "int"], "old": ["value", true], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "rules", "rank": 3, "args": [[1, 1], false, true, "int"], "old": ["value", false], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "coral", "rank": 0, "args": [[1, 2], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "coral", "rank": 1, "args": [[2, 1, 1], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "coral", "rank": 2, "args": [[1, 1], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "coral", "rank": 3, "args": [[2, 1], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "coral", "rank": 4, "args": [[0, 1, 0], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "coral", "rank": 5, "args": [[0, 0, 1], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "lime", "rank": 0, "args": [[1, 2], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "lime", "rank": 1, "args": [[2, 2], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "lime", "rank": 2, "args": [[3, 1, -1], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "lime", "rank": 3, "args": [[0, 1, 1], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "lime", "rank": 4, "args": [[3, 2, 4], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "lime", "rank": 5, "args": [[0, 0, 1], false, false, "custom"], "old": ["value", true], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "iris", "rank": 0, "args": [[1, 2], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "iris", "rank": 1, "args": [[3, 2, 2], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "iris", "rank": 2, "args": [[3, 1], true, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", true]}
+{"repo": "more", "target": "more", "worker": "iris", "rank": 3, "args": [[1, 1], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "iris", "rank": 4, "args": [[1, 3, 2], false, true, "custom"], "old": ["raises", "TypeError"], "fixed": ["value", false]}
+{"repo": "more", "target": "more", "worker": "iris", "rank": 5, "args": [[2, 2, 1], true, false, "custom"], "old": ["value", true], "fixed": ["value", true]}

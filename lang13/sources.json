@@ -1,0 +1,8 @@
+{
+  "click-8.1.7/src": "89f3a33ff9fcb89fc35fc52e6bc373309de95ac106a516e4fb6f84b5426c908b",
+  "click-8.1.8/src": "3be5f1abe2334ae54f1cbcc2d96abce20a6de9465c712bec9136185f39185a53",
+  "packaging-24.1/src": "fe82bab08c6bfa5b6b2ed12337d7f68463dc8a2cc50c2a8664eb05d4a4bf676d",
+  "packaging-24.2/src": "c8d1789329ff582faf17a1501d98db7d96b743087224b2d5f8c2b0bac95f7abe",
+  "more-itertools-10.5.0": "bcb15ed29bfa96e43a15c39509eccd438510e3180352b90de1bec9070e294fd1",
+  "more-itertools-10.6.0": "fd0741c10ae0fe1978d6f1779d7a39c912a487b21601fb3ac81f3e215d30253e"
+}

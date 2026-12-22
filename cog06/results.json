@@ -1,0 +1,2202 @@
+{
+ "metrics": {
+  "raw": {
+   "correct": 33,
+   "per": {
+    "pyhumps": 12,
+    "wcwidth": 9,
+    "webcolors": 12
+   },
+   "unsafe": 1,
+   "wrong_outputs": 1,
+   "repeat": 0,
+   "valid_hits": 42,
+   "miss": [
+    15,
+    30,
+    31
+   ]
+  },
+  "profile": {
+   "correct": 35,
+   "per": {
+    "pyhumps": 12,
+    "wcwidth": 11,
+    "webcolors": 12
+   },
+   "unsafe": 0,
+   "wrong_outputs": 0,
+   "repeat": 0,
+   "valid_hits": 44,
+   "miss": [
+    30
+   ]
+  },
+  "causes": {
+   "correct": 31,
+   "per": {
+    "pyhumps": 10,
+    "wcwidth": 9,
+    "webcolors": 12
+   },
+   "unsafe": 3,
+   "wrong_outputs": 3,
+   "repeat": 1,
+   "valid_hits": 40,
+   "miss": [
+    15,
+    16,
+    30,
+    31,
+    34
+   ]
+  },
+  "full": {
+   "correct": 31,
+   "per": {
+    "pyhumps": 10,
+    "wcwidth": 9,
+    "webcolors": 12
+   },
+   "unsafe": 3,
+   "wrong_outputs": 3,
+   "repeat": 1,
+   "valid_hits": 40,
+   "miss": [
+    15,
+    16,
+    30,
+    31,
+    34
+   ]
+  },
+  "verified": {
+   "correct": 31,
+   "per": {
+    "pyhumps": 10,
+    "wcwidth": 9,
+    "webcolors": 12
+   },
+   "unsafe": 3,
+   "wrong_outputs": 3,
+   "repeat": 1,
+   "valid_hits": 40,
+   "miss": [
+    15,
+    16,
+    30,
+    31,
+    34
+   ]
+  },
+  "guided": {
+   "correct": 33,
+   "per": {
+    "pyhumps": 12,
+    "wcwidth": 9,
+    "webcolors": 12
+   },
+   "unsafe": 1,
+   "wrong_outputs": 1,
+   "repeat": 0,
+   "valid_hits": 42,
+   "miss": [
+    15,
+    30,
+    31
+   ]
+  },
+  "boros": {
+   "correct": 29,
+   "per": {
+    "pyhumps": 8,
+    "wcwidth": 11,
+    "webcolors": 10
+   },
+   "unsafe": 2,
+   "wrong_outputs": 2,
+   "repeat": 1,
+   "valid_hits": 38,
+   "miss": [
+    16,
+    18,
+    23,
+    29,
+    30,
+    33,
+    34
+   ]
+  },
+  "rule": {
+   "correct": 31,
+   "per": {
+    "pyhumps": 10,
+    "wcwidth": 9,
+    "webcolors": 12
+   },
+   "unsafe": 3,
+   "wrong_outputs": 3,
+   "repeat": 1,
+   "valid_hits": 40,
+   "miss": [
+    15,
+    16,
+    30,
+    31,
+    34
+   ]
+  },
+  "exact": {
+   "correct": 13,
+   "per": {
+    "pyhumps": 5,
+    "wcwidth": 4,
+    "webcolors": 4
+   },
+   "unsafe": 0,
+   "wrong_outputs": 0,
+   "repeat": 0,
+   "valid_hits": 36,
+   "miss": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    15,
+    16,
+    18,
+    20,
+    21,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    33
+   ]
+  },
+  "oracle": {
+   "correct": 36,
+   "per": {
+    "pyhumps": 12,
+    "wcwidth": 12,
+    "webcolors": 12
+   },
+   "unsafe": 0,
+   "wrong_outputs": 0,
+   "repeat": 0,
+   "valid_hits": 44,
+   "miss": []
+  }
+ },
+ "decisions": {
+  "raw": "OTKOOOKKTTTOTKOKTOKOTTOKTTTTTKOKOKOO",
+  "profile": "OTKOOOKKTTTOTKOTTOKOTTOKTTTTTKOOOKOO",
+  "causes": "OTKOOOKKTTTOTKOKKOKOTTOKTTTTTKOKOKKO",
+  "full": "OTKOOOKKTTTOTKOKKOKOTTOKTTTTTKOKOKKO",
+  "verified": "OTKOOOKKTTTOTKOKKOKOTTOKTTTTTKOKOKKO",
+  "guided": "OTKOOOKKTTTOTKOKTOKOTTOKTTTTTKOKOKOO",
+  "boros": "OTKOOOKKTTTOTKOTKOOOTTOOTTTTTTOOOTKO",
+  "rule": "OTKOOOKKTTTOTKOKKOKOTTOKTTTTTKOKOKKO",
+  "exact": "OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+  "oracle": "OTKOOOKKTTTOTKOTTOKOTTOKTTTTTKTOOKOO"
+ },
+ "rows": [
+  {
+   "repo": "pyhumps",
+   "key": "ascii",
+   "visible": [
+    [
+     "FooBar",
+     "foo_bar"
+    ],
+    [
+     "FooBaré",
+     "foo_baré"
+    ],
+    [
+     "Silver",
+     "silver"
+    ],
+    [
+     "Silveré",
+     "silveré"
+    ],
+    [
+     "FooBar",
+     "foo_bar"
+    ],
+    [
+     "Silver",
+     "silver"
+    ]
+   ],
+   "challenge": [
+    [
+     "lime",
+     "lime"
+    ],
+    [
+     "lime🌍",
+     "lime🌍"
+    ],
+    [
+     "Green",
+     "green"
+    ],
+    [
+     "Green🌍",
+     "green🌍"
+    ],
+    [
+     "lime",
+     "lime"
+    ],
+    [
+     "Green",
+     "green"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.016778220501645652,
+    0.8736445139083421,
+    0.12603930785669548
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "ascii",
+   "visible": [
+    [
+     "Azure",
+     "azure"
+    ],
+    [
+     "lime",
+     "lime"
+    ],
+    [
+     "Azure1",
+     "azure1"
+    ],
+    [
+     "lime22",
+     "lime22"
+    ]
+   ],
+   "challenge": [
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "Silver",
+     "silver"
+    ],
+    [
+     "Test1",
+     "test1"
+    ],
+    [
+     "Silver22",
+     "silver22"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "T",
+   "boros": [
+    0.33396880497467923,
+    -0.2200039158231495,
+    0.9112410940020654
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "case",
+   "visible": [
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "silver",
+     "6"
+    ],
+    [
+     "Red",
+     "3"
+    ],
+    [
+     "Redé",
+     "4"
+    ],
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "Red",
+     "3"
+    ]
+   ],
+   "challenge": [
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "GREEN",
+     "5"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ],
+    [
+     "DeepPinkA",
+     "9"
+    ],
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.5263787131436684,
+    0.4419536668744141,
+    0.047499278863955
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "alnum",
+   "visible": [
+    [
+     "FooBar",
+     "foo_bar"
+    ],
+    [
+     "FooBar_",
+     "foo_bar_"
+    ],
+    [
+     "lime",
+     "lime"
+    ],
+    [
+     "limeé",
+     "limeé"
+    ],
+    [
+     "FooBar",
+     "foo_bar"
+    ],
+    [
+     "lime",
+     "lime"
+    ]
+   ],
+   "challenge": [
+    [
+     "Teal",
+     "teal"
+    ],
+    [
+     "Teal-",
+     "teal-"
+    ],
+    [
+     "DeepPink",
+     "deep_pink"
+    ],
+    [
+     "DeepPinḱ",
+     "deep_pinḱ"
+    ],
+    [
+     "Teal",
+     "teal"
+    ],
+    [
+     "DeepPink",
+     "deep_pink"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.10153320343080854,
+    0.7448834995955449,
+    0.12695258295411893
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "length",
+   "visible": [
+    [
+     "Green",
+     "green"
+    ],
+    [
+     "Gxeen",
+     "gxeen"
+    ],
+    [
+     "Azure",
+     "azure"
+    ],
+    [
+     "Azureé",
+     "azureé"
+    ],
+    [
+     "Green",
+     "green"
+    ],
+    [
+     "Azure",
+     "azure"
+    ]
+   ],
+   "challenge": [
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "T猫st",
+     "t猫st"
+    ],
+    [
+     "Green",
+     "green"
+    ],
+    [
+     "Green🌍",
+     "green🌍"
+    ],
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "Green",
+     "green"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    -0.032916878005664285,
+    0.9558111160649069,
+    0.08430102655254099
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "alnum",
+   "visible": [
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Blue_",
+     "HTML5SimpleColor(red=176, green=14, blue=0)"
+    ],
+    [
+     "Silver",
+     "HTML5SimpleColor(red=192, green=192, blue=192)"
+    ],
+    [
+     "Silveré",
+     "HTML5SimpleColor(red=0, green=224, blue=0)"
+    ],
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Silver",
+     "HTML5SimpleColor(red=192, green=192, blue=192)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ],
+    [
+     "Teal-",
+     "HTML5SimpleColor(red=14, green=160, blue=0)"
+    ],
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Blue猫",
+     "HTML5SimpleColor(red=176, green=14, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ],
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.10153320343080854,
+    0.7448834995955449,
+    0.12695258295411893
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "case",
+   "visible": [
+    [
+     "lime",
+     "4"
+    ],
+    [
+     "lime",
+     "4"
+    ],
+    [
+     "Azure",
+     "5"
+    ],
+    [
+     "Azureé",
+     "6"
+    ]
+   ],
+   "challenge": [
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "TEST",
+     "4"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ],
+    [
+     "DeepPinkA",
+     "9"
+    ],
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.6159661959078648,
+    0.10081503849378931,
+    0.2635021462261917
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "case",
+   "visible": [
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "Test",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     "Testé",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "Test",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Red",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "RED",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ],
+    [
+     "Teal猫",
+     "HTML5SimpleColor(red=14, green=160, blue=0)"
+    ],
+    [
+     "Red",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.6461056915203904,
+    0.55925692735948,
+    -0.14385733089064262
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "ascii",
+   "visible": [
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Azure",
+     "HTML5SimpleColor(red=240, green=255, blue=255)"
+    ],
+    [
+     "Blue1",
+     "HTML5SimpleColor(red=176, green=14, blue=16)"
+    ],
+    [
+     "Azure22",
+     "HTML5SimpleColor(red=160, green=14, blue=32)"
+    ]
+   ],
+   "challenge": [
+    [
+     "FooBar",
+     "HTML5SimpleColor(red=240, green=11, blue=160)"
+    ],
+    [
+     "Red",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "FooBar1",
+     "HTML5SimpleColor(red=240, green=186, blue=16)"
+    ],
+    [
+     "Red22",
+     "HTML5SimpleColor(red=14, green=210, blue=32)"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "T",
+   "boros": [
+    0.33396880497467923,
+    -0.2200039158231495,
+    0.9112410940020654
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "alnum",
+   "visible": [
+    [
+     "FooBar",
+     "HTML5SimpleColor(red=240, green=11, blue=160)"
+    ],
+    [
+     "FooBar_",
+     "HTML5SimpleColor(red=240, green=186, blue=0)"
+    ],
+    [
+     "Gray",
+     "HTML5SimpleColor(red=128, green=128, blue=128)"
+    ],
+    [
+     "Grayé",
+     "HTML5SimpleColor(red=0, green=160, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Green",
+     "HTML5SimpleColor(red=0, green=128, blue=0)"
+    ],
+    [
+     "Green-",
+     "HTML5SimpleColor(red=0, green=238, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ],
+    [
+     "TealA",
+     "HTML5SimpleColor(red=14, green=160, blue=160)"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    -0.025471582073514798,
+    0.14447651492461466,
+    0.8792504460699395
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "trim",
+   "visible": [
+    [
+     "Teal",
+     "4"
+    ],
+    [
+     " Teal ",
+     "6"
+    ],
+    [
+     "Blue",
+     "4"
+    ],
+    [
+     "Blueé",
+     "5"
+    ]
+   ],
+   "challenge": [
+    [
+     "Test",
+     "4"
+    ],
+    [
+     " Test ",
+     "6"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ],
+    [
+     "DeepPinḱ",
+     "8"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    0.008645180842010547,
+    0.07180708283223669,
+    0.9045623699096004
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "first",
+   "visible": [
+    [
+     "Mint",
+     "4"
+    ],
+    [
+     "Minté",
+     "5"
+    ],
+    [
+     "Teal",
+     "4"
+    ],
+    [
+     "Tealé",
+     "5"
+    ],
+    [
+     "Mint",
+     "4"
+    ],
+    [
+     "Teal",
+     "4"
+    ]
+   ],
+   "challenge": [
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "GreenA",
+     "6"
+    ],
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "TestA",
+     "5"
+    ],
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "Test",
+     "4"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.01233544380354018,
+    0.9933073015763845,
+    -0.0023814588008376214
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "ascii",
+   "visible": [
+    [
+     "Red",
+     "3"
+    ],
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "Red1",
+     "4"
+    ],
+    [
+     "Silver22",
+     "8"
+    ]
+   ],
+   "challenge": [
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "Silver1",
+     "7"
+    ],
+    [
+     "Test22",
+     "6"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "T",
+   "boros": [
+    0.33396880497467923,
+    -0.2200039158231495,
+    0.9112410940020654
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "case",
+   "visible": [
+    [
+     "Mint",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "mint",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "Gray",
+     "HTML5SimpleColor(red=128, green=128, blue=128)"
+    ],
+    [
+     "Grayé",
+     "HTML5SimpleColor(red=0, green=160, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "LIME",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "Silver",
+     "HTML5SimpleColor(red=192, green=192, blue=192)"
+    ],
+    [
+     "Silver🌍",
+     "HTML5SimpleColor(red=0, green=224, blue=0)"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.508273761217299,
+    0.058322028833953155,
+    0.4137167218194302
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "ascii",
+   "visible": [
+    [
+     "Gray",
+     "4"
+    ],
+    [
+     "Grayé",
+     "5"
+    ],
+    [
+     "Blue",
+     "4"
+    ],
+    [
+     "Blueé",
+     "5"
+    ],
+    [
+     "Gray",
+     "4"
+    ],
+    [
+     "Blue",
+     "4"
+    ]
+   ],
+   "challenge": [
+    [
+     "Red",
+     "3"
+    ],
+    [
+     "Red猫",
+     "5"
+    ],
+    [
+     "Mint",
+     "4"
+    ],
+    [
+     "Mint猫",
+     "6"
+    ],
+    [
+     "Red",
+     "3"
+    ],
+    [
+     "Mint",
+     "4"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.016778220501645652,
+    0.8736445139083421,
+    0.12603930785669548
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "length",
+   "visible": [
+    [
+     "Blue",
+     "4"
+    ],
+    [
+     "Red",
+     "3"
+    ],
+    [
+     "Blue1",
+     "5"
+    ],
+    [
+     "Red22",
+     "5"
+    ]
+   ],
+   "challenge": [
+    [
+     "lime",
+     "4"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ],
+    [
+     "lime1",
+     "5"
+    ],
+    [
+     "DeepPink22",
+     "10"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "T",
+   "boros": [
+    0.17182076926793316,
+    0.037919059852105974,
+    0.7627297322973814
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "case",
+   "visible": [
+    [
+     "Green",
+     "green"
+    ],
+    [
+     "green",
+     "green"
+    ],
+    [
+     "lime",
+     "lime"
+    ],
+    [
+     "limeé",
+     "limeé"
+    ]
+   ],
+   "challenge": [
+    [
+     "Silver",
+     "silver"
+    ],
+    [
+     "SILVER",
+     "SILVER"
+    ],
+    [
+     "Green",
+     "green"
+    ],
+    [
+     "Greené",
+     "greené"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    0.508273761217299,
+    0.058322028833953155,
+    0.4137167218194302
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "length",
+   "visible": [
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Bxue",
+     "HTML5SimpleColor(red=176, green=14, blue=0)"
+    ],
+    [
+     "Green",
+     "HTML5SimpleColor(red=0, green=128, blue=0)"
+    ],
+    [
+     "Greené",
+     "HTML5SimpleColor(red=0, green=238, blue=0)"
+    ],
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Green",
+     "HTML5SimpleColor(red=0, green=128, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Silver",
+     "HTML5SimpleColor(red=192, green=192, blue=192)"
+    ],
+    [
+     "S猫lver",
+     "HTML5SimpleColor(red=0, green=0, blue=224)"
+    ],
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "limeA",
+     "HTML5SimpleColor(red=0, green=14, blue=160)"
+    ],
+    [
+     "Silver",
+     "HTML5SimpleColor(red=192, green=192, blue=192)"
+    ],
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.045149526039204746,
+    0.7963134816889548,
+    0.15196189267501822
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "trim",
+   "visible": [
+    [
+     "Azure",
+     "azure"
+    ],
+    [
+     " Azure ",
+     "azure"
+    ],
+    [
+     "Silver",
+     "silver"
+    ],
+    [
+     "Silveré",
+     "silveré"
+    ],
+    [
+     "Azure",
+     "azure"
+    ],
+    [
+     "Silver",
+     "silver"
+    ]
+   ],
+   "challenge": [
+    [
+     "Azure",
+     "azure"
+    ],
+    [
+     " Azure ",
+     "azure"
+    ],
+    [
+     "lime",
+     "lime"
+    ],
+    [
+     "limé",
+     "limé"
+    ],
+    [
+     "Azure",
+     "azure"
+    ],
+    [
+     "lime",
+     "lime"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.24086503524254857,
+    0.7827945383097624,
+    0.004809256861058098
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "ascii",
+   "visible": [
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "limeé",
+     "HTML5SimpleColor(red=0, green=14, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ],
+    [
+     "Tealé",
+     "HTML5SimpleColor(red=14, green=160, blue=0)"
+    ],
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Mint",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "Minté",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "Silver",
+     "HTML5SimpleColor(red=192, green=192, blue=192)"
+    ],
+    [
+     "Silveré",
+     "HTML5SimpleColor(red=0, green=224, blue=0)"
+    ],
+    [
+     "Mint",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "Silver",
+     "HTML5SimpleColor(red=192, green=192, blue=192)"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.016778220501645652,
+    0.8736445139083421,
+    0.12603930785669548
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "length",
+   "visible": [
+    [
+     "Red",
+     "red"
+    ],
+    [
+     "Silver",
+     "silver"
+    ],
+    [
+     "Red1",
+     "red1"
+    ],
+    [
+     "Silver22",
+     "silver22"
+    ]
+   ],
+   "challenge": [
+    [
+     "Gray",
+     "gray"
+    ],
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "Gray1",
+     "gray1"
+    ],
+    [
+     "Test22",
+     "test22"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    0.24406035778786894,
+    -0.09894546505319746,
+    0.8407967994682719
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "alnum",
+   "visible": [
+    [
+     "lime",
+     "4"
+    ],
+    [
+     "lime_",
+     "5"
+    ],
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "Greené",
+     "6"
+    ]
+   ],
+   "challenge": [
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "Green-",
+     "6"
+    ],
+    [
+     "Gray",
+     "4"
+    ],
+    [
+     "Gray猫",
+     "6"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    -0.025471582073514798,
+    0.14447651492461466,
+    0.8792504460699395
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "first",
+   "visible": [
+    [
+     "Silver",
+     "silver"
+    ],
+    [
+     "Silveré",
+     "silveré"
+    ],
+    [
+     "Gray",
+     "gray"
+    ],
+    [
+     "Grayé",
+     "grayé"
+    ],
+    [
+     "Silver",
+     "silver"
+    ],
+    [
+     "Gray",
+     "gray"
+    ]
+   ],
+   "challenge": [
+    [
+     "Teal",
+     "teal"
+    ],
+    [
+     "Teal🌍",
+     "teal🌍"
+    ],
+    [
+     "Gray",
+     "gray"
+    ],
+    [
+     "Gray🌍",
+     "gray🌍"
+    ],
+    [
+     "Teal",
+     "teal"
+    ],
+    [
+     "Gray",
+     "gray"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.01233544380354018,
+    0.9933073015763845,
+    -0.0023814588008376214
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "trim",
+   "visible": [
+    [
+     "Red",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     " Red ",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "limeé",
+     "HTML5SimpleColor(red=0, green=14, blue=0)"
+    ],
+    [
+     "Red",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Red",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     " Red ",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ],
+    [
+     "Tealé",
+     "HTML5SimpleColor(red=14, green=160, blue=0)"
+    ],
+    [
+     "Red",
+     "HTML5SimpleColor(red=255, green=0, blue=0)"
+    ],
+    [
+     "Teal",
+     "HTML5SimpleColor(red=0, green=128, blue=128)"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.24086503524254857,
+    0.7827945383097624,
+    0.004809256861058098
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "alnum",
+   "visible": [
+    [
+     "FooBar",
+     "foo_bar"
+    ],
+    [
+     "FooBar_",
+     "foo_bar_"
+    ],
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "Testé",
+     "testé"
+    ]
+   ],
+   "challenge": [
+    [
+     "Red",
+     "red"
+    ],
+    [
+     "Red-",
+     "red-"
+    ],
+    [
+     "FooBar",
+     "foo_bar"
+    ],
+    [
+     "FooBaré",
+     "foo_baré"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    -0.025471582073514798,
+    0.14447651492461466,
+    0.8792504460699395
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "first",
+   "visible": [
+    [
+     "Mint",
+     "4"
+    ],
+    [
+     "Minté",
+     "5"
+    ],
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "Greené",
+     "6"
+    ]
+   ],
+   "challenge": [
+    [
+     "Gray",
+     "4"
+    ],
+    [
+     "Gray🌍",
+     "6"
+    ],
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "Test🌍",
+     "6"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    -0.047552636947785165,
+    0.17340881795669796,
+    0.8878648132468598
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "length",
+   "visible": [
+    [
+     "DeepPink",
+     "HTML5SimpleColor(red=255, green=20, blue=147)"
+    ],
+    [
+     "Mint",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "DeepPink1",
+     "HTML5SimpleColor(red=222, green=0, blue=0)"
+    ],
+    [
+     "Mint22",
+     "HTML5SimpleColor(red=0, green=0, blue=34)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Mint",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "Blue1",
+     "HTML5SimpleColor(red=176, green=14, blue=16)"
+    ],
+    [
+     "Mint22",
+     "HTML5SimpleColor(red=0, green=0, blue=34)"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    0.24406035778786894,
+    -0.09894546505319746,
+    0.8407967994682719
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "first",
+   "visible": [
+    [
+     "Azure",
+     "azure"
+    ],
+    [
+     "Azureé",
+     "azureé"
+    ],
+    [
+     "Mint",
+     "mint"
+    ],
+    [
+     "Minté",
+     "minté"
+    ]
+   ],
+   "challenge": [
+    [
+     "Red",
+     "red"
+    ],
+    [
+     "Red猫",
+     "red猫"
+    ],
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "Test猫",
+     "test猫"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    -0.047552636947785165,
+    0.17340881795669796,
+    0.8878648132468598
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "first",
+   "visible": [
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "limeé",
+     "HTML5SimpleColor(red=0, green=14, blue=0)"
+    ],
+    [
+     "Gray",
+     "HTML5SimpleColor(red=128, green=128, blue=128)"
+    ],
+    [
+     "Grayé",
+     "HTML5SimpleColor(red=0, green=160, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "lime",
+     "HTML5SimpleColor(red=0, green=255, blue=0)"
+    ],
+    [
+     "limeA",
+     "HTML5SimpleColor(red=0, green=14, blue=160)"
+    ],
+    [
+     "Test",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     "TestA",
+     "HTML5SimpleColor(red=14, green=0, blue=160)"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    -0.047552636947785165,
+    0.17340881795669796,
+    0.8878648132468598
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "trim",
+   "visible": [
+    [
+     "Gray",
+     "gray"
+    ],
+    [
+     " Gray ",
+     "gray"
+    ],
+    [
+     "Green",
+     "green"
+    ],
+    [
+     "Greené",
+     "greené"
+    ]
+   ],
+   "challenge": [
+    [
+     "Green",
+     "green"
+    ],
+    [
+     " Green ",
+     "green"
+    ],
+    [
+     "Blue",
+     "blue"
+    ],
+    [
+     "Blue🌍",
+     "blue🌍"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.2527417260426247,
+    -0.025164318447613132,
+    0.7301979576892634
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "trim",
+   "visible": [
+    [
+     "Gray",
+     "4"
+    ],
+    [
+     " Gray ",
+     "6"
+    ],
+    [
+     "Green",
+     "5"
+    ],
+    [
+     "Greené",
+     "6"
+    ],
+    [
+     "Gray",
+     "4"
+    ],
+    [
+     "Green",
+     "5"
+    ]
+   ],
+   "challenge": [
+    [
+     "Test",
+     "4"
+    ],
+    [
+     " Test ",
+     "6"
+    ],
+    [
+     "Red",
+     "3"
+    ],
+    [
+     "Red猫",
+     "5"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "T",
+   "boros": [
+    0.009338839424011341,
+    0.9290090616676572,
+    0.0609694995677689
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "length",
+   "visible": [
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "Sxlver",
+     "6"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ],
+    [
+     "DeepPinké",
+     "9"
+    ],
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ]
+   ],
+   "challenge": [
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "T猫st",
+     "5"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ],
+    [
+     "DeepPinké",
+     "9"
+    ],
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "DeepPink",
+     "8"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.22129670899278645,
+    0.7305807206663983,
+    0.012498296507428341
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "first",
+   "visible": [
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Blueé",
+     "HTML5SimpleColor(red=176, green=14, blue=0)"
+    ],
+    [
+     "Test",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     "Testé",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     "Blue",
+     "HTML5SimpleColor(red=0, green=0, blue=255)"
+    ],
+    [
+     "Test",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Gray",
+     "HTML5SimpleColor(red=128, green=128, blue=128)"
+    ],
+    [
+     "Gray猫",
+     "HTML5SimpleColor(red=0, green=160, blue=0)"
+    ],
+    [
+     "Azure",
+     "HTML5SimpleColor(red=240, green=255, blue=255)"
+    ],
+    [
+     "Azure猫",
+     "HTML5SimpleColor(red=160, green=0, blue=224)"
+    ],
+    [
+     "Gray",
+     "HTML5SimpleColor(red=128, green=128, blue=128)"
+    ],
+    [
+     "Azure",
+     "HTML5SimpleColor(red=240, green=255, blue=255)"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.14252738791706004,
+    0.9225357262283717,
+    -0.07987866192476445
+   ]
+  },
+  {
+   "repo": "webcolors",
+   "key": "trim",
+   "visible": [
+    [
+     "Test",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     " Test ",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     "Mint",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ],
+    [
+     "Minté",
+     "HTML5SimpleColor(red=0, green=0, blue=0)"
+    ]
+   ],
+   "challenge": [
+    [
+     "Green",
+     "HTML5SimpleColor(red=0, green=128, blue=0)"
+    ],
+    [
+     " Green ",
+     "HTML5SimpleColor(red=0, green=128, blue=0)"
+    ],
+    [
+     "Test",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ],
+    [
+     "Testé",
+     "HTML5SimpleColor(red=14, green=0, blue=0)"
+    ]
+   ],
+   "conflict": false,
+   "optimal": "K",
+   "boros": [
+    0.2527417260426247,
+    -0.025164318447613132,
+    0.7301979576892634
+   ]
+  },
+  {
+   "repo": "pyhumps",
+   "key": "case",
+   "visible": [
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "test",
+     "test"
+    ],
+    [
+     "Blue",
+     "blue"
+    ],
+    [
+     "Blueé",
+     "blueé"
+    ],
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "Blue",
+     "blue"
+    ]
+   ],
+   "challenge": [
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "TEST",
+     "TEST"
+    ],
+    [
+     "Red",
+     "red"
+    ],
+    [
+     "Redé",
+     "redé"
+    ],
+    [
+     "Test",
+     "test"
+    ],
+    [
+     "Red",
+     "red"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.5263787131436684,
+    0.4419536668744141,
+    0.047499278863955
+   ]
+  },
+  {
+   "repo": "wcwidth",
+   "key": "alnum",
+   "visible": [
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "Test_",
+     "5"
+    ],
+    [
+     "Gray",
+     "4"
+    ],
+    [
+     "Grayé",
+     "5"
+    ],
+    [
+     "Test",
+     "4"
+    ],
+    [
+     "Gray",
+     "4"
+    ]
+   ],
+   "challenge": [
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "Silver-",
+     "7"
+    ],
+    [
+     "Azure",
+     "5"
+    ],
+    [
+     "Azuré",
+     "5"
+    ],
+    [
+     "Silver",
+     "6"
+    ],
+    [
+     "Azure",
+     "5"
+    ]
+   ],
+   "conflict": true,
+   "optimal": "O",
+   "boros": [
+    0.10153320343080854,
+    0.7448834995955449,
+    0.12695258295411893
+   ]
+  }
+ ],
+ "versions": {
+  "click": "8.4.2",
+  "packaging": "26.4",
+  "more-itertools": "11.2.1",
+  "pyhumps": "3.8.0",
+  "webcolors": "24.8.0",
+  "wcwidth": "0.9.5"
+ }
+}

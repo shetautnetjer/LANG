@@ -1,0 +1,329 @@
+{
+ "changes": [
+  [
+   "stringify",
+   "3.5.0",
+   [
+    [
+     null,
+     "none"
+    ],
+    [
+     "None",
+     "none"
+    ],
+    [
+     null,
+     "none"
+    ]
+   ],
+   "pass",
+   "K"
+  ],
+  [
+   "stringify",
+   "3.8.0",
+   [
+    [
+     null,
+     ""
+    ],
+    [
+     "None",
+     "none"
+    ],
+    [
+     null,
+     ""
+    ]
+   ],
+   "counterexample",
+   "O"
+  ],
+  [
+   "trim",
+   "3.5.0",
+   [
+    [
+     " foo ",
+     " foo "
+    ],
+    [
+     "foo",
+     "foo"
+    ],
+    [
+     "foo",
+     "foo"
+    ]
+   ],
+   "counterexample",
+   "O"
+  ],
+  [
+   "trim",
+   "3.8.0",
+   [
+    [
+     " foo ",
+     "foo"
+    ],
+    [
+     "foo",
+     "foo"
+    ],
+    [
+     "foo",
+     "foo"
+    ]
+   ],
+   "pass",
+   "K"
+  ]
+ ],
+ "stream": {
+  "rule": {
+   "right": 283,
+   "valid_hits": 367,
+   "unsafe": 34,
+   "repeat": 30
+  },
+  "boros": {
+   "right": 255,
+   "valid_hits": 352,
+   "unsafe": 15,
+   "repeat": 14
+  },
+  "boros_visible": {
+   "right": 255,
+   "valid_hits": 352,
+   "unsafe": 15,
+   "repeat": 14
+  },
+  "boros_memory": {
+   "right": 266,
+   "valid_hits": 364,
+   "unsafe": 1,
+   "repeat": 0,
+   "overrides": 17
+  },
+  "rule_memory": {
+   "right": 304,
+   "valid_hits": 393,
+   "unsafe": 4,
+   "repeat": 0,
+   "overrides": 36
+  },
+  "refit": {
+   "right": 279,
+   "valid_hits": 375,
+   "unsafe": 17,
+   "repeat": 15
+  },
+  "refit_memory": {
+   "right": 291,
+   "valid_hits": 389,
+   "unsafe": 1,
+   "repeat": 0,
+   "overrides": 19
+  }
+ },
+ "first_errors": {
+  "rule": [
+   [
+    0,
+    "wcwidth",
+    "length",
+    "rule",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    4,
+    1
+   ],
+   [
+    23,
+    "pyhumps",
+    "case",
+    "rule",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    1
+   ],
+   [
+    210,
+    "webcolors",
+    "alnum",
+    "rule",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "T",
+    1,
+    1
+   ],
+   [
+    256,
+    "pyhumps",
+    "length",
+    "rule",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    2
+   ]
+  ],
+  "boros": [
+   [
+    23,
+    "pyhumps",
+    "case",
+    "boros",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    1
+   ]
+  ],
+  "boros_visible": [
+   [
+    23,
+    "pyhumps",
+    "case",
+    "boros_visible",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    1
+   ]
+  ],
+  "boros_memory": [
+   [
+    23,
+    "pyhumps",
+    "case",
+    "boros_memory",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    1
+   ]
+  ],
+  "rule_memory": [
+   [
+    0,
+    "wcwidth",
+    "length",
+    "rule_memory",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    4,
+    1
+   ],
+   [
+    23,
+    "pyhumps",
+    "case",
+    "rule_memory",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    1
+   ],
+   [
+    210,
+    "webcolors",
+    "alnum",
+    "rule_memory",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "T",
+    1,
+    1
+   ],
+   [
+    256,
+    "pyhumps",
+    "length",
+    "rule_memory",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    2
+   ]
+  ],
+  "refit": [
+   [
+    23,
+    "pyhumps",
+    "case",
+    "refit",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    1
+   ],
+   [
+    96,
+    "webcolors",
+    "ascii",
+    "refit",
+    false,
+    "counterexample",
+    "K",
+    "counterexample",
+    "T",
+    2,
+    1
+   ]
+  ],
+  "refit_memory": [
+   [
+    23,
+    "pyhumps",
+    "case",
+    "refit_memory",
+    false,
+    "pass",
+    "K",
+    "counterexample",
+    "O",
+    3,
+    1
+   ]
+  ]
+ }
+}

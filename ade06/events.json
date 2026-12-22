@@ -1,0 +1,138 @@
+[
+  {
+    "seq": 1,
+    "at": 1797917546,
+    "task": "*",
+    "actor": "operator",
+    "event": "init",
+    "note": "0 tokens, 0 cents"
+  },
+  {
+    "seq": 2,
+    "at": 1797917546,
+    "task": "opal",
+    "actor": "operator",
+    "event": "add",
+    "note": "boundary values"
+  },
+  {
+    "seq": 3,
+    "at": 1797917546,
+    "task": "fern",
+    "actor": "operator",
+    "event": "add",
+    "note": "state transitions"
+  },
+  {
+    "seq": 4,
+    "at": 1797917546,
+    "task": "cobalt",
+    "actor": "operator",
+    "event": "add",
+    "note": "small counterexamples"
+  },
+  {
+    "seq": 5,
+    "at": 1797917547,
+    "task": "score",
+    "actor": "operator",
+    "event": "add",
+    "note": "verify finite goals"
+  },
+  {
+    "seq": 6,
+    "at": 1797917560,
+    "task": "opal",
+    "actor": "opal",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 7,
+    "at": 1797917561,
+    "task": "fern",
+    "actor": "fern",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 8,
+    "at": 1797917565,
+    "task": "cobalt",
+    "actor": "cobalt",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 9,
+    "at": 1797917568,
+    "task": "opal",
+    "actor": "opal",
+    "event": "submit",
+    "note": "opal.json 24 inputs"
+  },
+  {
+    "seq": 10,
+    "at": 1797917570,
+    "task": "fern",
+    "actor": "fern",
+    "event": "submit",
+    "note": "fern.json 24 inputs"
+  },
+  {
+    "seq": 11,
+    "at": 1797917574,
+    "task": "cobalt",
+    "actor": "cobalt",
+    "event": "submit",
+    "note": "cobalt.json 24 inputs"
+  },
+  {
+    "seq": 12,
+    "at": 1797917661,
+    "task": "opal",
+    "actor": "operator",
+    "event": "accept",
+    "note": "unique and in domain"
+  },
+  {
+    "seq": 13,
+    "at": 1797917661,
+    "task": "fern",
+    "actor": "operator",
+    "event": "accept",
+    "note": "unique and in domain"
+  },
+  {
+    "seq": 14,
+    "at": 1797917661,
+    "task": "cobalt",
+    "actor": "operator",
+    "event": "accept",
+    "note": "unique and in domain"
+  },
+  {
+    "seq": 15,
+    "at": 1797917661,
+    "task": "score",
+    "actor": "aya",
+    "event": "start",
+    "note": "reserved"
+  },
+  {
+    "seq": 16,
+    "at": 1797917689,
+    "task": "score",
+    "actor": "aya",
+    "event": "submit",
+    "note": "Bounded replay passed, two reverse model stops unresolved"
+  },
+  {
+    "seq": 17,
+    "at": 1797917689,
+    "task": "score",
+    "actor": "operator",
+    "event": "accept",
+    "note": "Native LANG and two negative controls passed"
+  }
+]

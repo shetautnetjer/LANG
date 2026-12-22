@@ -1,0 +1,8 @@
+state goal=0 complete=0 conflict=0 stop=0 accepted=0
+step lock * -> goal=1
+step predict * -> stop=1
+step cover goal==1 -> complete=1
+step mismatch * -> conflict=1 accepted=0
+step stale * -> goal=0 complete=0 conflict=0 accepted=0
+step accept goal==1 & complete==1 & conflict==0 -> accepted=1
+invariant valid accepted==0 | goal==1 & complete==1 & conflict==0

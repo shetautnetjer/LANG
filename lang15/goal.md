@@ -1,0 +1,5 @@
+Work only in Aya-Cloud/lang15. Run /tmp/board15 start NAME NAME first. No other files, releases, sources, history, memory, network or tools except writing and validating your own inputs. No execution against libraries. Provide NAME.json containing exactly three arrays of eight unique ranked inputs each. Anticipate subtle functional errors. Every case must fall in the domains below.
+- chunk: row [length,n]. toolz.partition_all(n,iter(range(length))) should emit consecutive chunks including any short tail. length 0 through 10, n 1 through 4.
+- sorted: row [values,x]. sortedcontainers.SortedList(values) then add(x), discard(0) once, then inspect full list and bisect_left(x). values is a list of 0 through 3 integers, every integer including x from {-1,0,1}.
+- cache: row is a string of 1 through 4 characters from ABCabc. cachetools.LRUCache(maxsize=2) starts empty. Uppercase writes the key. Lowercase reads its uppercase key, ignoring misses. Inspect sorted surviving keys. Reads on hits and writes including updates refresh recency.
+Then /tmp/board15 submit NAME NAME 0 0 "NAME.json 24 inputs". No other edits.

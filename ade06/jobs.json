@@ -1,0 +1,26 @@
+[
+  {
+    "name": "opal",
+    "focus": "boundary values",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "9c03296608780ee6e0a7e969857ffee2c1ba51bb0c853ded20ff909126a83ec8"
+  },
+  {
+    "name": "fern",
+    "focus": "state transitions",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "9c03296608780ee6e0a7e969857ffee2c1ba51bb0c853ded20ff909126a83ec8"
+  },
+  {
+    "name": "cobalt",
+    "focus": "small counterexamples",
+    "ops": [
+      "HYPOTHESIS_BRANCH"
+    ],
+    "goal": "9c03296608780ee6e0a7e969857ffee2c1ba51bb0c853ded20ff909126a83ec8"
+  }
+]

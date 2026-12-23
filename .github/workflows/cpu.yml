@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, edge, 'review/**']
 permissions:
   contents: read
 jobs:
@@ -20,5 +20,34 @@ jobs:
       - run: python3 bench.py 1
       - run: python3 ctx01/grade.py
       - run: python3 ctx02/grade.py
-      - run: python3 ctx02/crystal.py | diff - ctx02/trace.jsonl
+      - shell: bash
+        run: python3 ctx02/crystal.py | diff - ctx02/trace.jsonl
       - run: python3 ctx03/crystals.py && python3 ctx03/score.py
+  foundation:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - shell: bash
+        run: |
+          for record in AGENTS.md PROJECT.md STATUS.md DECISIONS.md; do
+            if [[ ! -f "$record" || -L "$record" ]] || ! grep -q '[^[:space:]]' "$record"; then
+              echo "Missing or empty project record: $record"
+              exit 1
+            fi
+          done
+  cpu-clean-merge:
+    if: ${{ always() }}
+    needs: [verify, foundation]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - shell: bash
+        env:
+          VERIFY: ${{ needs.verify.result }}
+          FOUNDATION: ${{ needs.foundation.result }}
+        run: |
+          printf 'CPU verification: %s\nProject records: %s\n' "$VERIFY" "$FOUNDATION"
+          [[ "$VERIFY" == success && "$FOUNDATION" == success ]]

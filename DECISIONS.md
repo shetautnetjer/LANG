@@ -34,3 +34,13 @@ test exact blocker identities and reasons. Boros remains advisory because
 its initial advantage on abstentions did not generalize to the second set.
 No model promotion, execution authority, compiler default or downstream
 interface change.
+
+## LANG-20 / PTAH-32 · proposed
+
+Keep a shared checked integer notation with an optional Ptah target and
+a separate host reference implementation. The dialect reduced submitted
+source relative to raw Ptah, but did not beat Python or native C++ on
+source length. Hardware, IPC and repeated verifier startup affect timing.
+Retain C++ for kernels. Avoid replacing the broader language on this pilot.
+The resident worker probes private CLI internals for benchmarking only.
+No SDK dependency on Ptah internals and no merge into a production grammar.

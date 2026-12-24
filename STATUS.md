@@ -46,3 +46,15 @@ Ptah replays reproduced identical output bytes within each experiment.
 Source authentication and operand extraction remain open. Require exact
 revision CI and review. Next test should separate ambiguous posterior
 and expectation pairs and require complete premises before routing.
+
+## 2026-12-24 · LANG-20 / PTAH-32 · review candidate
+
+Aya owns the experiment. The project owner reviews acceptance. Based on
+LANG-19 PR #4 at a11e0c7. [Methods and scoped results](lang20/README.md).
+Local CPU tests passed. Six primary arms each matched 192 initial decisions
+and 288 extra boundary cases. Two independent LANG submissions crossed
+backends without changing outcomes. Additional unused-operation probes
+exposed missing overflow and divide-by-zero checks. Fixed lowering and
+added regressions. No promotion or runtime changes outside this experiment.
+Review the exact revision and stacked base before integration. Next measure
+persistent contract costs without weakening evidence freshness.

@@ -1,4 +1,4 @@
-# Aya cloud CPU workspace · LANG-01
+# Aya cloud CPU workspace · LANG
 On Linux x86-64 with glibc, Bash, g++ 14, Python 3 with venv, curl, GNU tar and zstd, run
 
     bash setup.sh
@@ -16,7 +16,7 @@ bash check.sh && bash alien.sh during setup to populate the source cache.
 Re-run bash check.sh && bash alien.sh after changes.
 
 GitHub Actions verifies main and pull requests and supports manual dispatch.
-[Cloud run with Alien](https://github.com/shetautnetjer/LANG-01/actions/runs/50899723035)
+[Cloud run with Alien](https://github.com/shetautnetjer/LANG/actions/runs/50899723035)
 passed C++ replay, UBSan boundary checks, Z3, Lean, and Alien stage-zero execution.
 The local Alien VM matched 128 cases. The mutant disagreed on 124.
 This tests interpreted expressions. Native Alien compilation is unconfirmed.
@@ -66,3 +66,7 @@ Recompute after changing compiler, domain or inputs. See [CTX-01](CTX-01.md).
 The original work in this repository is available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the other parties defined there. Copies and derivatives must preserve the applicable notices and restrictions. See the license for the independent-user provision and full terms.
 
 Third-party materials retain their original terms. This license does not cover external works linked from this repository.
+
+## LANG-18 / PTAH-30
+
+[Optional Mathlib, Z3, Rattle and Ptah verification](lang18/README.md) for the bounded loss language.

@@ -27,7 +27,8 @@ string expr(Node x,string lang){
 }
 int main(int argc, char** argv) try {
     const bool split = argc==2 && string(argv[1])=="--obligations";
-    if(argc!=1 && !split) throw runtime_error("usage: aya [--obligations]");
+    const bool mathlib = argc==2 && string(argv[1])=="--mathlib";
+    if(argc!=1 && !split && !mathlib) throw runtime_error("usage: aya [--obligations|--mathlib]");
     map<string,int> ids{{"p",0},{"n",1},{"h",2}};
     vector<Node> nodes;
     string line; int result=-1;
@@ -59,7 +60,7 @@ int main(int argc, char** argv) try {
     const string domain="(set-logic QF_LIA)\n(declare-const p Int)\n(declare-const n Int)\n"
          "(declare-const h Bool)\n(assert (and (>= p 0) (>= n 0) (<= (+ p n) 32767)))\n";
     smt<<domain;
-    lean<<"import Std\ndef loss2 (p n : Int) (h : Bool) : Int :=\n";
+    lean<<(mathlib ? "import Mathlib.Tactic.Ring" : "import Std")<<"\ndef loss2 (p n : Int) (h : Bool) : Int :=\n";
     alien<<"(def loss2 ((p i64) (n i64) (h i64)) -> i64\n";
     // Emit one standalone query per check. Bindings are topologically ordered.
     auto obligation = [&](int root, const string& violation) {
@@ -92,7 +93,29 @@ int main(int argc, char** argv) try {
     smt<<"(assert (or (distinct "<<r<<" (* 2 (ite h n p)))"<<bad<<"))\n(check-sat)\n";
     lean<<"  "<<r<<"\ntheorem correct (p n : Int) (h : Bool) :\n"
           "    loss2 p n h = 2 * (if h then n else p) := by\n"
-          "  cases h <;> simp [loss2] <;> omega\n";
+          "  cases h <;> simp [loss2] <;> "<<(mathlib ? "ring" : "omega")<<"\n";
+    if(mathlib){
+        lean<<"theorem bounded (p n : Int) (h : Bool) (a : 0 ≤ p) (b : 0 ≤ n) (c : p+n ≤ 32767) :\n"
+              "    0 ≤ loss2 p n h ∧ loss2 p n h ≤ 65534 := by\n"
+              "  rw [correct]\n  split <;> omega\n"
+              "#print axioms correct\n#print axioms bounded\n";
+        // Quantify the actual SSA values. Keep sharing explicit even when
+        // a chain of repeated additions would expand exponentially.
+        if(!nodes.empty()){
+            lean<<"set_option maxHeartbeats 3000000 in\n"
+                  "theorem intermediates (p n : Int) (h : Bool) (a : 0 ≤ p) (b : 0 ≤ n) (c : p+n ≤ 32767) :\n";
+            for(int i=0;i<int(nodes.size());++i){
+                const auto v=ref(i+3);
+                lean<<"  ∀ ("<<v<<" : Int), "<<v<<" = "<<expr(nodes[i],"lean")<<" →\n";
+            }
+            for(int i=0;i<int(nodes.size());++i){
+                const auto v=ref(i+3);
+                if(i) lean<<" ∧\n";
+                lean<<"  (-2147483648 ≤ "<<v<<" ∧ "<<v<<" ≤ 2147483647)";
+            }
+            lean<<" := by\n  cases h <;> intros <;> omega\n#print axioms intermediates\n";
+        }
+    }
     alien<<"  "<<r<<string(nodes.size()+1,')')<<"\n";
     for(auto f:{&cpp,&smt,&lean,&alien}) f->close();
 } catch(const exception& e){cerr<<e.what()<<'\n';return 1;}

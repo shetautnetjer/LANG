@@ -7,6 +7,9 @@ from pathlib import Path
 from cases import test_sources
 from engine import binding, filehash, ptah, setup, truth
 
+if not __debug__:
+    raise RuntimeError("Research checks require assertions enabled")
+
 base = Path(sys.argv[1]).resolve()
 pins = json.loads((base / "pins.json").read_text())
 for name, h in setup()[1].items():

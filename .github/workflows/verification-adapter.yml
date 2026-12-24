@@ -26,6 +26,7 @@ jobs:
           "$RUNNER_TEMP/solver/bin/pip" install --require-hashes --no-deps -r "$RUNNER_TEMP/pins.txt"
           g++ -std=c++20 -O2 -Wall -Wextra -Wpedantic -Werror .verification-sdk/tools/verified_dispatch_native.cpp -o "$RUNNER_TEMP/native"
           python3 tests/test_verification_replay.py --sdk .verification-sdk --native "$RUNNER_TEMP/native" --z3 "$RUNNER_TEMP/solver/bin/z3"
+      - run: python3 -O lang18/test_guardrails.py
       - name: Check Mathlib proof and reject intermediate overflow
         run: |
           sudo apt-get update

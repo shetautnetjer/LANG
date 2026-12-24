@@ -49,7 +49,8 @@ def truth(src):
 
 
 def features(src):
-    lines = [x.split() for x in src.splitlines() if x.startswith("let ")]
+    rows = (x.partition("#")[0].split() for x in src.splitlines())
+    lines = [row for row in rows if row and row[0] == "let"]
     depths = {"p": 0, "n": 0}
     for line in lines:
         a, b = line[-2:]

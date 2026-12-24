@@ -8,6 +8,9 @@ from boros import Sequential, optim
 
 from cases import features, test_sources, training, truth
 
+if not __debug__:
+    raise RuntimeError("Research checks require assertions enabled")
+
 dest = Path(sys.argv[1])
 dest.mkdir(exist_ok=False)
 train = training(18030, 480)

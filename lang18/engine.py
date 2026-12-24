@@ -131,9 +131,11 @@ def native(folder, points=POINTS):
 def z3(folder):
     out = run([SOLVER, "check.smt2"], folder).stdout
     (folder / "z3.log").write_text(out)
-    if out.splitlines()[0] not in ("sat", "unsat"):
+    if out.strip() == "unsat":
+        return True
+    if out.partition("\n")[0] != "sat":
         raise ValueError("solver inconclusive")
-    return out.strip() == "unsat"
+    return False
 
 
 def lean(folder, env, math):

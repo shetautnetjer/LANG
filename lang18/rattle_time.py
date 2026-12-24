@@ -12,6 +12,9 @@ from pathlib import Path
 from cases import POINTS, ROOT
 
 
+if not __debug__:
+    raise RuntimeError("Research checks require assertions enabled")
+
 def digest(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 

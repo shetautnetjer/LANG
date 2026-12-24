@@ -23,6 +23,8 @@ def dispatch(path, p, n, h, revision):
     original = path.read_bytes()
     if not 0 < len(original) <= 65536 or revision != sha(original):
         raise ValueError("missing or stale source")
+    if not original.isascii():
+        raise ValueError("invalid source")
     src = original.decode("ascii")
     if "\x00" in src:
         raise ValueError("invalid source")

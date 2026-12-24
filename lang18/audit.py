@@ -107,7 +107,9 @@ def controls():
         ptah(1, 1, binding, binding, stale=True),
         ptah(1, 1, binding, binding, action=True),
     ]
-    assert [bool(r.get("receipt")) for r in rows] == [True, False, False, False, False]
+    expected = [True, False, False, False, False]
+    if [bool(r.get("receipt")) for r in rows] != expected:
+        raise ValueError("Ptah control mismatch")
     return rows
 
 

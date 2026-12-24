@@ -21,5 +21,8 @@ EOF
 "$BAZEL" --ignore_all_rc_files --max_idle_secs=180 build --jobs=4 //:losscheck
 cmp bazel-bin/losscheck bazel-bin/losscheck.verdict
 test ! -e bazel-bin/losscheck.verdict.axioms
-diff -u <(printf '%s\n' 0 0 2 2 10 22 34 0 0 46 98 14) <(bazel-bin/losscheck)
+tmp=$(mktemp)
+trap 'rm -f "$tmp"' EXIT
+bazel-bin/losscheck > "$tmp"
+diff -u <(printf '%s\n' 0 0 2 2 10 22 34 0 0 46 98 14) "$tmp"
 echo "ORACLE=$PWD/bazel-bin/losscheck"

@@ -7,6 +7,9 @@ from audit import filehash
 from cases import BASE, prefix
 from dispatch import dispatch
 
+if not __debug__:
+    raise RuntimeError("Research checks require assertions enabled")
+
 with TemporaryDirectory() as tmp:
     path = Path(tmp) / "p.aya"
     path.write_text(BASE)

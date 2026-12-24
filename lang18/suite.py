@@ -13,6 +13,9 @@ from audit import controls, sha
 from cases import features, test_sources
 from engine import check, filehash, prepare, setup, truth
 
+if not __debug__:
+    raise RuntimeError("Research checks require assertions enabled")
+
 out = Path(sys.argv[1]).resolve()
 out.mkdir()
 model = Path(os.environ["MODEL"])
@@ -28,12 +31,12 @@ pins.update(
 )
 (out / "pins.json").write_text(json.dumps(pins, indent=2))
 (out / "controls.json").write_text(json.dumps(controls(), indent=2))
+network = Sequential.load(str(model / "final.ck"))
+inputs = list(map(features, sources))
 start = time.perf_counter()
 scores = [
     s[0]
-    for s in Sequential.load(str(model / "final.ck")).predict(
-        list(map(features, sources))
-    )
+    for s in network.predict(inputs)
 ]
 route_ms = (time.perf_counter() - start) * 1000
 selected = set(sorted(range(len(scores)), key=lambda i: -scores[i])[: len(scores) // 2])
@@ -58,7 +61,7 @@ for i, src in enumerate(sources):
 summary = {
     "programs": len(sources),
     "compile_ms": statistics.median(x["compile_ms"] for x in results),
-    "batch_routing_ms": route_ms,
+    "batch_prediction_ms": route_ms,
     "ptah_ms": statistics.median(x["ptah_ms"] for x in results),
     "verified": sum(x["verified"] for x in results),
 }

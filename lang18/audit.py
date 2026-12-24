@@ -3,6 +3,7 @@
 import hashlib
 import json
 import os
+import re
 import subprocess
 import tempfile
 from pathlib import Path
@@ -34,7 +35,12 @@ require decision inert bool effects audit host noauth true
 """
 
 
-def ptah(decision, expected, binding, pinned, stale=False, action=False):
+def ptah(decision, expected, binding, pinned, stale=False, action=False, *, host_pin=None):
+    policy = POLICY
+    if host_pin is not None:
+        if not re.fullmatch("[a-f0-9]{64}", host_pin):
+            raise ValueError("invalid reference pin")
+        policy += f"require decision original text baseline audit oracle digest s:{host_pin}\n"
     records = []
     for name, source, key, kind, val in (
         ("candidate", "run", "result", "i64", int(decision)),
@@ -58,7 +64,7 @@ def ptah(decision, expected, binding, pinned, stale=False, action=False):
         (root / "policy").write_text(
             "contract 3\ncoverage 2\nauthority replay\nauthority reference\ndependency schema 1\n"
             + members
-            + POLICY
+            + policy
         )
         for owner in ("replay", "reference"):
             (root / (owner + ".inventory")).write_text(
@@ -107,9 +113,21 @@ def controls():
         ptah(1, 1, binding, binding, stale=True),
         ptah(1, 1, binding, binding, action=True),
     ]
-    expected = [True, False, False, False, False]
-    if [bool(r.get("receipt")) for r in rows] != expected:
-        raise ValueError("Ptah control mismatch")
+    expected = [
+        set(),
+        {"same", "__equal:decision:matched"},
+        {"__equal:decision:bound"},
+        {"__obs.decision", "__equal:decision:matched", "__contract.decision.source"},
+        {"__contract.decision.inert"},
+    ]
+    for i, (record, ids) in enumerate(zip(rows, expected, strict=True)):
+        reason = "missing_evidence" if i == 3 else "counterexample"
+        if (bool(record.get("receipt")) != (i == 0)
+                or record["verdict"] != ("deferred" if ids else "verified")
+                or len(record["blockers"]) != len(ids)
+                or {b["id"] for b in record["blockers"]} != ids
+                or any(b["reason"] != reason for b in record["blockers"])):
+            raise ValueError("Ptah control mismatch")
     return rows
 
 

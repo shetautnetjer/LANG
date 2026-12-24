@@ -1,0 +1,1 @@
+{"question":"What is the posterior probability after a positive test?","source":"demo.test","revision":1,"claim":{"rule":"posterior","version":1,"unit":"probability","args":{"prior":"1/10","sensitivity":"9/10","false_positive":"1/10"},"value":"1/2"}}

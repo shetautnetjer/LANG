@@ -27,6 +27,22 @@ jobs:
           g++ -std=c++20 -O2 -Wall -Wextra -Wpedantic -Werror .verification-sdk/tools/verified_dispatch_native.cpp -o "$RUNNER_TEMP/native"
           python3 tests/test_verification_replay.py --sdk .verification-sdk --native "$RUNNER_TEMP/native" --z3 "$RUNNER_TEMP/solver/bin/z3"
       - run: python3 -O lang18/test_guardrails.py
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: shetautnetjer/ptah
+          ref: 94c480c3e51a437881c97c24888e61e266dc192b
+          path: .verification-ptah
+          persist-credentials: false
+      - name: Replay LANG-19 arithmetic and Ptah contract controls
+        run: |
+          cmake -S .verification-ptah -B "$RUNNER_TEMP/ptah" -DPTAH_BUILD_TESTS=OFF
+          cmake --build "$RUNNER_TEMP/ptah" --target ptah --parallel 2
+          export PTAH="$RUNNER_TEMP/ptah/ptah"
+          test -x "$PTAH"
+          python3 -O -m unittest -v lang19.test_crystal
+          pin=ac2abda2d813228649beb9066152e02539a57807927e1576241bc5c92b0b3d08
+          python3 -m lang19.witness lang19/reference.json "$pin" <lang19/demo.json > "$RUNNER_TEMP/receipt"
+          python3 -c 'import json,sys; r=json.load(sys.stdin); sys.exit(0 if r["crystal"]["claim"]["value"]=="1/2" and r["audit"]["receipt"] else 1)' < "$RUNNER_TEMP/receipt"
       - name: Check Mathlib proof and reject intermediate overflow
         run: |
           sudo apt-get update

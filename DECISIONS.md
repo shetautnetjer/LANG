@@ -21,3 +21,16 @@ of learned scores. At 12 checks, Boros and the fixed rule each selected
 of them. Maintain proof-enabled Rattle for evidence, incremental unproved
 mode for edit feedback only. Fresh and incremental artifacts differed in
 all eight pairs, despite matching sample outputs. No authority transfer.
+
+## LANG-19 / PTAH-31 · proposed
+
+Recover the dependency closure and conservative review guard without
+importing historical worktrees. Treat typed, versioned equation calls as a
+candidate interface for agents. Keep arithmetic, routing and proof of
+agreement with a host-supplied reference separate. A routing receipt alone
+never validates a computation. Supply an additional original digest pin
+for crystal replay. Retain the previous adapter for earlier callers and
+test exact blocker identities and reasons. Boros remains advisory because
+its initial advantage on abstentions did not generalize to the second set.
+No model promotion, execution authority, compiler default or downstream
+interface change.

@@ -1,0 +1,19 @@
+#![dialect(Rust)]
+// Independent one-bin oracle. Host supplies doubled counts.
+pub fn expected_loss2(twice_p: u64, twice_n: u64, h: bool) -> u64 {
+    if h { twice_n } else { twice_p }
+}
+fn main() {
+println!("{}", expected_loss2(0,0,false));
+println!("{}", expected_loss2(0,0,true));
+println!("{}", expected_loss2(2,2,false));
+println!("{}", expected_loss2(2,2,true));
+println!("{}", expected_loss2(10,22,false));
+println!("{}", expected_loss2(10,22,true));
+println!("{}", expected_loss2(34,0,false));
+println!("{}", expected_loss2(34,0,true));
+println!("{}", expected_loss2(0,46,false));
+println!("{}", expected_loss2(0,46,true));
+println!("{}", expected_loss2(98,14,false));
+println!("{}", expected_loss2(98,14,true));
+}

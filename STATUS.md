@@ -4,11 +4,30 @@
 
 State: CI and project-record proposal pending exact-head hosted verification and repository review.
 
-Baseline: [2afdb17](https://github.com/shetautnetjer/LANG-01/commit/2afdb1796b5337549f5e777221dce271e075402c).
-The [baseline CPU Actions run](https://github.com/shetautnetjer/LANG-01/actions/runs/51200090319) succeeded, including setup/check, Alien stage-zero, benchmark and CTX-01/02/03 steps. Existing README records a prior [Alien run](https://github.com/shetautnetjer/LANG-01/actions/runs/50899723035) with 128 matched cases and 124 mutant disagreements; these are archived observations, not a new run.
+Baseline: [2afdb17](https://github.com/shetautnetjer/LANG/commit/2afdb1796b5337549f5e777221dce271e075402c).
+The [baseline CPU Actions run](https://github.com/shetautnetjer/LANG/actions/runs/51200090319) succeeded, including setup/check, Alien stage-zero, benchmark and CTX-01/02/03 steps. Existing README records a prior [Alien run](https://github.com/shetautnetjer/LANG/actions/runs/50899723035) with 128 matched cases and 124 mutant disagreements; these are archived observations, not a new run.
 
 Scope: preserve the existing tests, label aggregate acceptance explicitly, check required project records, and support development and review branch CI. Historical experiments remain on their original branches.
 
 Blockers and limits: native Alien compilation is unconfirmed; formal Rattle verification is outstanding; the optional Rattle smoke path was previously tested only with a missing compiler. No CUDA validation is in scope. Lean verifies the stated mathematical identity, not the compiler/runtime binary.
 
 Next action: verify the proposed exact-head jobs, review and merge the change through the authorized repository process, then confirm edge and required checks are configured separately. Do not claim protection or successful promotion from the existence of this file.
+
+## VERIFY-DISPATCH-02 · optional replay candidate
+The bounded implication replay adapter and its tests against the reviewed SDK and real Z3 5.5 passed locally. Existing pinned CPU suite requires Lean 4.19.0 and Z3 4.13.3; that exact local toolchain was unavailable. Require the existing hosted CPU/clean-merge gates and separate adapter evidence before integration. No compiler, language grammar or license change.
+
+## 2026-12-24 · LANG-18 / PTAH-30 · local review candidate
+
+Aya owns implementation. Project owner reviews acceptance. Starting point
+2eb659ef6fe616288cc8c1e56b258690bdda8c59 on top of edge 63dcb7e6.
+See [run instructions](lang18/README.md). Local Linux CPU verification
+passed with Lean 4.19.0 and Z3 4.13.3, plus the previous bounded SDK replay
+with Z3 5.5. The earlier missing-toolchain observation is superseded.
+The first Mathlib output-only proof left three intermediate overflow cases
+uncovered. All three were caught after adding SSA bounds. On 24 synthetic
+programs, Z3, extended Mathlib and the guarded route each matched all 24
+independent reference decisions. Ptah replay reproduced 135 matching decisions
+and nine withheld across all arms. The receipt sources share one host.
+No remote CI, production deployment, general compiler correctness or model
+promotion is claimed. Next step is review of the patch and a fresh holdout
+with independently signed inputs before broader integration.

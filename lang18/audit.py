@@ -122,11 +122,15 @@ def controls():
     ]
     for i, (record, ids) in enumerate(zip(rows, expected, strict=True)):
         reason = "missing_evidence" if i == 3 else "counterexample"
+        if not isinstance(record, dict):
+            raise ValueError("Ptah control mismatch")
+        blockers = record.get("blockers")
         if (bool(record.get("receipt")) != (i == 0)
-                or record["verdict"] != ("deferred" if ids else "verified")
-                or len(record["blockers"]) != len(ids)
-                or {b["id"] for b in record["blockers"]} != ids
-                or any(b["reason"] != reason for b in record["blockers"])):
+                or record.get("verdict") != ("deferred" if ids else "verified")
+                or not isinstance(blockers, list) or len(blockers) != len(ids)
+                or any(not isinstance(b, dict) or not isinstance(b.get("id"), str)
+                       or b.get("reason") != reason for b in blockers)
+                or {b["id"] for b in blockers} != ids):
             raise ValueError("Ptah control mismatch")
     return rows
 

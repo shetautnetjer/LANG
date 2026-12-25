@@ -106,40 +106,55 @@ def closure(graph, key):
     return {k: graph[k] for k in seen}
 
 
-def _reaches_change(graph, root, changed, known):
-    # Forward reference, different from Ptah's reverse propagation. Cache
-    # only a proved path to a changed leaf, or a completely explored negative.
-    if root in known:
-        return known[root]
-    parent, pending = {root: None}, [root]
-    while pending:
-        node = pending.pop()
-        if node in changed or known.get(node) is True:
-            while node is not None:
-                known[node] = True
-                node = parent[node]
-            return True
-        if known.get(node) is False:
-            continue
-        for dep in graph[node][1]:
-            if dep not in parent:
-                parent[dep] = node
-                pending.append(dep)
-    for node in parent:
-        known[node] = False
-    return False
-
-
 def oracle(a, b):
-    # A flat closure maps each reachable node to its complete record. Two
-    # such maps differ exactly when one reaches a changed/removed/new record.
+    """Compare flat closures by forward traversal, independent of Ptah."""
     changed = {k for k in a.keys() | b.keys()
                if k not in a or k not in b or a[k] != b[k]}
     if not changed:
         return set()
-    result, known_a, known_b = set(changed), {}, {}
-    for k in sorted((a.keys() & b.keys()) - changed):
-        if (_reaches_change(a, k, changed, known_a)
-                or _reaches_change(b, k, changed, known_b)):
-            result.add(k)
-    return result
+
+    # Until the first changed record, all edges are identical on both
+    # sides. Treat those first differences as terminals, including additions
+    # and removals. A reader is affected iff it can reach such a terminal.
+    # Iterative Tarjan visits each unchanged record once. Components finish
+    # dependencies first, so a shared cycle gets one definitive answer.
+    affected = set(changed)
+    index, low = {}, {}
+    active, stack = set(), []
+
+    def enter(node):
+        index[node] = low[node] = len(index)
+        active.add(node)
+        stack.append(node)
+        return node, iter(a[node][1])
+
+    for root in a:
+        if root in changed or root in index:
+            continue
+        frames = [enter(root)]
+        while frames:
+            node, edges = frames[-1]
+            for dep in edges:
+                if dep in changed:
+                    continue
+                if dep not in index:
+                    frames.append(enter(dep))
+                    break
+                if dep in active:
+                    low[node] = min(low[node], index[dep])
+            else:
+                frames.pop()
+                if frames:
+                    parent = frames[-1][0]
+                    low[parent] = min(low[parent], low[node])
+                if low[node] == index[node]:
+                    component = []
+                    while True:
+                        member = stack.pop()
+                        active.remove(member)
+                        component.append(member)
+                        if member == node:
+                            break
+                    if any(dep in affected for k in component for dep in a[k][1]):
+                        affected.update(component)
+    return affected

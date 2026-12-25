@@ -75,21 +75,25 @@ With C++20 and Python 3.11 or later, from the LANG root run
 
 ```sh
 bash lang21/build.sh
-python3 -O -m unittest -v lang21.test_revision
+python3 -O -m unittest -v lang21.test_revision lang21.test_stream_framing lang21.test_capture_recovery
 ```
 
 The public smoke suite uses synthetic data. The original Git capture and
 traces remain outside the repository. To run a fresh experiment, prepare a
 directory containing local Git repositories and a set.json array. Each
 entry has a repo label, dir relative to the directory, before and after
-full 40-hex adjacent commit IDs. Install tiktoken (measured with 0.14.0).
+full lowercase hexadecimal IDs of adjacent commits. Use 40 digits for
+SHA-1 repositories and 64 for SHA-256. Tree IDs and abbreviations are
+rejected. Install tiktoken (measured with 0.14.0).
 Freeze the manifest digest before testing and use a new result path.
 
 ```sh
 python3 -m lang21.compare "$CORPUS" "$OUT" "$PIN" "$RESULT"
 ```
 
-The paired controls compare reverse propagation with full forward closure.
+The oracle follows outgoing reads until the first changed record. It
+resolves cycles together in dependency order, so readers can share a
+completed result. Tests compare this traversal with full forward closure.
 The reference shares input extraction and leaf validation with the system
 under test. Next compare compiler depfiles against this approximation and
 measure end-to-end cost under larger and less header-heavy histories.

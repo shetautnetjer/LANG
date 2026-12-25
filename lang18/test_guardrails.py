@@ -30,6 +30,18 @@ class Guardrails(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "control mismatch"):
                 audit.controls()
 
+    def test_bad_blockers(self):
+        first = {"id": "same", "reason": "counterexample"}
+        second = {"id": "__equal:decision:matched", "reason": "counterexample"}
+        for blockers in (None, [first], [first, None], [first, {}], [first, first],
+                         [first, dict(second, id=[])], [first, dict(second, id="wrong")],
+                         [first, dict(second, reason="missing_evidence")]):
+            fake = {"receipt": "", "verdict": "deferred", "blockers": blockers}
+            valid = {"receipt": "ok", "verdict": "verified", "blockers": []}
+            with patch.object(audit, "ptah", side_effect=[valid] + [fake] * 4):
+                with self.assertRaisesRegex(ValueError, "control mismatch"):
+                    audit.controls()
+
     def test_encoding(self):
         with tempfile.TemporaryDirectory() as d:
             path = Path(d) / "invalid.aya"

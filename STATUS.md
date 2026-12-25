@@ -31,3 +31,25 @@ and nine withheld across all arms. The receipt sources share one host.
 No remote CI, production deployment, general compiler correctness or model
 promotion is claimed. Next step is review of the patch and a fresh holdout
 with independently signed inputs before broader integration.
+
+## 2026-12-24 · LANG-19 / PTAH-31 · review candidate
+
+Aya owns implementation for project-owner review. Based on LANG edge
+79692afced0e31332b65290bb7d7302d2a49b2bc with unmodified Ptah 94c480c3.
+See the [adapter, commands, inputs and pilot limits](lang19/README.md).
+Local public checks passed on 60 exact arithmetic cases, 20,480 dependency
+edits and contract controls including same-result substitutions, stale
+reads, co-edited references and unauthorized effects. First synthetic
+routing pilot 57/72 correct, including 10 abstentions. Fresh annotated
+pilot 20/30 for Boros, 21/30 for cues and 21/30 for the hybrid. Both
+Ptah replays reproduced identical output bytes within each experiment.
+Review follow-up: incomplete JSON writes and locale-dependent UTF-8
+inputs reproduced and corrected. Four experimental output paths share
+one atomic no-replace writer. All 11 local optimized Python tests
+passed with exact native Ptah, including concurrent writers; all five
+archived prediction, lock and adjudication files replayed byte-for-byte.
+No frozen router source, model checkpoint or receipt changed. Fresh
+hosted checks and independent review remain required.
+Source authentication and operand extraction remain open. Require exact
+revision CI and review. Next test should separate ambiguous posterior
+and expectation pairs and require complete premises before routing.

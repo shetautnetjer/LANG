@@ -1,0 +1,78 @@
+weighted
+Blend two quiz marks according to their relative weights.
+What average score accounts for different group sizes?
+Combine the means of branches in proportion to sales volume.
+Summarize readings giving precise sensors greater influence.
+Calculate a single grade from credits and marks.
+Pool per-site rates using the number of trials at each site.
+Find the mean ticket price across batches of different sizes.
+Each component gets a fraction of the final score. Combine them.
+What is the overall average if a supervisor counts twice?
+Normalize importance weights and aggregate the estimates.
+Compute cost per item across lots using quantities purchased.
+Combine a panel's ratings in proportion to reliability.
+posterior
+How likely is disease given a positive screen?
+Update the prior risk after the detector fires.
+Infer event probability from prevalence and hit and false alarm rates.
+What fraction of flagged messages are truly spam?
+Find the chance of a fault given a warning and sensor statistics.
+Given sensitivity and false positives, how credible is a positive test at this base rate?
+Infer membership from evidence, known incidence and likelihoods.
+What is the probability of fraud after a transaction is flagged?
+Use prior odds and class likelihoods to update belief.
+How often does an alert signal a genuine problem given known error rates?
+Determine the share of infected plants among those that tested positive.
+Calculate the posterior for an observed match.
+expectation
+Compute the expected payout across possible prizes and their probabilities.
+Average the profit over all outcomes of a gamble.
+What is the long run reward from this distribution?
+Find the mean loss over scenarios with known odds.
+How much utility should one expect per play?
+What return does a lottery yield on average given each prize chance?
+Sum payoffs times their probabilities.
+What is the expected number of units lost per storm?
+Estimate the average cost per draw with known outcome probabilities.
+Expected benefit across mutually exclusive states.
+Calculate probability weighted revenue for possible futures.
+Estimate the mean of a discrete random variable.
+evc
+What is the net value of another solver call?
+How much expected utility would extra deliberation add after its cost?
+Is the improvement over stopping worth the price of a retry?
+Subtract current utility and compute overhead from projected utility.
+Measure the advantage of one more search step versus stopping now.
+Find the gain from a deeper analysis after paying its cost.
+What is the marginal payoff of checking twice instead of once?
+Does another sample improve the current decision enough to justify the fee?
+Compare acting now to buying additional information, net of expense.
+Deduct the cost of extra verification from the expected improvement.
+Quantify how much better a second pass is after the added charge.
+Report signed incremental value of further computation.
+feasible
+Which option maximizes benefit subject to a spending limit?
+Select the best utility within the available budget.
+Find the highest scoring plan that fits a latency cap.
+Choose the most valuable affordable project.
+Among actions no more expensive than the allowance, give the maximum payoff.
+Filter by cost ceiling then maximize utility.
+What is the greatest return achievable under a resource constraint?
+Which feasible route has the largest benefit?
+Pick one model with the highest quality that fits in memory.
+Optimize reward without exceeding a time limit.
+From these alternatives choose the highest rated within budget.
+Return the maximum score among permissible costs.
+defer
+Rank these choices without any objective.
+Find the mean but the individual weights are unknown and unequal.
+Infer disease after a positive test without a base rate.
+Calculate expected payout with some outcome chances missing.
+How beneficial is one more search when its cost is unspecified?
+Pick the best plan under a budget that has not been stated.
+Compare ratings in incompatible units with no conversion rule.
+Calculate a posterior with sensitivity but no false positive information.
+Compute the net benefit though the current utility is unavailable.
+All weights are zero, find the weighted average.
+Produce a score despite conflicting definitions of success.
+Choose between a pooled grade and a maximum, the requirement is ambiguous.

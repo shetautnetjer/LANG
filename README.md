@@ -70,3 +70,5 @@ Third-party materials retain their original terms. This license does not cover e
 ## LANG-18 / PTAH-30
 
 [Optional Mathlib, Z3, Rattle and Ptah verification](lang18/README.md) for the bounded loss language.
+
+[LANG-19 / PTAH-31](lang19/README.md) adds experimental typed equation calls, dependency checks and native Ptah replay.

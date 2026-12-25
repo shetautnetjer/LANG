@@ -5,6 +5,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from .publication import write_json_once
+
 from lang18.audit import pack, ptah
 
 from .compute import compute
@@ -17,11 +19,11 @@ def run(folder, out, predictions_sha, key_sha, freeze_sha):
     predictions = folder / "locked.json"
     if digest(key) != key_sha or digest(predictions) != predictions_sha:
         raise ValueError("unrecognized key or prediction file")
-    data = json.loads(predictions.read_text())
+    data = json.loads(predictions.read_text(encoding="utf-8"))
     prompts = folder / "prompts.json"
-    rows = [json.loads(s) for s in key.read_text().splitlines()]
+    rows = [json.loads(s) for s in key.read_text(encoding="utf-8").splitlines()]
     if (data["questions"] != digest(prompts) or data["freeze"] != freeze_sha
-            or [r["question"] for r in rows] != json.loads(prompts.read_text())
+            or [r["question"] for r in rows] != json.loads(prompts.read_text(encoding="utf-8"))
             or Counter(r["label"] for r in rows) != {k: 5 for k in CODES}):
         raise ValueError("unaligned key, prompts or model")
     methods = ("boros", "cues", "nearest", "hybrid")
@@ -35,7 +37,8 @@ def run(folder, out, predictions_sha, key_sha, freeze_sha):
             call = dict(rule=gold, version=1, args=row["args"], unit=row["unit"])
             reference = scope(q, key_sha, 1, dict(call, value=row["value"]))
             ref_pin = pack(reference)
-            if compute(call) != reference["claim"]:
+            calculated = compute(call)
+            if calculated != reference["claim"]:
                 raise ValueError("answer key disagreement for " + pack(q))
         for method in methods:
             proposed = pick[method]
@@ -54,16 +57,15 @@ def run(folder, out, predictions_sha, key_sha, freeze_sha):
             elif proposed == "defer":
                 counts[method]["correct_defer"] += 1
             else:
-                crystal = scope(q, key_sha, 1, compute(dict(call, rule=proposed)))
+                crystal = scope(q, key_sha, 1, calculated)
                 evidence = replay(crystal, reference, ref_pin)
                 if not evidence["receipt"]:
                     raise RuntimeError("calculation withheld")
                 result.update(crystal=crystal, receipt=evidence, reference_pin=ref_pin)
                 counts[method]["numeric"] += 1
             results.append(result)
-    with out.open("x") as f:
-        json.dump(dict(answers=key_sha, predictions=predictions_sha,
-                       summary=counts, records=results), f, sort_keys=True)
+    write_json_once(out, dict(answers=key_sha, predictions=predictions_sha,
+                              summary=counts, records=results))
     print(json.dumps(counts))
 
 

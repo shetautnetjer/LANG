@@ -1,8 +1,16 @@
 // Independent SDK process. Do not link both adi:: libraries into one image.
+#ifdef LANG_COMPONENT_RECEIPTS
+#include "adi/harness/component_schedule.hpp"
+#else
 #include "adi/harness/receipt_schedule.hpp"
+#endif
 #include <iostream>
 int main() {
+#ifdef LANG_COMPONENT_RECEIPTS
+    using Schedule = adi::harness::ComponentSchedule;
+#else
     using Schedule = adi::harness::ReceiptSchedule;
+#endif
     std::string scope;
     std::size_t n;
     if (!(std::cin >> scope >> n)) return 1;

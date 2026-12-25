@@ -126,3 +126,12 @@ LANG-23 for maintainer review on #7 with Ptah #21. Two checked
 executables had different contracts. Pinned original intent blocked the
 weaker replacement. See lang23/README.md for limits. Next evaluate a
 different task family and isolate approval storage before any integration.
+
+LANG-23 recovery follow-up: the original proof-enabled predicate and pinned
+binary are unchanged. The unconfined historical wrapper accepts an ignored
+partial trailing row; the host now refuses nonmultiples of four bytes before
+launch and requires exactly one canonical response per complete row. All 25
+LANG-21/22/23 tests and the original pinned 256-row gate experiment passed,
+including the 3 altered-spec discrepancies and all 8 blocked negative
+controls. This is a host-framing check, not a new Rattle proof of the wrapper.
+Fresh exact-head CI and independent review required.

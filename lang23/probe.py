@@ -21,7 +21,14 @@ def check(ok):
 
 
 def gate(path, data):
-    return subprocess.check_output([path], input=data, timeout=10)
+    # The proven predicate is per four-byte row; the unconfined fixture
+    # wrapper alone does not reject an incomplete suffix. Enforce framing
+    # before invoking the pinned historical binary and check every response.
+    check(type(data) is bytes and len(data) % 4 == 0)
+    output = subprocess.check_output([path], input=data, timeout=10)
+    check(len(output) == 2 * (len(data) // 4)
+          and all(output[i:i+2] in (b"0\n", b"1\n") for i in range(0,len(output),2)))
+    return output
 
 
 def run(host, tmp, original=None, paired=None):

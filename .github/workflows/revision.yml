@@ -46,4 +46,5 @@ jobs:
           bash lang22/build.sh
           python3 -O -m unittest -v lang22.test_restart
           python3 -m lang22.binary
+          python3 -O -m unittest -v lang23.test_probe
           bash lang23/build.sh

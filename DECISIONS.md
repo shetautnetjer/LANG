@@ -92,3 +92,8 @@ definitions instead of retroactively altering the prior experiment.
 LANG-23 proposes retaining original goal and artifact pins separately
 from candidates. Boros may prioritize checks. The analytic baseline
 tied it on weighted conjunctions and is preferable for this case.
+
+Keep the proof fixture source and binary hashes as historical evidence.
+Enforce complete four-byte input framing and exact result counts at the
+trusted host boundary before claiming a behavioral comparison. Do not
+attribute host-wrapper correctness to the proved pure predicate.

@@ -50,6 +50,34 @@ class Capture(unittest.TestCase):
             expected.update(k for k in a.keys()&b.keys() if closure(a,k)!=closure(b,k))
             self.assertEqual(oracle(a,b),expected)
 
+    def test_shared_unchanged_cycle(self):
+        class Counted(dict):
+            reads = 0
+
+            def __getitem__(self, key):
+                self.reads += 1
+                return super().__getitem__(key)
+
+        # Each reader reaches both a changed leaf and a shared clean cycle.
+        # A positive witness alone can leave the whole cycle uncached.
+        n = 256
+        readers = {f"a{i}" for i in range(n)}
+        graph = {key: ("same", ("c", "z0")) for key in readers}
+        graph.update({f"z{i}": ("same", (f"z{(i+1)%n}",)) for i in range(n)})
+        for edges in (("c", "z0"), ("z0", "c")):
+            for key in readers:
+                graph[key] = ("same", edges)
+            a, b = Counted(graph, c=("old", ())), Counted(graph, c=("new", ()))
+            self.assertEqual(oracle(a, b), readers | {"c"})
+            self.assertLess(a.reads + b.reads, 12 * len(a))
+
+    def test_cycle_exit_and_membership(self):
+        a = {"a": ("v", ("b", "c")), "b": ("v", ("a",)),
+             "c": ("v", ()), "d": ("v", ("d",))}
+        b = dict(a, c=("v", ("new",)), new=("w", ()))
+        for before, after in ((a, b), (b, a)):
+            self.assertEqual(oracle(before, after), {"a", "b", "c", "new"})
+
     def test_long_chain(self):
         a={str(i):("v1",(str(i-1),) if i else ()) for i in range(5000)}
         b=dict(a);b["0"]=("v2",())

@@ -43,6 +43,13 @@ reads, co-edited references and unauthorized effects. First synthetic
 routing pilot 57/72 correct, including 10 abstentions. Fresh annotated
 pilot 20/30 for Boros, 21/30 for cues and 21/30 for the hybrid. Both
 Ptah replays reproduced identical output bytes within each experiment.
+Review follow-up: incomplete JSON writes and locale-dependent UTF-8
+inputs reproduced and corrected. Four experimental output paths share
+one atomic no-replace writer. All 11 local optimized Python tests
+passed with exact native Ptah, including concurrent writers; all five
+archived prediction, lock and adjudication files replayed byte-for-byte.
+No frozen router source, model checkpoint or receipt changed. Fresh
+hosted checks and independent review remain required.
 Source authentication and operand extraction remain open. Require exact
 revision CI and review. Next test should separate ambiguous posterior
 and expectation pairs and require complete premises before routing.
@@ -56,6 +63,17 @@ and 288 extra boundary cases. Two independent LANG submissions crossed
 backends without changing outcomes. Additional unused-operation probes
 exposed missing overflow and divide-by-zero checks. Fixed lowering and
 added regressions. No promotion or runtime changes outside this experiment.
+Review follow-up: reproduced wrong concurrent snapshots, negative indices
+and output collisions. Use independent call snapshots, explicit packet
+validation, bounded worker reads and the shared immutable JSON writer.
+Rebind resident programs to the exact reviewed source. All 28 LANG19/20
+test methods and eight routes plus resident smoke passed. Original 4,608
+timed decisions, 1,536 audit records, 576 resident records and 2,304
+stress receipts matched; timing excluded and historical timings unchanged.
+Independent follow-up also found generated-worker malformed frames, delayed
+surplus output, separate hash/parse reads and weak receipt types. All four
+addressed with targeted regressions and the historical replay repeated.
+Fresh exact-head CI and review required.
 Review the exact revision and stacked base before integration. Next measure
 persistent contract costs without weakening evidence freshness.
 
@@ -69,6 +87,20 @@ four cross-process regression tests passed locally. The extractor left
 of the stacked base and companion branches. Next test compiler depfiles
 and changes in generated build inputs before any integration.
 
+## Coordinated recovery follow-up
+Retain the original 28-pair experiment and pinned revisions as historical
+evidence. Recovered the existing local formula-binding and stream-framing
+patches from their verified patch files, and independently repaired capture:
+lone CR/CRLF include scan with raw digest unchanged, repository-aware
+SHA-1/SHA-256 full commit validation, exact blob framing, forward witness
+memoization and shared immutable publication. All 13 separate-process
+tests and positive/negative typed equation replay passed. The same 28
+sealed pairs produced identical 4,738 file decisions, 843 changes, 767
+indirect misses, and identical coverage, receipt frames and tokens.
+Only timing differed. New CI pins reviewed Ptah 57f5842, SDK main d548e16
+and Harness main 8393de3. Existing independent Work archive not transferred;
+these are independently tested recovery changes, not its original patch.
+
 ## LANG-22 / PTAH-34 · review candidate
 
 Aya for maintainer review. Stacked on LANG #6 at 6bf6c16 and pinned
@@ -77,6 +109,18 @@ on 24 new revision pairs. SDK replay increased local input by 3.64%.
 [Commands, measurements and limitations](lang22/README.md). Check the
 full stack and hosted runs before integration. Next test generated inputs
 and independent rollback protection. No release or service change.
+
+## LANG-22 coordinated recovery
+Both prior stacks retained. Exact SDK and Harness main pins carried from
+LANG-21, Ptah checkpoint candidate now ba1ccaa. Support full Git SHA formats
+and non-UTF8 unrelated paths without broadening the compiler depfile grammar.
+Use the trusted host's /usr loader mapping and reject unsupported layouts;
+enforce ASCII byte framing before SDK invocation. All 23 LANG-21/22 tests,
+native binary fixture and 24 sealed revision pairs passed. The 5,451
+decisions, 99 changed projected outputs, 35 conservative rechecks, 318 to
+163 scan counts and serialized token totals matched the archived experiment.
+Historical timings remain unchanged; fresh exact-head Actions and independent
+review required. No production authority or deployment.
 
 LANG-23 for maintainer review on #7 with Ptah #21. Two checked
 executables had different contracts. Pinned original intent blocked the

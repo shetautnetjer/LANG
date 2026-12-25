@@ -5,6 +5,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
+from .publication import write_json_once
+
 from lang18.audit import pack, ptah
 
 from .compute import compute
@@ -17,14 +19,14 @@ def score(folder, out, picks_sha, key_sha):
     if (digest(folder / "picks.json") != picks_sha
             or digest(folder / "hidden.jsonl") != key_sha):
         raise ValueError("prediction or answer key drift")
-    picks = json.loads((folder / "picks.json").read_text())
+    picks = json.loads((folder / "picks.json").read_text(encoding="utf-8"))
     prompts = folder / "prompts.json"
     key = folder / "hidden.jsonl"
     if (picks["questions"] != digest(prompts)
             or picks["freeze"] != digest(folder / "model" / "freeze.json")):
         raise ValueError("picks from different run")
-    rows = [json.loads(line) for line in key.read_text().splitlines()]
-    if ([r["question"] for r in rows] != json.loads(prompts.read_text())
+    rows = [json.loads(line) for line in key.read_text(encoding="utf-8").splitlines()]
+    if ([r["question"] for r in rows] != json.loads(prompts.read_text(encoding="utf-8"))
             or Counter(r["label"] for r in rows) != {k: 12 for k in LABELS}):
         raise ValueError("incorrect or unaligned evaluation set")
     correct = defaultdict(Counter)
@@ -69,8 +71,7 @@ def score(folder, out, picks_sha, key_sha):
     summary.update(routes_issued=sum(bool(r["route_audit"]["receipt"]) for r in output),
                    numeric_issued=sum("numeric_audit" in r for r in output),
                    holdout=digest(key), picks=digest(folder / "picks.json"))
-    with out.open("x") as f:
-        json.dump({"summary": summary, "records": output}, f, sort_keys=True)
+    write_json_once(out, {"summary": summary, "records": output})
     print(json.dumps(summary, indent=2))
 
 

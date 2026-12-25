@@ -7,7 +7,7 @@ import subprocess
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from lang21.capture import digest, git, name
+from lang21.capture import digest, git, name, validate_commit
 
 SIMPLE = re.compile(r"[A-Za-z0-9_+.][A-Za-z0-9_+./-]*")
 ENV = {"PATH": "/usr/bin", "LC_ALL": "C", "SOURCE_DATE_EPOCH": "1000000000"}
@@ -27,7 +27,7 @@ def safe(path):
 
 
 def blobs(repo, rev):
-    require(re.fullmatch("[a-f0-9]{40}", rev), "full commit required")
+    validate_commit(repo, rev)
     files = {}
     size = 0
     for item in git(repo, "ls-tree", "-rlz", rev).split(b"\0"):
@@ -38,7 +38,7 @@ def blobs(repo, rev):
         if mode not in (b"100644", b"100755") or kind != b"blob":
             continue
         size += int(length)
-        path = raw.decode()
+        path = raw.decode("utf-8", "surrogateescape")
         require(safe(path), "non-canonical git entry")
         files[path] = oid
     require(0 < len(files) <= 12000 and size <= 128 * 1024**2, "tree budget")
@@ -87,6 +87,15 @@ def parse_depfile(data, unit):
     return sorted(deps)
 
 
+def loader_link(path, fallback):
+    # Match the trusted host's merged-/usr loader layout inside the sandbox;
+    # do not bind extra host directories or silently broaden isolation.
+    source = Path(path) if Path(path).exists() else Path(fallback)
+    target = source.resolve()
+    require(target.is_relative_to("/usr"), "unsupported loader layout")
+    return str(target).lstrip("/")
+
+
 def preprocess(root, unit, flags, *, projected=False, trusted_fixture=False):
     # Only self-authored synthetic test strings may use the CI fixture path.
     command = [compiler(unit), *flags]
@@ -95,8 +104,9 @@ def preprocess(root, unit, flags, *, projected=False, trusted_fixture=False):
     if not trusted_fixture:
         command = [
             "/usr/bin/bwrap", "--unshare-all", "--die-with-parent", "--new-session",
-            "--ro-bind", "/usr", "/usr", "--symlink", "usr/lib", "/lib",
-            "--symlink", "usr/lib", "/lib64", "--ro-bind", str(root), "/src",
+            "--ro-bind", "/usr", "/usr", "--symlink", loader_link("/lib", "/usr/lib"), "/lib",
+            "--symlink", loader_link("/lib64", "/usr/lib64" if Path("/usr/lib64").exists() else "/usr/lib"),
+            "/lib64", "--ro-bind", str(root), "/src",
             "--chdir", "/src", "--dev", "/dev", "--tmpfs", "/tmp",
             "/usr/bin/prlimit", "--as=805306368", "--cpu=8", "--", *command,
         ]

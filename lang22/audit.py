@@ -6,7 +6,6 @@ import sys
 import time
 from pathlib import Path
 
-from lang21.capture import digest
 from lang21.compare import run
 from .capture import blobs, capture, encoded, require
 from .runtime import read_pin

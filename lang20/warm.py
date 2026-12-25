@@ -7,18 +7,27 @@ import subprocess
 import sys
 from contextlib import ExitStack
 from pathlib import Path
-from time import perf_counter_ns as ns
 
-from lang18.audit import filehash
-from .bench import IDS, load
-from .native import Native
+from lang19.publication import write_json_once
+from .bench import CROSS, IDS, load, native_programs, read_pinned_json
+from .native import Native, validate_record
+from .worker_io import exchange_record, finish_worker, stop_worker
+
+
+def checked_programs(root, folder, arm):
+    sources = load(root, CROSS.get(arm, arm))
+    expected = native_programs(arm, [sources[i] for i in IDS])
+    programs = json.loads((folder / arm / "programs.json").read_bytes())
+    if programs != expected:
+        raise ValueError("generated program drift")
+    return programs
 
 
 def probe(root, folder, resident, pin, destination):
+    if destination.exists() or destination.is_symlink():
+        raise FileExistsError(destination)
     data = folder / "predictions.json"
-    if filehash(data) != pin:
-        raise ValueError("unrecognized predictions")
-    rows = json.loads(data.read_bytes())["rows"]
+    rows = read_pinned_json(data, pin)["rows"]
     expected = {(i, a): v for r, i, a, v, _ in rows if r == 0}
     inputs = load(root, "inputs")
     indices = [IDS.index(row["id"]) for row in inputs]
@@ -30,7 +39,7 @@ def probe(root, folder, resident, pin, destination):
     with ExitStack() as stack:
         workers = {}
         for arm in arms:
-            programs = json.loads((folder / arm / "programs.json").read_bytes())
+            programs = checked_programs(root, folder, arm)
             cli = Native(programs)
             stack.callback(cli.close)
             for i, row in enumerate(inputs):
@@ -40,32 +49,27 @@ def probe(root, folder, resident, pin, destination):
                 oracle[i, arm] = record
             workers[arm] = stack.enter_context(subprocess.Popen(
                 [resident, *cli.files], stdout=subprocess.PIPE, stdin=subprocess.PIPE))
+            stack.callback(stop_worker, workers[arm])
         order = list(oracle)
         rng = random.Random(32021)
         for rep in range(-1, 3):
             rng.shuffle(order)
             for i, arm in order:
                 proc = workers[arm]
-                start = ns()
-                proc.stdin.write(packets[i])
-                proc.stdin.flush()
-                line = proc.stdout.readline()
-                duration = ns() - start
-                if json.loads(line) != oracle[i, arm]:
+                record, duration = exchange_record(proc, packets[i])
+                validate_record(record, oracle[i, arm]['program_sha256'])
+                if record != oracle[i, arm]:
                     raise RuntimeError("CLI record mismatch")
                 if rep >= 0:
                     timings.append([rep, i, arm, duration])
         for proc in workers.values():
-            proc.stdin.close()
-            if proc.wait(timeout=5):
-                raise RuntimeError("worker exit")
+            finish_worker(proc)
     for arm in arms:
         values = [statistics.median([t for _, j, a, t in timings if j == i and a == arm])
                   for i in range(len(inputs)) if expected[i, arm] is not None]
         print(arm, len(values), statistics.median(values) / 1000)
-    with destination.open("x", encoding="utf-8") as f:
-        json.dump(dict(pin=pin, timings=timings, records=[
-            [i, a, v] for (i, a), v in oracle.items()]), f)
+    write_json_once(destination, dict(pin=pin, timings=timings, records=[
+        [i, a, v] for (i, a), v in oracle.items()]), sort_keys=False)
 
 
 if __name__ == "__main__":

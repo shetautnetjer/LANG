@@ -60,11 +60,12 @@ def native(binary, scope, epoch, graph, old):
 
 
 def mirror(binary, scope, ids, frames):
-    wire = f"{scope} {len(ids)}\n" + "".join(x+"\n" for x in sorted(ids))
+    wire = (f"{scope} {len(ids)}\n" + "".join(x+"\n" for x in sorted(ids))).encode("ascii")
     for epoch, root, frame in frames:
-        wire += f"{epoch} {root} {len(frame)}\n" + frame
-    results = subprocess.run([binary], input=wire, text=True, stdout=subprocess.PIPE,
-                             timeout=30, check=True).stdout.splitlines()
+        payload = frame.encode("ascii")
+        wire += f"{epoch} {root} {len(payload)}\n".encode("ascii") + payload
+    results = subprocess.run([binary], input=wire, stdout=subprocess.PIPE,
+                             timeout=30, check=True).stdout.decode("ascii").splitlines()
     require(len(results) == len(frames) and all(x.split()[:1] == ["ok"] for x in results),
             "SDK refused")
     return results[-1].split()[1:]

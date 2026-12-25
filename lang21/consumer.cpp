@@ -16,7 +16,12 @@ int main() {
     std::uint64_t epoch;
     std::string pin;
     std::size_t len;
-    while (std::cin >> epoch >> pin >> len) {
+    for (;;) {
+        // EOF is clean only before a new record, not after a partial header.
+        std::cin >> std::ws;
+        if (std::cin.bad()) return 1;
+        if (std::cin.eof()) return 0;
+        if (!(std::cin >> epoch >> pin >> len)) return 1;
         if (len > 16000000 || std::cin.get()!='\n') return 1;
         std::string frame(len, '\0');
         if (!std::cin.read(frame.data(), static_cast<std::streamsize>(len))) return 1;
@@ -25,5 +30,4 @@ int main() {
         for (const auto& id : result.recheck) std::cout << ' ' << id;
         std::cout << '\n';
     }
-    return std::cin.eof() ? 0 : 1;
 }

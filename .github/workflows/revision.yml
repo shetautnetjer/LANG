@@ -16,19 +16,19 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/ptah
-          ref: 2e30af6fa72fe99bbee6076cb8023455798da54e
+          ref: 57f58420cd391703e111a78127797b20b1604a8b
           path: .rev/ptah
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/cognitive-sdk
-          ref: 795cd05671ebec509d8dd7f168f214b666e54e6f
+          ref: d548e169b4fb545c1d26ae0df24b6b0590e37ca0
           path: .rev/cognitive-sdk
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/cognitive-harness
-          ref: cc0e0d0645f21e539e67734925c7024faecbae39
+          ref: 8393de3a6d2fb538390c796a97aa8ad5d880c6d2
           path: .rev/cognitive-harness
           persist-credentials: false
       - name: Exercise the producer and isolated SDK client
@@ -42,4 +42,4 @@ jobs:
           cmake --build "$OUT/s" --parallel 2
           cmake --install "$OUT/s" --prefix "$SDK_PREFIX"
           bash lang21/build.sh
-          python3 -O -m unittest -v lang21.test_revision
+          python3 -O -m unittest -v lang21.test_revision lang21.test_stream_framing lang21.test_capture_recovery

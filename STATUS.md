@@ -86,3 +86,17 @@ four cross-process regression tests passed locally. The extractor left
 231 quoted and 15,986 angle includes unresolved. Require CI and review
 of the stacked base and companion branches. Next test compiler depfiles
 and changes in generated build inputs before any integration.
+
+## Coordinated recovery follow-up
+Retain the original 28-pair experiment and pinned revisions as historical
+evidence. Recovered the existing local formula-binding and stream-framing
+patches from their verified patch files, and independently repaired capture:
+lone CR/CRLF include scan with raw digest unchanged, repository-aware
+SHA-1/SHA-256 full commit validation, exact blob framing, forward witness
+memoization and shared immutable publication. All 13 separate-process
+tests and positive/negative typed equation replay passed. The same 28
+sealed pairs produced identical 4,738 file decisions, 843 changes, 767
+indirect misses, and identical coverage, receipt frames and tokens.
+Only timing differed. New CI pins reviewed Ptah 57f5842, SDK main d548e16
+and Harness main 8393de3. Existing independent Work archive not transferred;
+these are independently tested recovery changes, not its original patch.

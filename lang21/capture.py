@@ -25,8 +25,12 @@ def git(repo, *args, data=None):
 
 
 def capture(repo, rev):
-    if not re.fullmatch("[0-9a-f]{40}", rev):
+    object_format = git(repo, "rev-parse", "--show-object-format").strip()
+    size = {b"sha1": 40, b"sha256": 64}.get(object_format)
+    if size is None or not re.fullmatch(r"[0-9a-f]{%d}" % size, rev):
         raise ValueError("expected full commit")
+    if git(repo, "cat-file", "-t", rev).strip() != b"commit":
+        raise ValueError("expected commit object")
     files = {}
     for line in git(repo, "ls-tree", "-rz", rev).split(b"\0"):
         if not line:
@@ -47,8 +51,11 @@ def capture(repo, rev):
         position = end + 1
         if oid != expected or kind != b"blob":
             raise ValueError("blob identity")
-        blobs[path] = batch[position:position+int(size)]
-        position += int(size) + 1
+        stop = position + int(size)
+        if stop >= len(batch) or batch[stop:stop+1] != b"\n":
+            raise ValueError("truncated blob")
+        blobs[path] = batch[position:stop]
+        position = stop + 1
     if position != len(batch):
         raise ValueError("trailing input")
     return scan(blobs)
@@ -64,7 +71,9 @@ def scan(files):
     stats = {"unresolved": 0, "ambiguous": 0, "resolved": 0}
     for path, data in files.items():
         reads = set()
-        for quote, text in INCLUDE.findall(data):
+        # Normalize only the lexical scan; the source digest retains raw bytes.
+        logical = data.replace(b"\r\n", b"\n").replace(b"\r", b"\n")
+        for quote, text in INCLUDE.findall(logical):
             include = text.decode("utf-8", "surrogateescape")
             relative = posixpath.normpath(posixpath.join(posixpath.dirname(path), include))
             if quote == b'"' and relative in files:
@@ -93,9 +102,40 @@ def closure(graph, key):
     return {k: graph[k] for k in seen}
 
 
+def _reaches_change(graph, root, changed, known):
+    # Forward reference, different from Ptah's reverse propagation. Cache
+    # only a proved path to a changed leaf, or a completely explored negative.
+    if root in known:
+        return known[root]
+    parent, pending = {root: None}, [root]
+    while pending:
+        node = pending.pop()
+        if node in changed or known.get(node) is True:
+            while node is not None:
+                known[node] = True
+                node = parent[node]
+            return True
+        if known.get(node) is False:
+            continue
+        for dep in graph[node][1]:
+            if dep not in parent:
+                parent[dep] = node
+                pending.append(dep)
+    for node in parent:
+        known[node] = False
+    return False
+
+
 def oracle(a, b):
-    changed = set(a) ^ set(b)
-    for k in a.keys() & b.keys():
-        if closure(a, k) != closure(b, k):
-            changed.add(k)
-    return changed
+    # A flat closure maps each reachable node to its complete record. Two
+    # such maps differ exactly when one reaches a changed/removed/new record.
+    changed = {k for k in a.keys() | b.keys()
+               if k not in a or k not in b or a[k] != b[k]}
+    if not changed:
+        return set()
+    result, known_a, known_b = set(changed), {}, {}
+    for k in sorted((a.keys() & b.keys()) - changed):
+        if (_reaches_change(a, k, changed, known_a)
+                or _reaches_change(b, k, changed, known_b)):
+            result.add(k)
+    return result

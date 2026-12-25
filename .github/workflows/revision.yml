@@ -16,19 +16,19 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/ptah
-          ref: 857e0866e769273cb2362464029708c12fb9b046
+          ref: 076fafb9457f73eb0a142df1838f782ed176720e
           path: .rev/ptah
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/cognitive-sdk
-          ref: d548e169b4fb545c1d26ae0df24b6b0590e37ca0
+          ref: 5fb95728f53358d13cb72366deb76ae79015569a
           path: .rev/cognitive-sdk
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/cognitive-harness
-          ref: 8393de3a6d2fb538390c796a97aa8ad5d880c6d2
+          ref: 3193558313c7e9645ac591fd5c38be211846f37d
           path: .rev/cognitive-harness
           persist-credentials: false
       - name: Exercise the producer and isolated SDK client
@@ -48,3 +48,5 @@ jobs:
           python3 -m lang22.binary
           python3 -O -m unittest -v lang23.test_probe
           bash lang23/build.sh
+          bash lang25/build.sh
+          python3 -O -m unittest -v lang25.test_inventory

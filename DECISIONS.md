@@ -52,3 +52,11 @@ separate SDK reader and harness scheduler. Preserve the complete reference
 comparator. A source edit without direct dependent edits still changes
 their receipts. The demo graph is partial, so withhold build certification.
 The token experiment measures receipt payloads, not agent cost.
+
+## LANG-22 / PTAH-34 · proposed
+
+Preserve the SDK receipt protocol. Use compiler-reported input sets
+and restore a digest-pinned historical session only with fresh checks.
+Keep the full comparator and reject absent inputs. Measure local restart
+traffic separately from remote receipts. Never infer binary behavior
+from dependency or executable hash equality alone.

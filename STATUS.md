@@ -68,3 +68,12 @@ four cross-process regression tests passed locally. The extractor left
 231 quoted and 15,986 angle includes unresolved. Require CI and review
 of the stacked base and companion branches. Next test compiler depfiles
 and changes in generated build inputs before any integration.
+
+## LANG-22 / PTAH-34 · review candidate
+
+Aya for maintainer review. Stacked on LANG #6 at 6bf6c16 and pinned
+to Ptah #20 at f479667. Recovered snapshots matched full verification
+on 24 new revision pairs. SDK replay increased local input by 3.64%.
+[Commands, measurements and limitations](lang22/README.md). Check the
+full stack and hosted runs before integration. Next test generated inputs
+and independent rollback protection. No release or service change.

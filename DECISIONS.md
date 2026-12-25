@@ -44,3 +44,11 @@ source length. Hardware, IPC and repeated verifier startup affect timing.
 Retain C++ for kernels. Avoid replacing the broader language on this pilot.
 The resident worker probes private CLI internals for benchmarking only.
 No SDK dependency on Ptah internals and no merge into a production grammar.
+
+## LANG-21 / PTAH-33 · proposed
+
+Reuse the resident Ptah library for changed-source verification, with a
+separate SDK reader and harness scheduler. Preserve the complete reference
+comparator. A source edit without direct dependent edits still changes
+their receipts. The demo graph is partial, so withhold build certification.
+The token experiment measures receipt payloads, not agent cost.

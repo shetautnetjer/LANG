@@ -1,0 +1,45 @@
+name: Revision replay
+on:
+  pull_request:
+  push:
+    branches: [main, edge, 'review/**']
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: shetautnetjer/ptah
+          ref: 2e30af6fa72fe99bbee6076cb8023455798da54e
+          path: .rev/ptah
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: shetautnetjer/cognitive-sdk
+          ref: 795cd05671ebec509d8dd7f168f214b666e54e6f
+          path: .rev/cognitive-sdk
+          persist-credentials: false
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: shetautnetjer/cognitive-harness
+          ref: cc0e0d0645f21e539e67734925c7024faecbae39
+          path: .rev/cognitive-harness
+          persist-credentials: false
+      - name: Exercise the producer and isolated SDK client
+        run: |
+          export OUT="$RUNNER_TEMP" HARNESS="$PWD/.rev/cognitive-harness"
+          export PTAH_PREFIX="$OUT/ptah" SDK_PREFIX="$OUT/sdk"
+          cmake -S .rev/ptah -B "$OUT/p" -DPTAH_BUILD_TESTS=OFF -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$OUT/p" --parallel 2
+          cmake --install "$OUT/p" --prefix "$PTAH_PREFIX"
+          cmake -S .rev/cognitive-sdk -B "$OUT/s" -DCOGNITIVE_SDK_BUILD_TESTS=OFF -DCMAKE_BUILD_TYPE=Release
+          cmake --build "$OUT/s" --parallel 2
+          cmake --install "$OUT/s" --prefix "$SDK_PREFIX"
+          bash lang21/build.sh
+          python3 -O -m unittest -v lang21.test_revision

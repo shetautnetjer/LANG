@@ -58,3 +58,13 @@ exposed missing overflow and divide-by-zero checks. Fixed lowering and
 added regressions. No promotion or runtime changes outside this experiment.
 Review the exact revision and stacked base before integration. Next measure
 persistent contract costs without weakening evidence freshness.
+
+## LANG-21 / PTAH-33 · 2026-12-24 · review candidate
+
+Aya implements for project owner review. Based on #5 at 6c216b8.
+[Results, counterexamples and limits](lang21/README.md). All 28 real
+revision pairs matched full replay within the resolved graph and the
+four cross-process regression tests passed locally. The extractor left
+231 quoted and 15,986 angle includes unresolved. Require CI and review
+of the stacked base and companion branches. Next test compiler depfiles
+and changes in generated build inputs before any integration.

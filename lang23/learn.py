@@ -1,12 +1,14 @@
 """Boros ranker over synthetic weighted replacements for a four-bit conjunction."""
 import itertools
 import json
-import subprocess
 import sys
 from pathlib import Path
 from random import Random
 
-from boros import Sequential, optim
+if __package__:
+    from .probe import gate as checked_gate
+else:
+    from probe import gate as checked_gate
 
 rows = list(itertools.product((0, 1), repeat=4))
 
@@ -26,11 +28,18 @@ def corpus(rng, count, lo, hi, truth):
     return list(data.values())
 
 
-def run(gate, dest):
-    oracle = subprocess.check_output([gate], input=bytes(sum(rows, ())), timeout=10)
-    truth = list(map(int, oracle.split()))
+def truth_table(path):
+    oracle = checked_gate(path, bytes(sum(rows, ())))
+    truth = list(map(int, oracle.splitlines()))
     if truth != [0]*15+[1]:
         raise ValueError("gate mismatch")
+    return truth
+
+
+def run(gate, dest):
+    truth = truth_table(gate)
+    from boros import Sequential, optim
+
     dest.mkdir()
     train = corpus(Random(3501), 480, 1, 8, truth)
     x = [f for f, _, _ in train]

@@ -2,6 +2,7 @@
 import unittest
 from unittest.mock import patch
 from .probe import gate
+from .learn import truth_table
 
 
 class GateFraming(unittest.TestCase):
@@ -11,6 +12,13 @@ class GateFraming(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     gate("unused",b"\x01"*n)
             check.assert_not_called()
+
+    def test_learning_oracle_uses_same_framing(self):
+        with patch("lang23.probe.subprocess.check_output",return_value=b"0 "*15+b"1 "):
+            with self.assertRaises(ValueError):
+                truth_table("unused")
+        with patch("lang23.probe.subprocess.check_output",return_value=b"0\n"*15+b"1\n"):
+            self.assertEqual(truth_table("fixture"),[0]*15+[1])
 
     def test_complete_rows_and_exact_output(self):
         with patch("lang23.probe.subprocess.check_output",return_value=b"1\n0\n") as check:

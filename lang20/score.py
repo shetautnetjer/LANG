@@ -7,8 +7,9 @@ from collections import Counter
 from pathlib import Path
 from time import perf_counter_ns as ns
 
+from lang19.publication import write_json_once
 from lang18.audit import filehash, pack, ptah, controls
-from .bench import ARMS, CROSS, IDS, PINS, load
+from .bench import ARMS, CROSS, IDS, PINS, load, read_pinned_json
 from .dialect import checked
 
 
@@ -19,10 +20,10 @@ def binding(task, args, arm, value):
 
 
 def score(root, folder, pin, destination):
+    if destination.exists() or destination.is_symlink():
+        raise FileExistsError(destination)
     data = folder / "predictions.json"
-    if filehash(data) != pin:
-        raise ValueError("prediction drift")
-    predictions = json.loads(data.read_bytes())
+    predictions = read_pinned_json(data, pin)
     key = load(root, "key")
     if (predictions["pins"] != PINS
             or [dict(id=r["id"], args=r["args"]) for r in key] != load(root, "inputs")
@@ -61,11 +62,7 @@ def score(root, folder, pin, destination):
             raise RuntimeError("incorrect rejection reason")
         records.append(dict(i=i, arm=arm, got=got, answer=answer, task=row["id"],
                             evidence=evidence, audit_ns=elapsed))
-    temp = destination.with_suffix(".pending")
-    with temp.open("x", encoding="utf-8") as handle:
-        json.dump({"records": records, "predictions": pin}, handle)
-    destination.hardlink_to(temp)
-    temp.unlink()
+    write_json_once(destination, {"records": records, "predictions": pin}, sort_keys=False)
     print(filehash(destination), len(records))
 
 

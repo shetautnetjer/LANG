@@ -43,6 +43,13 @@ reads, co-edited references and unauthorized effects. First synthetic
 routing pilot 57/72 correct, including 10 abstentions. Fresh annotated
 pilot 20/30 for Boros, 21/30 for cues and 21/30 for the hybrid. Both
 Ptah replays reproduced identical output bytes within each experiment.
+Review follow-up: incomplete JSON writes and locale-dependent UTF-8
+inputs reproduced and corrected. Four experimental output paths share
+one atomic no-replace writer. All 11 local optimized Python tests
+passed with exact native Ptah, including concurrent writers; all five
+archived prediction, lock and adjudication files replayed byte-for-byte.
+No frozen router source, model checkpoint or receipt changed. Fresh
+hosted checks and independent review remain required.
 Source authentication and operand extraction remain open. Require exact
 revision CI and review. Next test should separate ambiguous posterior
 and expectation pairs and require complete premises before routing.
@@ -56,6 +63,17 @@ and 288 extra boundary cases. Two independent LANG submissions crossed
 backends without changing outcomes. Additional unused-operation probes
 exposed missing overflow and divide-by-zero checks. Fixed lowering and
 added regressions. No promotion or runtime changes outside this experiment.
+Review follow-up: reproduced wrong concurrent snapshots, negative indices
+and output collisions. Use independent call snapshots, explicit packet
+validation, bounded worker reads and the shared immutable JSON writer.
+Rebind resident programs to the exact reviewed source. All 28 LANG19/20
+test methods and eight routes plus resident smoke passed. Original 4,608
+timed decisions, 1,536 audit records, 576 resident records and 2,304
+stress receipts matched; timing excluded and historical timings unchanged.
+Independent follow-up also found generated-worker malformed frames, delayed
+surplus output, separate hash/parse reads and weak receipt types. All four
+addressed with targeted regressions and the historical replay repeated.
+Fresh exact-head CI and review required.
 Review the exact revision and stacked base before integration. Next measure
 persistent contract costs without weakening evidence freshness.
 

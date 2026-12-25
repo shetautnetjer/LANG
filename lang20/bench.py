@@ -3,7 +3,6 @@
 import json
 import os
 import random
-import select
 import subprocess
 import sys
 import textwrap
@@ -11,8 +10,10 @@ from contextlib import ExitStack
 from pathlib import Path
 from time import perf_counter_ns as ns
 
-from lang18.audit import filehash
+from lang19.publication import write_json_once
+from lang18.audit import filehash, sha
 from .dialect import PRELUDE, checked, parse
+from .worker_io import exchange_record, finish_worker, stop_worker
 
 HERE = Path(__file__).resolve().parent
 PINS = {
@@ -33,12 +34,23 @@ ARMS = (*PRIMARY, *CROSS)
 
 
 def load(root, kind):
-    from hashlib import sha256
     directory = {"key": "key", "inputs": "cases"}.get(kind, "entries")
-    data = (root / directory / f"l20_{kind}.json").read_bytes()
-    if sha256(data).hexdigest() != PINS[kind]:
-        raise ValueError(f"unrecognized {kind}")
+    return read_pinned_json(root / directory / f"l20_{kind}.json", PINS[kind])
+
+
+def read_pinned_json(path, pin):
+    data = path.read_bytes()
+    if sha(data) != pin:
+        raise ValueError(f"unrecognized {path.name}")
     return json.loads(data)
+
+
+def native_programs(arm, bodies):
+    if arm == "ptah":
+        return [PRELUDE + code + "\n" for code in bodies]
+    if arm in ("dialect", "bridge_native"):
+        return [parse(code).ptah() for code in bodies]
+    raise ValueError("not a native benchmark arm")
 
 
 def prepare(arm, bodies, folder):
@@ -61,13 +73,13 @@ def prepare(arm, bodies, folder):
         subprocess.run(cmd, check=True, timeout=90)
         return [exe]
     if arm == "python":
-        code = "import math, sys\nfrom fractions import Fraction\n"
+        code = "import math, sys\nfrom fractions import Fraction\n" + (HERE / "request.py").read_text(encoding="utf-8") + "\n"
         for i, body in enumerate(bodies):
             code += f"def f{i}(a,b,c,d):\n" + textwrap.indent(body, "    ") + "\n"
         code += "functions = [" + ",".join(f"f{i}" for i in range(12)) + "]\n"
         code += (
-            "for row in sys.stdin:\n"
-            "    i, *args = map(int, row.split())\n"
+            "for row in sys.stdin.buffer:\n"
+            "    i, args = parse_request(row, len(functions))\n"
             "    result = functions[i](*args)\n"
             '    print("null" if result is None else result, flush=True)\n'
         )
@@ -76,27 +88,15 @@ def prepare(arm, bodies, folder):
         return [python, "-I", path]
 
     host = arm in ("bridge", "dialect_host")
-    if arm == "ptah":
-        bodies = [PRELUDE + code + "\n" for code in bodies]
-    elif not host:
-        bodies = [parse(code).ptah() for code in bodies]
+    if not host:
+        bodies = native_programs(arm, bodies)
     path = folder / "programs.json"
     path.write_text(json.dumps(bodies), encoding="utf-8")
     return [python, "-m", "lang20.serve", "host" if host else "ptah", path]
 
 
 def exchange(proc, packet):
-    start = ns()
-    proc.stdin.write(packet)
-    proc.stdin.flush()
-    if not select.select([proc.stdout], [], [], 10)[0]:
-        proc.kill()
-        raise TimeoutError("stalled worker")
-    line = proc.stdout.readline()
-    elapsed = ns() - start
-    if not line:
-        raise RuntimeError("worker exited")
-    value = json.loads(line)
+    value, elapsed = exchange_record(proc, packet)
     return None if value is None else checked(value), elapsed
 
 
@@ -125,6 +125,7 @@ def trial(root, dest):
             start = ns()
             proc = stack.enter_context(subprocess.Popen(
                 cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE))
+            stack.callback(stop_worker, proc)
             processes[arm] = proc
             exchange(proc, packets[0])
             first = ns() - start
@@ -143,14 +144,10 @@ def trial(root, dest):
                     raise RuntimeError("non-deterministic answer")
                 rows.append([round_id, i, arm, value, duration])
         for proc in processes.values():
-            proc.stdin.close()
-            if proc.wait(timeout=5):
-                raise RuntimeError("worker failed")
+            finish_worker(proc)
     payload = {"meta": meta, "rows": rows, "pins": PINS}
     target = dest / "predictions.json"
-    tmp = dest / "pending"
-    tmp.write_text(json.dumps(payload), encoding="utf-8")
-    tmp.rename(target)
+    write_json_once(target, payload, sort_keys=False)
     print(filehash(target), len(rows))
 
 

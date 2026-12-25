@@ -32,6 +32,11 @@ never validates a computation. Supply an additional original digest pin
 for crystal replay. Retain the previous adapter for earlier callers and
 test exact blocker identities and reasons. Boros remains advisory because
 its initial advantage on abstentions did not generalize to the second set.
+Publish complete JSON via a same-directory temporary file and atomic
+no-replace link; do not overwrite an immutable result. Explicit UTF-8
+on textual inputs avoids locale differences. Reuse the identical
+computed claim for matching routes, and retain independent replay.
+File publication is not an authenticated storage or power-loss guarantee.
 No model promotion, execution authority, compiler default or downstream
 interface change.
 
@@ -43,6 +48,14 @@ source relative to raw Ptah, but did not beat Python or native C++ on
 source length. Hardware, IPC and repeated verifier startup affect timing.
 Retain C++ for kernels. Avoid replacing the broader language on this pilot.
 The resident worker probes private CLI internals for benchmarking only.
+Use a separate snapshot per native invocation, reject malformed worker
+requests rather than treating them as numerical abstentions, bound pipe
+response length and time, and verify resident program content against
+pinned authored bodies. Consume the same bytes that were hash-checked,
+validate complete record types and receipts, and require output EOF before
+publishing. Reuse the LANG-19 immutable publication primitive
+while preserving JSON order for LANG-20. This remains a trusted host
+benchmark, not a sandbox; new overhead does not revise historical timings.
 No SDK dependency on Ptah internals and no merge into a production grammar.
 
 ## LANG-21 / PTAH-33 · proposed

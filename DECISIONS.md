@@ -57,3 +57,19 @@ publishing. Reuse the LANG-19 immutable publication primitive
 while preserving JSON order for LANG-20. This remains a trusted host
 benchmark, not a sandbox; new overhead does not revise historical timings.
 No SDK dependency on Ptah internals and no merge into a production grammar.
+
+## LANG-21 / PTAH-33 · proposed
+
+Reuse the resident Ptah library for changed-source verification, with a
+separate SDK reader and harness scheduler. Preserve the complete reference
+comparator. A source edit without direct dependent edits still changes
+their receipts. The demo graph is partial, so withhold build certification.
+The token experiment measures receipt payloads, not agent cost.
+
+## LANG-21 recovery qualification
+Keep the full-closure oracle available for differential tests. Optimize
+the forward comparator by memoizing a concrete path to a changed record,
+or a completely explored negative; do not replace that reference with
+Ptah's reverse invalidation. Keep exact raw blob hashes and verified
+commit types. Reuse the shared immutable JSON publication helper. Use
+the existing tested formula and framing patches, not new interpreters.

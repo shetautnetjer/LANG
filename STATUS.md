@@ -77,3 +77,8 @@ on 24 new revision pairs. SDK replay increased local input by 3.64%.
 [Commands, measurements and limitations](lang22/README.md). Check the
 full stack and hosted runs before integration. Next test generated inputs
 and independent rollback protection. No release or service change.
+
+LANG-23 for maintainer review on #7 with Ptah #21. Two checked
+executables had different contracts. Pinned original intent blocked the
+weaker replacement. See lang23/README.md for limits. Next evaluate a
+different task family and isolate approval storage before any integration.

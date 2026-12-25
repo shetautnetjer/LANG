@@ -60,3 +60,7 @@ and restore a digest-pinned historical session only with fresh checks.
 Keep the full comparator and reject absent inputs. Measure local restart
 traffic separately from remote receipts. Never infer binary behavior
 from dependency or executable hash equality alone.
+
+LANG-23 proposes retaining original goal and artifact pins separately
+from candidates. Boros may prioritize checks. The analytic baseline
+tied it on weighted conjunctions and is preferable for this case.

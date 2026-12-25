@@ -81,3 +81,5 @@ Third-party materials retain their original terms. This license does not cover e
 
 [Compiler inputs, restart recovery and end-to-end verification](lang22/README.md)
 covers the C++ replay prototype, held-out results and binary example.
+
+[LANG-23 goal preservation and Rattle gate](lang23/README.md)

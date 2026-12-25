@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/ptah
-          ref: f479667bcbb3e912f4cbee56b988096c97a341d4
+          ref: 90341a2bfdd9ce5744a7ae5ef3958dde1051c41a
           path: .rev/ptah
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -46,3 +46,4 @@ jobs:
           bash lang22/build.sh
           python3 -O -m unittest -v lang22.test_restart
           python3 -m lang22.binary
+          bash lang23/build.sh

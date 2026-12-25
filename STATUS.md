@@ -109,3 +109,15 @@ on 24 new revision pairs. SDK replay increased local input by 3.64%.
 [Commands, measurements and limitations](lang22/README.md). Check the
 full stack and hosted runs before integration. Next test generated inputs
 and independent rollback protection. No release or service change.
+
+## LANG-22 coordinated recovery
+Both prior stacks retained. Exact SDK and Harness main pins carried from
+LANG-21, Ptah checkpoint candidate now ba1ccaa. Support full Git SHA formats
+and non-UTF8 unrelated paths without broadening the compiler depfile grammar.
+Use the trusted host's /usr loader mapping and reject unsupported layouts;
+enforce ASCII byte framing before SDK invocation. All 23 LANG-21/22 tests,
+native binary fixture and 24 sealed revision pairs passed. The 5,451
+decisions, 99 changed projected outputs, 35 conservative rechecks, 318 to
+163 scan counts and serialized token totals matched the archived experiment.
+Historical timings remain unchanged; fresh exact-head Actions and independent
+review required. No production authority or deployment.

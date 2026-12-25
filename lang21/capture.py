@@ -24,13 +24,17 @@ def git(repo, *args, data=None):
                           input=data, stdout=subprocess.PIPE, check=True, timeout=60).stdout
 
 
-def capture(repo, rev):
+def validate_commit(repo, rev):
     object_format = git(repo, "rev-parse", "--show-object-format").strip()
     size = {b"sha1": 40, b"sha256": 64}.get(object_format)
     if size is None or not re.fullmatch(r"[0-9a-f]{%d}" % size, rev):
         raise ValueError("expected full commit")
     if git(repo, "cat-file", "-t", rev).strip() != b"commit":
         raise ValueError("expected commit object")
+
+
+def capture(repo, rev):
+    validate_commit(repo, rev)
     files = {}
     for line in git(repo, "ls-tree", "-rz", rev).split(b"\0"):
         if not line:

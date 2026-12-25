@@ -4,10 +4,11 @@ import sys
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 from lang21.capture import name, oracle
 from lang21.compare import run
-from .capture import capture, digest, parse_depfile
+from .capture import blobs, capture, digest, loader_link, parse_depfile, write_tree
 from .runtime import materialize, mirror, native, read_pin, save
 
 PIN = "a"*64
@@ -21,6 +22,37 @@ def scan(files, prior=None, flags=(), tool=PIN):
 
 
 class Discovery(unittest.TestCase):
+    def test_git_object_format_and_unrelated_non_utf8_path(self):
+        with TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            def git(*args):
+                return subprocess.check_output(["git","-C",root,*args],stderr=subprocess.PIPE).strip()
+            git("init","--object-format=sha256")
+            git("config","user.name","fixture");git("config","user.email","fixture@example.invalid")
+            (root/"one.c").write_bytes(b"int x;")
+            raw=os.fsencode(root)+b"/bad\xff"
+            with open(raw,"wb") as f:
+                f.write(b"unrelated")
+            git("add",".");git("commit","-m","fixture")
+            rev=git("rev-parse","HEAD").decode()
+            files=blobs(root,rev)
+            self.assertEqual(files[os.fsdecode(b"bad\xff")],b"unrelated")
+            with TemporaryDirectory() as second:
+                write_tree(Path(second),files)
+                with open(os.fsencode(second)+b"/bad\xff","rb") as f:
+                    self.assertEqual(f.read(),b"unrelated")
+            with self.assertRaises(ValueError):
+                blobs(root,git("rev-parse","HEAD^{tree}").decode())
+
+    def test_loader_tracks_trusted_host_usr_layout(self):
+        with patch("lang22.capture.Path") as path:
+            path.return_value.exists.return_value=True
+            path.return_value.resolve.return_value=Path("/usr/lib64")
+            self.assertEqual(loader_link("/lib64","/usr/lib"),"usr/lib64")
+            path.return_value.resolve.return_value=Path("/outside")
+            with self.assertRaises(ValueError):
+                loader_link("/lib64","/usr/lib")
+
     def test_macro_and_unused(self):
         a, old, scans = scan(FILES)
         self.assertEqual(scans, 2)
@@ -68,6 +100,12 @@ class Discovery(unittest.TestCase):
 
 
 class Recovery(unittest.TestCase):
+    def test_mirror_non_ascii_rejected_before_launch(self):
+        with patch("lang22.runtime.subprocess.run") as run:
+            with self.assertRaises(UnicodeEncodeError):
+                mirror("unused","scope",{"id"},[(1,"a"*64,"ptah33 café\nend\n")])
+            run.assert_not_called()
+
     def test_interrupted_publication(self):
         with TemporaryDirectory() as tmp:
             folder = Path(tmp)

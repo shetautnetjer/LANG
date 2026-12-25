@@ -81,3 +81,10 @@ and restore a digest-pinned historical session only with fresh checks.
 Keep the full comparator and reject absent inputs. Measure local restart
 traffic separately from remote receipts. Never infer binary behavior
 from dependency or executable hash equality alone.
+
+For recovery, share exact Git commit validation with LANG-21, preserve
+non-UTF8 unrelated names as filesystem bytes, and retain the restricted
+depfile grammar. Match only trusted /usr loader mappings; no additional
+sandbox mounts. The SDK transport is ASCII, so encode once and count
+payload bytes before subprocess launch. Retain matched end-to-end timing
+definitions instead of retroactively altering the prior experiment.

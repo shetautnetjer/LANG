@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/ptah
-          ref: c0e07390e9c24fdfcfd01332a2b1b2e6158a4460
+          ref: 076fafb9457f73eb0a142df1838f782ed176720e
           path: .rev/ptah
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683

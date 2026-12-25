@@ -74,10 +74,15 @@ def compiler(unit):
 
 def parse_depfile(data, unit):
     # Restricted Make grammar, reject escaping and extra rules.
-    rule = data.decode().replace("\\\n", " ").strip()
-    require(rule.startswith("obj: ") and "\n" not in rule, "expected one dependency rule")
+    require(data.isascii(), "non-ASCII dependency rule")
+    rule = data.decode("ascii").replace("\\\n", " ")
+    if rule.endswith("\n"):
+        rule = rule[:-1]
+    rule = rule.strip(" \t")
+    require(rule.startswith("obj: ") and all(ord(c)>=32 or c=="\t" for c in rule),
+            "expected one dependency rule")
     deps = set()
-    for token in rule[5:].split():
+    for token in re.split(r"[ \t]+", rule[5:].strip(" \t")):
         require(SIMPLE.fullmatch(token.lstrip("/")) and not token.startswith("//"),
                 "unsupported dependency spelling")
         path = posixpath.normpath(posixpath.join("/src", token))

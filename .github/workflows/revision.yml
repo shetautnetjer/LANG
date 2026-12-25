@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/ptah
-          ref: 57f58420cd391703e111a78127797b20b1604a8b
+          ref: ba1ccaa13088b2386d819595c7eb982a0c8cb88d
           path: .rev/ptah
           persist-credentials: false
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -43,3 +43,6 @@ jobs:
           cmake --install "$OUT/s" --prefix "$SDK_PREFIX"
           bash lang21/build.sh
           python3 -O -m unittest -v lang21.test_revision lang21.test_stream_framing lang21.test_capture_recovery
+          bash lang22/build.sh
+          python3 -O -m unittest -v lang22.test_restart
+          python3 -m lang22.binary

@@ -19,7 +19,7 @@ def serve(mode, path):
     else:
         raise ValueError(mode)
     try:
-        for line in sys.stdin:
+        for line in sys.stdin.buffer:
             i, args = parse_request(line, len(programs))
             if native is None:
                 value = plans[i].run(args)

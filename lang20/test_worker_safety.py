@@ -25,7 +25,7 @@ class WorkerSafety(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "programs.json"
             path.write_text(json.dumps(["return a", "return b"]), encoding="utf-8")
-            for packet in ("-1 1 2 3 4\n", "2 1 2 3 4\n", "0 1 2 3\n", "not a request\n", "\n", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n"):
+            for packet in ("-1 1 2 3 4\n", "2 1 2 3 4\n", "0 1 2 3\n", "not a request\n", "\n", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n", "0 1\x1c2 3 4\n", "0 1\x1d2 3 4\n", "0 1\x1e2 3 4\n", "0 1\x1f2 3 4\n", "0 1\v2 3 4\n", "0 1\f2 3 4\n", "0 1\r2 3 4\n", "0 1 2 3 4"):
                 with self.subTest(packet=packet):
                     r = subprocess.run([sys.executable, "-m", "lang20.serve", "host", path],
                                        input=packet, capture_output=True, text=True, timeout=5)
@@ -38,7 +38,7 @@ class WorkerSafety(unittest.TestCase):
     def test_generated_python_worker_rejects_negative_and_partial_indices(self):
         with tempfile.TemporaryDirectory() as tmp:
             cmd = prepare("python", ["return a"]*12, Path(tmp)/"python")
-            for data in ("-1 1 2 3 4\n", "0 1 2\n0 3 4 5 6\n", "0 1 2 3 9223372036854775808\n", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n"):
+            for data in ("-1 1 2 3 4\n", "0 1 2\n0 3 4 5 6\n", "0 1 2 3 9223372036854775808\n", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n", "0 1\x1c2 3 4\n", "0 1\x1d2 3 4\n", "0 1\x1e2 3 4\n", "0 1\x1f2 3 4\n", "0 1\v2 3 4\n", "0 1\f2 3 4\n", "0 1\r2 3 4\n", "0 1 2 3 4"):
                 with self.subTest(data=data):
                     result = subprocess.run(cmd, input=data, text=True, capture_output=True, timeout=5)
                     self.assertNotEqual(result.returncode, 0)
@@ -49,7 +49,7 @@ class WorkerSafety(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             for arm in ("cpp", "sdk"):
                 cmd = prepare(arm, ["return a;"]*12, Path(tmp)/arm)
-                for data in ("-1 1 2 3 4\n", "0 1 2\n0 3 4 5 6\n", "0 1 2 3\n", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n"):
+                for data in ("-1 1 2 3 4\n", "0 1 2\n0 3 4 5 6\n", "0 1 2 3\n", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n", "0 1\x1c2 3 4\n", "0 1\x1d2 3 4\n", "0 1\x1e2 3 4\n", "0 1\x1f2 3 4\n", "0 1\v2 3 4\n", "0 1\f2 3 4\n", "0 1\r2 3 4\n", "0 1 2 3 4"):
                     with self.subTest(arm=arm, data=data):
                         result = subprocess.run(cmd, input=data, text=True, capture_output=True, timeout=5)
                         self.assertNotEqual(result.returncode, 0)
@@ -118,7 +118,7 @@ class WorkerSafety(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             source = Path(tmp) / "test.ptah"
             source.write_text(parse("return a").ptah(), encoding="ascii")
-            for packet in ("-1 1 2 3 4\n", "0 1 2 3\n", "0 1 2 3 4 extra\n", "0 1 2 3 4\n-", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n"):
+            for packet in ("-1 1 2 3 4\n", "0 1 2 3\n", "0 1 2 3 4 extra\n", "0 1 2 3 4\n-", "0-1+2-3+4\n", "0 1_2 3 4 5\n", "0 +1 2 3 4\n", "0 01 2 3 4\n", "0 -0 2 3 4\n", "0 ١ 2 3 4\n", "0 1\x1c2 3 4\n", "0 1\x1d2 3 4\n", "0 1\x1e2 3 4\n", "0 1\x1f2 3 4\n", "0 1\v2 3 4\n", "0 1\f2 3 4\n", "0 1\r2 3 4\n", "0 1 2 3 4"):
                 with self.subTest(packet=packet):
                     r = subprocess.run([os.environ["RESIDENT"], source], input=packet,
                                        capture_output=True, text=True, timeout=5)

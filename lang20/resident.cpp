@@ -18,7 +18,7 @@ int main(int argc, char** argv) {
     std::string line;
     while (std::getline(std::cin, line)) {
         WorkerRequest req{};
-        if (!parse_request(line, plans.size(), req)) {
+        if (std::cin.eof() || !parse_request(line, plans.size(), req)) {
             std::cerr << "invalid resident request\n";
             return 1;
         }

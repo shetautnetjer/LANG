@@ -24,6 +24,7 @@ inline bool decimal_token(std::string_view s, Int& value) {
 }
 
 inline bool parse_request(const std::string& line, std::size_t count, WorkerRequest& req) {
+    if (line.find_first_not_of("0123456789- \t") != std::string::npos) return false;
     std::istringstream input(line);
     input.imbue(std::locale::classic());
     std::string i, a, b, c, d, extra;

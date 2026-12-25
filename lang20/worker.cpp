@@ -41,7 +41,7 @@ int main() {
     std::string line;
     while (std::getline(std::cin, line)) {
         WorkerRequest req{};
-        if (!parse_request(line, sizeof(functions) / sizeof(functions[0]), req)) {
+        if (std::cin.eof() || !parse_request(line, sizeof(functions) / sizeof(functions[0]), req)) {
             std::cerr << "invalid worker request\n";
             return 1;
         }

@@ -78,7 +78,7 @@ def prepare(arm, bodies, folder):
             code += f"def f{i}(a,b,c,d):\n" + textwrap.indent(body, "    ") + "\n"
         code += "functions = [" + ",".join(f"f{i}" for i in range(12)) + "]\n"
         code += (
-            "for row in sys.stdin:\n"
+            "for row in sys.stdin.buffer:\n"
             "    i, args = parse_request(row, len(functions))\n"
             "    result = functions[i](*args)\n"
             '    print("null" if result is None else result, flush=True)\n'

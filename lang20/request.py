@@ -3,8 +3,15 @@ import re
 
 
 def parse_request(line, count):
-    fields = line.split()
-    if (not line.isascii() or len(fields) != 5 or
+    if isinstance(line, bytes):
+        line = line.decode("ascii")
+    if not line.endswith("\n"):
+        raise ValueError("unterminated worker request")
+    payload = line[:-1]
+    if any(c not in "0123456789- \t" for c in payload):
+        raise ValueError("malformed worker separator")
+    fields = re.split(r"[ \t]+", payload.strip(" \t"))
+    if (len(fields) != 5 or
             any(re.fullmatch(r"0|-?[1-9][0-9]*", field) is None or len(field) > 20
                 for field in fields)):
         raise ValueError("malformed worker request")

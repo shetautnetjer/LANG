@@ -4,6 +4,7 @@
 #define main ptah_cli_entry
 #include "ptah_language_cli.cpp"
 #undef main
+#include "request.hpp"
 
 int main(int argc, char** argv) {
     std::ios::sync_with_stdio(false);
@@ -14,9 +15,14 @@ int main(int argc, char** argv) {
         sources.push_back(read(argv[j]));
         plans.push_back(compile(sources.back()));
     }
-    int i;
-    long long a, b, c, d;
-    while (std::cin >> i >> a >> b >> c >> d) {
+    std::string line;
+    while (std::getline(std::cin, line)) {
+        WorkerRequest req{};
+        if (std::cin.eof() || !parse_request(line, plans.size(), req)) {
+            std::cerr << "invalid resident request\n";
+            return 1;
+        }
+        const auto [i, a, b, c, d] = req;
         std::ostringstream snapshot;
         char letter = 'a';
         for (auto x : {a,b,c,d}) {
@@ -28,7 +34,11 @@ int main(int argc, char** argv) {
         std::ostringstream out;
         int rc = execute(plans.at(i), sources.at(i), parse_snapshot(snapshot.str()),
                          std::nullopt, out);
-        if (rc != 0 && rc != 2) return 1;
+        if (rc != 0 && rc != 2) {
+            std::cerr << "resident execution failed\n";
+            return 1;
+        }
         std::cout << out.str() << std::flush;
     }
+    return std::cin.bad() ? 1 : 0;
 }

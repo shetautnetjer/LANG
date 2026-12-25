@@ -32,15 +32,20 @@ static long long operation(Op op, long long x, long long y) {
 [[maybe_unused]] static auto mul(long long x, long long y) { return operation(Op::MUL,x,y); }
 #endif
 
+#include "request.hpp"
 #include "solutions.inc"
 
 int main() {
     std::ios::sync_with_stdio(false);
     std::cin.tie(nullptr);
-    int i;
-    long long a, b, c, d;
-    while (std::cin >> i >> a >> b >> c >> d) {
-        if (i < 0 || i >= 12) return 1;
+    std::string line;
+    while (std::getline(std::cin, line)) {
+        WorkerRequest req{};
+        if (std::cin.eof() || !parse_request(line, sizeof(functions) / sizeof(functions[0]), req)) {
+            std::cerr << "invalid worker request\n";
+            return 1;
+        }
+        const auto [i, a, b, c, d] = req;
         std::optional<long long> value;
 #ifdef BENCH_SDK
         try { value = functions[i](a,b,c,d); } catch (const Precision&) {}
@@ -49,4 +54,5 @@ int main() {
 #endif
         std::cout << (value ? std::to_string(*value) : "null") << std::endl;
     }
+    return std::cin.bad() ? 1 : 0;
 }

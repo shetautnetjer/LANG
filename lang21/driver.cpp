@@ -11,7 +11,12 @@ int main(int argc, char** argv) try {
     if (mode != "full" && mode != "incremental") return 1;
     RevisionSession session(scope);
     std::uint64_t epoch;
-    while (std::cin >> epoch) {
+    for (;;) {
+        // EOF is clean only before a new record, not after a partial header.
+        std::cin >> std::ws;
+        if (std::cin.bad()) return 1;
+        if (std::cin.eof()) return 0;
+        if (!(std::cin >> epoch)) return 1;
         std::size_t count;
         if (!(std::cin >> count) || count > 100000) return 1;
         SourceGraph g;
@@ -41,7 +46,6 @@ int main(int argc, char** argv) try {
                   << r.invalidated.size() << ' ' << r.deferred.size() << ' '
                   << r.coverage << '\n' << r.delta << std::flush;
     }
-    return std::cin.eof() ? 0 : 1;
 } catch (const std::exception& e) {
     std::cerr << e.what() << '\n';
     return 2;

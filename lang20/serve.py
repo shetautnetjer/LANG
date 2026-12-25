@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .dialect import parse
 from .native import Native
+from .request import parse_request
 
 
 def serve(mode, path):
@@ -18,8 +19,8 @@ def serve(mode, path):
     else:
         raise ValueError(mode)
     try:
-        for line in sys.stdin:
-            i, *args = map(int, line.split())
+        for line in sys.stdin.buffer:
+            i, args = parse_request(line, len(programs))
             if native is None:
                 value = plans[i].run(args)
             else:

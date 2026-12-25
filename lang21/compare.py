@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from .capture import capture, digest, git, oracle
+from lang19.publication import write_json_once
 
 
 def packet(epoch, graph):
@@ -108,11 +109,7 @@ def measure(root, binaries, pin, dest):
             row[k+"_tokens"] = len(t.encode_ordinary(row[k]))
         row.update(pair=pair, before=sa, after=sb)
         results.append(row)
-    pending = dest.with_suffix(".pending")
-    with pending.open("x", encoding="utf-8") as output:
-        json.dump(results, output, sort_keys=True)
-    dest.hardlink_to(pending)
-    pending.unlink()
+    write_json_once(dest, results)
     for repo in sorted({r["pair"]["repo"] for r in results}) + [None]:
         rows = [r for r in results if not repo or r["pair"]["repo"] == repo]
         totals = {k: sum(r[k] for r in rows) for k in (

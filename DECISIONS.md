@@ -57,3 +57,43 @@ publishing. Reuse the LANG-19 immutable publication primitive
 while preserving JSON order for LANG-20. This remains a trusted host
 benchmark, not a sandbox; new overhead does not revise historical timings.
 No SDK dependency on Ptah internals and no merge into a production grammar.
+
+## LANG-21 / PTAH-33 · proposed
+
+Reuse the resident Ptah library for changed-source verification, with a
+separate SDK reader and harness scheduler. Preserve the complete reference
+comparator. A source edit without direct dependent edits still changes
+their receipts. The demo graph is partial, so withhold build certification.
+The token experiment measures receipt payloads, not agent cost.
+
+## LANG-21 recovery qualification
+Keep the full-closure oracle available for differential tests. Optimize
+the forward comparator by memoizing a concrete path to a changed record,
+or a completely explored negative; do not replace that reference with
+Ptah's reverse invalidation. Keep exact raw blob hashes and verified
+commit types. Reuse the shared immutable JSON publication helper. Use
+the existing tested formula and framing patches, not new interpreters.
+
+## LANG-22 / PTAH-34 · proposed
+
+Preserve the SDK receipt protocol. Use compiler-reported input sets
+and restore a digest-pinned historical session only with fresh checks.
+Keep the full comparator and reject absent inputs. Measure local restart
+traffic separately from remote receipts. Never infer binary behavior
+from dependency or executable hash equality alone.
+
+For recovery, share exact Git commit validation with LANG-21, preserve
+non-UTF8 unrelated names as filesystem bytes, and retain the restricted
+depfile grammar. Match only trusted /usr loader mappings; no additional
+sandbox mounts. The SDK transport is ASCII, so encode once and count
+payload bytes before subprocess launch. Retain matched end-to-end timing
+definitions instead of retroactively altering the prior experiment.
+
+LANG-23 proposes retaining original goal and artifact pins separately
+from candidates. Boros may prioritize checks. The analytic baseline
+tied it on weighted conjunctions and is preferable for this case.
+
+Keep the proof fixture source and binary hashes as historical evidence.
+Enforce complete four-byte input framing and exact result counts at the
+trusted host boundary before claiming a behavioral comparison. Do not
+attribute host-wrapper correctness to the proved pure predicate.

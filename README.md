@@ -74,3 +74,12 @@ Third-party materials retain their original terms. This license does not cover e
 [LANG-19 / PTAH-31](lang19/README.md) adds experimental typed equation calls, dependency checks and native Ptah replay.
 
 [LANG-20 / PTAH-32](lang20/README.md) compares six math and coding paths and tests optional compilation to Ptah.
+
+[LANG-21 / PTAH-33](lang21/README.md) compares incremental verification and receipt transport across real Git revisions.
+
+### LANG-22 / PTAH-34
+
+[Compiler inputs, restart recovery and end-to-end verification](lang22/README.md)
+covers the C++ replay prototype, held-out results and binary example.
+
+[LANG-23 goal preservation and Rattle gate](lang23/README.md)

@@ -76,3 +76,62 @@ addressed with targeted regressions and the historical replay repeated.
 Fresh exact-head CI and review required.
 Review the exact revision and stacked base before integration. Next measure
 persistent contract costs without weakening evidence freshness.
+
+## LANG-21 / PTAH-33 · 2026-12-24 · review candidate
+
+Aya implements for project owner review. Based on #5 at 6c216b8.
+[Results, counterexamples and limits](lang21/README.md). All 28 real
+revision pairs matched full replay within the resolved graph and the
+four cross-process regression tests passed locally. The extractor left
+231 quoted and 15,986 angle includes unresolved. Require CI and review
+of the stacked base and companion branches. Next test compiler depfiles
+and changes in generated build inputs before any integration.
+
+## Coordinated recovery follow-up
+Retain the original 28-pair experiment and pinned revisions as historical
+evidence. Recovered the existing local formula-binding and stream-framing
+patches from their verified patch files, and independently repaired capture:
+lone CR/CRLF include scan with raw digest unchanged, repository-aware
+SHA-1/SHA-256 full commit validation, exact blob framing, forward witness
+memoization and shared immutable publication. All 13 separate-process
+tests and positive/negative typed equation replay passed. The same 28
+sealed pairs produced identical 4,738 file decisions, 843 changes, 767
+indirect misses, and identical coverage, receipt frames and tokens.
+Only timing differed. New CI pins reviewed Ptah 57f5842, SDK main d548e16
+and Harness main 8393de3. Existing independent Work archive not transferred;
+these are independently tested recovery changes, not its original patch.
+
+## LANG-22 / PTAH-34 · review candidate
+
+Aya for maintainer review. Stacked on LANG #6 at 6bf6c16 and pinned
+to Ptah #20 at f479667. Recovered snapshots matched full verification
+on 24 new revision pairs. SDK replay increased local input by 3.64%.
+[Commands, measurements and limitations](lang22/README.md). Check the
+full stack and hosted runs before integration. Next test generated inputs
+and independent rollback protection. No release or service change.
+
+## LANG-22 coordinated recovery
+Both prior stacks retained. Exact SDK and Harness main pins carried from
+LANG-21, Ptah checkpoint candidate now ba1ccaa. Support full Git SHA formats
+and non-UTF8 unrelated paths without broadening the compiler depfile grammar.
+Use the trusted host's /usr loader mapping and reject unsupported layouts;
+enforce ASCII byte framing before SDK invocation. All 23 LANG-21/22 tests,
+native binary fixture and 24 sealed revision pairs passed. The 5,451
+decisions, 99 changed projected outputs, 35 conservative rechecks, 318 to
+163 scan counts and serialized token totals matched the archived experiment.
+Historical timings remain unchanged; fresh exact-head Actions and independent
+review required. No production authority or deployment.
+
+LANG-23 for maintainer review on #7 with Ptah #21. Two checked
+executables had different contracts. Pinned original intent blocked the
+weaker replacement. See lang23/README.md for limits. Next evaluate a
+different task family and isolate approval storage before any integration.
+
+LANG-23 recovery follow-up: the original proof-enabled predicate and pinned
+binary are unchanged. The unconfined historical wrapper accepts an ignored
+partial trailing row; the host now refuses nonmultiples of four bytes before
+launch and requires exactly one canonical response per complete row. All 25
+LANG-21/22/23 tests and the original pinned 256-row gate experiment passed,
+including the 3 altered-spec discrepancies and all 8 blocked negative
+controls. This is a host-framing check, not a new Rattle proof of the wrapper.
+Fresh exact-head CI and independent review required.

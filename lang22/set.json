@@ -1,0 +1,572 @@
+[
+  {
+    "repo": "lua",
+    "url": "https://github.com/lua/lua.git",
+    "before": "4510575c7ee057057cd111b3df612e5802a2ea2f",
+    "after": "c7a98059e5a1c0aedf1ac3aebae8deb947cc57d1",
+    "units": [
+      "lapi.c",
+      "lcode.c",
+      "ldebug.c",
+      "ldo.c",
+      "lfunc.c",
+      "lgc.c",
+      "liolib.c",
+      "llex.c",
+      "lmem.c",
+      "lobject.c",
+      "lparser.c",
+      "lstate.c",
+      "lstring.c",
+      "ltable.c",
+      "ltm.c",
+      "lvm.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "lua",
+    "url": "https://github.com/lua/lua.git",
+    "before": "e92ec2dcb9beff94935ff6677b44f41fe4b23218",
+    "after": "4f620271f62bd0ef7e296442ec8917c44b3f93e1",
+    "units": [
+      "lapi.c",
+      "lcode.c",
+      "ldebug.c",
+      "ldo.c",
+      "lfunc.c",
+      "lgc.c",
+      "liolib.c",
+      "llex.c",
+      "lmem.c",
+      "lobject.c",
+      "lparser.c",
+      "lstate.c",
+      "lstring.c",
+      "ltable.c",
+      "ltm.c",
+      "lvm.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "lua",
+    "url": "https://github.com/lua/lua.git",
+    "before": "6fed0175e54592245c7ff898cc50cb64ecec3bd3",
+    "after": "8ce98dd536e4cdf964048ec809c354c90c6421a4",
+    "units": [
+      "lapi.c",
+      "lcode.c",
+      "ldebug.c",
+      "ldo.c",
+      "lfunc.c",
+      "lgc.c",
+      "liolib.c",
+      "llex.c",
+      "lmem.c",
+      "lobject.c",
+      "lparser.c",
+      "lstate.c",
+      "lstring.c",
+      "ltable.c",
+      "ltm.c",
+      "lvm.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "lua",
+    "url": "https://github.com/lua/lua.git",
+    "before": "564aab7622f11391247b141c827b6aeff937eb29",
+    "after": "febad3d2559631411aaa9916597617ed5a76a185",
+    "units": [
+      "lapi.c",
+      "lcode.c",
+      "ldebug.c",
+      "ldo.c",
+      "lfunc.c",
+      "lgc.c",
+      "liolib.c",
+      "llex.c",
+      "lmem.c",
+      "lobject.c",
+      "lparser.c",
+      "lstate.c",
+      "lstring.c",
+      "ltable.c",
+      "ltm.c",
+      "lvm.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "lua",
+    "url": "https://github.com/lua/lua.git",
+    "before": "95398f2c9e5630ea0d1479667e2db5eb6afab13a",
+    "after": "bd1578bdc53afd234e4ad8dd59bc0e99ea3ddc1f",
+    "units": [
+      "lapi.c",
+      "lcode.c",
+      "ldebug.c",
+      "ldo.c",
+      "lfunc.c",
+      "lgc.c",
+      "liolib.c",
+      "llex.c",
+      "lmem.c",
+      "lobject.c",
+      "lparser.c",
+      "lstate.c",
+      "lstring.c",
+      "ltable.c",
+      "ltm.c",
+      "lvm.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "lua",
+    "url": "https://github.com/lua/lua.git",
+    "before": "5dc2a1fc5ed5dce6e3fb6c6cbc107377fbc5ab73",
+    "after": "c126ba2e81fa23d43ea55081291f7bf486447113",
+    "units": [
+      "lapi.c",
+      "lcode.c",
+      "ldebug.c",
+      "ldo.c",
+      "lfunc.c",
+      "lgc.c",
+      "liolib.c",
+      "llex.c",
+      "lmem.c",
+      "lobject.c",
+      "lparser.c",
+      "lstate.c",
+      "lstring.c",
+      "ltable.c",
+      "ltm.c",
+      "lvm.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "zlib",
+    "url": "https://github.com/madler/zlib.git",
+    "before": "279160859f4f93fd9f70eca68d5a1a5dd8ebd10e",
+    "after": "3a4e51569cbdf19726935cd308e69d395d051935",
+    "units": [
+      "adler32.c",
+      "compress.c",
+      "crc32.c",
+      "deflate.c",
+      "gzclose.c",
+      "gzlib.c",
+      "gzread.c",
+      "gzwrite.c",
+      "infback.c",
+      "inffast.c",
+      "inflate.c",
+      "inftrees.c",
+      "trees.c",
+      "uncompr.c",
+      "zutil.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "zlib",
+    "url": "https://github.com/madler/zlib.git",
+    "before": "40f14402bd8511a1e8d54efa3bebcd7f62a0e94e",
+    "after": "3e2f5258d6a32747808fda107db155574cdc4cc7",
+    "units": [
+      "adler32.c",
+      "compress.c",
+      "crc32.c",
+      "deflate.c",
+      "gzclose.c",
+      "gzlib.c",
+      "gzread.c",
+      "gzwrite.c",
+      "infback.c",
+      "inffast.c",
+      "inflate.c",
+      "inftrees.c",
+      "trees.c",
+      "uncompr.c",
+      "zutil.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "zlib",
+    "url": "https://github.com/madler/zlib.git",
+    "before": "2db6285b5a11027dd4ad894095a7f6d538fd0ee2",
+    "after": "5be708b7cc8799c8b401e0864b66e5456fecc3ff",
+    "units": [
+      "adler32.c",
+      "compress.c",
+      "crc32.c",
+      "deflate.c",
+      "gzclose.c",
+      "gzlib.c",
+      "gzread.c",
+      "gzwrite.c",
+      "infback.c",
+      "inffast.c",
+      "inflate.c",
+      "inftrees.c",
+      "trees.c",
+      "uncompr.c",
+      "zutil.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "zlib",
+    "url": "https://github.com/madler/zlib.git",
+    "before": "abb23445f434d191f8878e788f52b59ec70fc165",
+    "after": "a8bc4581b9112fabfe2afdbf1438df6f0b477e3a",
+    "units": [
+      "adler32.c",
+      "compress.c",
+      "crc32.c",
+      "deflate.c",
+      "gzclose.c",
+      "gzlib.c",
+      "gzread.c",
+      "gzwrite.c",
+      "infback.c",
+      "inffast.c",
+      "inflate.c",
+      "inftrees.c",
+      "trees.c",
+      "uncompr.c",
+      "zutil.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "zlib",
+    "url": "https://github.com/madler/zlib.git",
+    "before": "78fe418871d21d41a57921149b7e5dac6068c762",
+    "after": "b26a2fdef74ee09c9e89108de6fcda06d9012728",
+    "units": [
+      "adler32.c",
+      "compress.c",
+      "crc32.c",
+      "deflate.c",
+      "gzclose.c",
+      "gzlib.c",
+      "gzread.c",
+      "gzwrite.c",
+      "infback.c",
+      "inffast.c",
+      "inflate.c",
+      "inftrees.c",
+      "trees.c",
+      "uncompr.c",
+      "zutil.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "zlib",
+    "url": "https://github.com/madler/zlib.git",
+    "before": "d0c773d7a0e84121497f22c0b4eaa478dcf1f63e",
+    "after": "ba62f369e5138b2b84b217ac91f6e2aaa0224b43",
+    "units": [
+      "adler32.c",
+      "compress.c",
+      "crc32.c",
+      "deflate.c",
+      "gzclose.c",
+      "gzlib.c",
+      "gzread.c",
+      "gzwrite.c",
+      "infback.c",
+      "inffast.c",
+      "inflate.c",
+      "inftrees.c",
+      "trees.c",
+      "uncompr.c",
+      "zutil.c"
+    ],
+    "flags": []
+  },
+  {
+    "repo": "zstd",
+    "url": "https://github.com/facebook/zstd.git",
+    "before": "05022d495ed17e1c0d49dbb42b20e3fc35def1f7",
+    "after": "1fdbb36e0fc1d254b7b221dd3e41485abdbac4a2",
+    "units": [
+      "lib/common/debug.c",
+      "lib/common/entropy_common.c",
+      "lib/common/error_private.c",
+      "lib/common/fse_decompress.c",
+      "lib/common/pool.c",
+      "lib/common/threading.c",
+      "lib/common/xxhash.c",
+      "lib/common/zstd_common.c",
+      "lib/decompress/huf_decompress.c",
+      "lib/decompress/zstd_ddict.c",
+      "lib/decompress/zstd_decompress.c",
+      "lib/decompress/zstd_decompress_block.c"
+    ],
+    "flags": [
+      "-Ilib",
+      "-Ilib/common"
+    ]
+  },
+  {
+    "repo": "zstd",
+    "url": "https://github.com/facebook/zstd.git",
+    "before": "6b69fd7c7df1e3568d25217e1f1ca14e128c5718",
+    "after": "26f8da80d43dbaf14b60884671f3006b50eab56b",
+    "units": [
+      "lib/common/debug.c",
+      "lib/common/entropy_common.c",
+      "lib/common/error_private.c",
+      "lib/common/fse_decompress.c",
+      "lib/common/pool.c",
+      "lib/common/threading.c",
+      "lib/common/xxhash.c",
+      "lib/common/zstd_common.c",
+      "lib/decompress/huf_decompress.c",
+      "lib/decompress/zstd_ddict.c",
+      "lib/decompress/zstd_decompress.c",
+      "lib/decompress/zstd_decompress_block.c"
+    ],
+    "flags": [
+      "-Ilib",
+      "-Ilib/common"
+    ]
+  },
+  {
+    "repo": "zstd",
+    "url": "https://github.com/facebook/zstd.git",
+    "before": "929d86c5c7ba5efbc7d50db597d9e64638a7a08f",
+    "after": "8c24c160a9b13c3a7491c9b7c9023e0fcaf68b2c",
+    "units": [
+      "lib/common/debug.c",
+      "lib/common/entropy_common.c",
+      "lib/common/error_private.c",
+      "lib/common/fse_decompress.c",
+      "lib/common/pool.c",
+      "lib/common/threading.c",
+      "lib/common/xxhash.c",
+      "lib/common/zstd_common.c",
+      "lib/decompress/huf_decompress.c",
+      "lib/decompress/zstd_ddict.c",
+      "lib/decompress/zstd_decompress.c",
+      "lib/decompress/zstd_decompress_block.c"
+    ],
+    "flags": [
+      "-Ilib",
+      "-Ilib/common"
+    ]
+  },
+  {
+    "repo": "zstd",
+    "url": "https://github.com/facebook/zstd.git",
+    "before": "d7a01ee694637a0f0cacdbbf38472759eb68a579",
+    "after": "9943ea1f2693dc150750b9b90ab728544431091d",
+    "units": [
+      "lib/common/debug.c",
+      "lib/common/entropy_common.c",
+      "lib/common/error_private.c",
+      "lib/common/fse_decompress.c",
+      "lib/common/pool.c",
+      "lib/common/threading.c",
+      "lib/common/xxhash.c",
+      "lib/common/zstd_common.c",
+      "lib/decompress/huf_decompress.c",
+      "lib/decompress/zstd_ddict.c",
+      "lib/decompress/zstd_decompress.c",
+      "lib/decompress/zstd_decompress_block.c"
+    ],
+    "flags": [
+      "-Ilib",
+      "-Ilib/common"
+    ]
+  },
+  {
+    "repo": "zstd",
+    "url": "https://github.com/facebook/zstd.git",
+    "before": "da39a838e21595545f9c456de988123a0a885fab",
+    "after": "5a241e6255d909e5bb914839a075976ed8ac224c",
+    "units": [
+      "lib/common/debug.c",
+      "lib/common/entropy_common.c",
+      "lib/common/error_private.c",
+      "lib/common/fse_decompress.c",
+      "lib/common/pool.c",
+      "lib/common/threading.c",
+      "lib/common/xxhash.c",
+      "lib/common/zstd_common.c",
+      "lib/decompress/huf_decompress.c",
+      "lib/decompress/zstd_ddict.c",
+      "lib/decompress/zstd_decompress.c",
+      "lib/decompress/zstd_decompress_block.c"
+    ],
+    "flags": [
+      "-Ilib",
+      "-Ilib/common"
+    ]
+  },
+  {
+    "repo": "zstd",
+    "url": "https://github.com/facebook/zstd.git",
+    "before": "7973d199742d355d344a9021816f89ac8868ee2f",
+    "after": "fb5ee2bab72b5c11789d19503f6bb72a1d847822",
+    "units": [
+      "lib/common/debug.c",
+      "lib/common/entropy_common.c",
+      "lib/common/error_private.c",
+      "lib/common/fse_decompress.c",
+      "lib/common/pool.c",
+      "lib/common/threading.c",
+      "lib/common/xxhash.c",
+      "lib/common/zstd_common.c",
+      "lib/decompress/huf_decompress.c",
+      "lib/decompress/zstd_ddict.c",
+      "lib/decompress/zstd_decompress.c",
+      "lib/decompress/zstd_decompress_block.c"
+    ],
+    "flags": [
+      "-Ilib",
+      "-Ilib/common"
+    ]
+  },
+  {
+    "repo": "googletest",
+    "url": "https://github.com/google/googletest.git",
+    "before": "fcf5529f043a9f445af921815a8013577a69ed75",
+    "after": "784e0bed096412f1ce2e623283478ad0019411a8",
+    "units": [
+      "googletest/src/gtest-assertion-result.cc",
+      "googletest/src/gtest-death-test.cc",
+      "googletest/src/gtest-filepath.cc",
+      "googletest/src/gtest-matchers.cc",
+      "googletest/src/gtest-port.cc",
+      "googletest/src/gtest-printers.cc",
+      "googletest/src/gtest-test-part.cc",
+      "googletest/src/gtest-typed-test.cc",
+      "googletest/src/gtest.cc",
+      "googletest/src/gtest_main.cc"
+    ],
+    "flags": [
+      "-Igoogletest",
+      "-Igoogletest/include"
+    ]
+  },
+  {
+    "repo": "googletest",
+    "url": "https://github.com/google/googletest.git",
+    "before": "40e1a0e3d9f21597af990c6f61883c7d64cb8c54",
+    "after": "be8e93c4af1a74234d7d3e3bc2ff0bfa99443bd5",
+    "units": [
+      "googletest/src/gtest-assertion-result.cc",
+      "googletest/src/gtest-death-test.cc",
+      "googletest/src/gtest-filepath.cc",
+      "googletest/src/gtest-matchers.cc",
+      "googletest/src/gtest-port.cc",
+      "googletest/src/gtest-printers.cc",
+      "googletest/src/gtest-test-part.cc",
+      "googletest/src/gtest-typed-test.cc",
+      "googletest/src/gtest.cc",
+      "googletest/src/gtest_main.cc"
+    ],
+    "flags": [
+      "-Igoogletest",
+      "-Igoogletest/include"
+    ]
+  },
+  {
+    "repo": "googletest",
+    "url": "https://github.com/google/googletest.git",
+    "before": "cd8e73f067129f8489e35c7b51c7a68552b289d2",
+    "after": "a8380b01a25ebdb130097b607b3afed2a58d04ba",
+    "units": [
+      "googletest/src/gtest-assertion-result.cc",
+      "googletest/src/gtest-death-test.cc",
+      "googletest/src/gtest-filepath.cc",
+      "googletest/src/gtest-matchers.cc",
+      "googletest/src/gtest-port.cc",
+      "googletest/src/gtest-printers.cc",
+      "googletest/src/gtest-test-part.cc",
+      "googletest/src/gtest-typed-test.cc",
+      "googletest/src/gtest.cc",
+      "googletest/src/gtest_main.cc"
+    ],
+    "flags": [
+      "-Igoogletest",
+      "-Igoogletest/include"
+    ]
+  },
+  {
+    "repo": "googletest",
+    "url": "https://github.com/google/googletest.git",
+    "before": "3ca3771f9cbd024fd4982a891c842947b71c1d6d",
+    "after": "bc548fd273c71150a3ae8b63a9c32ee9d38e1edb",
+    "units": [
+      "googletest/src/gtest-assertion-result.cc",
+      "googletest/src/gtest-death-test.cc",
+      "googletest/src/gtest-filepath.cc",
+      "googletest/src/gtest-matchers.cc",
+      "googletest/src/gtest-port.cc",
+      "googletest/src/gtest-printers.cc",
+      "googletest/src/gtest-test-part.cc",
+      "googletest/src/gtest-typed-test.cc",
+      "googletest/src/gtest.cc",
+      "googletest/src/gtest_main.cc"
+    ],
+    "flags": [
+      "-Igoogletest",
+      "-Igoogletest/include"
+    ]
+  },
+  {
+    "repo": "googletest",
+    "url": "https://github.com/google/googletest.git",
+    "before": "c914e89e2a23c12d6df1e0a8f506918cc0e95337",
+    "after": "a798392000ecaff96cfa64f07aeb2fcad2a5ed01",
+    "units": [
+      "googletest/src/gtest-assertion-result.cc",
+      "googletest/src/gtest-death-test.cc",
+      "googletest/src/gtest-filepath.cc",
+      "googletest/src/gtest-matchers.cc",
+      "googletest/src/gtest-port.cc",
+      "googletest/src/gtest-printers.cc",
+      "googletest/src/gtest-test-part.cc",
+      "googletest/src/gtest-typed-test.cc",
+      "googletest/src/gtest.cc",
+      "googletest/src/gtest_main.cc"
+    ],
+    "flags": [
+      "-Igoogletest",
+      "-Igoogletest/include"
+    ]
+  },
+  {
+    "repo": "googletest",
+    "url": "https://github.com/google/googletest.git",
+    "before": "a46a6012a133c7c0929fdae55b321c2fe65f3c5f",
+    "after": "29c6d63146d587e062217a5dfbbbaaedfab04f9e",
+    "units": [
+      "googletest/src/gtest-assertion-result.cc",
+      "googletest/src/gtest-death-test.cc",
+      "googletest/src/gtest-filepath.cc",
+      "googletest/src/gtest-matchers.cc",
+      "googletest/src/gtest-port.cc",
+      "googletest/src/gtest-printers.cc",
+      "googletest/src/gtest-test-part.cc",
+      "googletest/src/gtest-typed-test.cc",
+      "googletest/src/gtest.cc",
+      "googletest/src/gtest_main.cc"
+    ],
+    "flags": [
+      "-Igoogletest",
+      "-Igoogletest/include"
+    ]
+  }
+]

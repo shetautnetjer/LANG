@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           repository: shetautnetjer/cognitive-sdk
-          ref: f02076430ab24e82813653ccd850cd58eca194c2
+          ref: d548e169b4fb545c1d26ae0df24b6b0590e37ca0
           path: .verification-sdk
           persist-credentials: false
       - name: Exercise typed requests with native C++ and Z3

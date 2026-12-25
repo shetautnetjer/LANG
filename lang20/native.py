@@ -13,7 +13,6 @@ class Native:
     def __init__(self, programs):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
-        self.inputs = self.root / "case"
         self.files = []
         for i, pg in enumerate(programs):
             path = self.root / f"{i}.ptah"
@@ -24,9 +23,13 @@ class Native:
         self.tmp.cleanup()
 
     def run(self, i, args, revision=2):
-        self.inputs.write_text(snapshot(args, revision), encoding="ascii")
-        proc = subprocess.run([os.environ["PTAH"], "--run", self.files[i], self.inputs],
-                              capture_output=True, text=True, timeout=5)
+        if type(i) is not int or not 0 <= i < len(self.files):
+            raise ValueError("invalid task index")
+        with tempfile.TemporaryDirectory(dir=self.root) as tmp:
+            inputs = Path(tmp) / "case"
+            inputs.write_text(snapshot(args, revision), encoding="ascii")
+            proc = subprocess.run([os.environ["PTAH"], "--run", self.files[i], inputs],
+                                  capture_output=True, text=True, timeout=5)
         if proc.returncode not in (0, 2):
             raise RuntimeError((i, proc.stderr, proc.stdout))
         record = json.loads(proc.stdout)

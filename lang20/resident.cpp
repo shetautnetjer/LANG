@@ -14,9 +14,17 @@ int main(int argc, char** argv) {
         sources.push_back(read(argv[j]));
         plans.push_back(compile(sources.back()));
     }
-    int i;
-    long long a, b, c, d;
-    while (std::cin >> i >> a >> b >> c >> d) {
+    std::string line;
+    while (std::getline(std::cin, line)) {
+        std::istringstream request(line);
+        int i;
+        long long a, b, c, d;
+        std::string extra;
+        if (!(request >> i >> a >> b >> c >> d) || request >> extra ||
+            i < 0 || static_cast<std::size_t>(i) >= plans.size()) {
+            std::cerr << "invalid resident request\n";
+            return 1;
+        }
         std::ostringstream snapshot;
         char letter = 'a';
         for (auto x : {a,b,c,d}) {
@@ -28,7 +36,11 @@ int main(int argc, char** argv) {
         std::ostringstream out;
         int rc = execute(plans.at(i), sources.at(i), parse_snapshot(snapshot.str()),
                          std::nullopt, out);
-        if (rc != 0 && rc != 2) return 1;
+        if (rc != 0 && rc != 2) {
+            std::cerr << "resident execution failed\n";
+            return 1;
+        }
         std::cout << out.str() << std::flush;
     }
+    return std::cin.bad() ? 1 : 0;
 }

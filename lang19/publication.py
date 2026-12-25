@@ -5,7 +5,7 @@ import tempfile
 from pathlib import Path
 
 
-def write_json_once(destination, value):
+def write_json_once(destination, value, *, sort_keys=True):
     destination = Path(destination)
     pending = None
     try:
@@ -13,7 +13,7 @@ def write_json_once(destination, value):
                 mode="w", encoding="utf-8", dir=destination.parent,
                 prefix=f".{destination.name}.", suffix=".tmp", delete=False) as stream:
             pending = Path(stream.name)
-            json.dump(value, stream, sort_keys=True)
+            json.dump(value, stream, sort_keys=sort_keys)
             stream.flush()
             os.fsync(stream.fileno())
         # Same directory, atomic no-replace; existing locks are never overwritten.

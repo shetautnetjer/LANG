@@ -63,5 +63,13 @@ and 288 extra boundary cases. Two independent LANG submissions crossed
 backends without changing outcomes. Additional unused-operation probes
 exposed missing overflow and divide-by-zero checks. Fixed lowering and
 added regressions. No promotion or runtime changes outside this experiment.
+Review follow-up: reproduced wrong concurrent snapshots, negative indices
+and output collisions. Use independent call snapshots, explicit packet
+validation, bounded worker reads and the shared immutable JSON writer.
+Rebind resident programs to the exact reviewed source. All 23 LANG19/20
+test methods and eight routes plus resident smoke passed. Original 4,608
+timed decisions, 1,536 audit records, 576 resident records and 2,304
+stress receipts matched; timing excluded and historical timings unchanged.
+Fresh exact-head CI and review required.
 Review the exact revision and stacked base before integration. Next measure
 persistent contract costs without weakening evidence freshness.

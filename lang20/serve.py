@@ -19,7 +19,12 @@ def serve(mode, path):
         raise ValueError(mode)
     try:
         for line in sys.stdin:
-            i, *args = map(int, line.split())
+            fields = line.split()
+            if len(fields) != 5:
+                raise ValueError("malformed worker request")
+            i, *args = map(int, fields)
+            if not 0 <= i < len(programs):
+                raise ValueError("invalid task index")
             if native is None:
                 value = plans[i].run(args)
             else:

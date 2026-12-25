@@ -8,12 +8,15 @@ from collections import Counter
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from lang19.publication import write_json_once
 from lang18.audit import pack, ptah
 from .bench import ARMS, CROSS, IDS, PINS, load, prepare
 from .dialect import checked
 
 
 def check(root, pin, out):
+    if out.exists() or out.is_symlink():
+        raise FileExistsError(out)
     data = (root / "stress" / "l20_stress.json").read_bytes()
     if hashlib.sha256(data).hexdigest() != pin:
         raise ValueError("stress key drift")
@@ -52,8 +55,7 @@ def check(root, pin, out):
             print(arm, sum(v["value"] == v["expected"] for v in reports),
                   [i for i, v in enumerate(reports) if v["value"] != v["expected"]][:10],
                   flush=True)
-    with out.open("x", encoding="utf-8") as f:
-        json.dump(dict(key=pin, arms=result), f)
+    write_json_once(out, dict(key=pin, arms=result), sort_keys=False)
 
 
 if __name__ == "__main__":

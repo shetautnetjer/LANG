@@ -3,7 +3,6 @@
 import json
 import os
 import random
-import select
 import subprocess
 import sys
 import textwrap
@@ -11,8 +10,10 @@ from contextlib import ExitStack
 from pathlib import Path
 from time import perf_counter_ns as ns
 
+from lang19.publication import write_json_once
 from lang18.audit import filehash
 from .dialect import PRELUDE, checked, parse
+from .worker_io import exchange_record, stop_worker
 
 HERE = Path(__file__).resolve().parent
 PINS = {
@@ -39,6 +40,14 @@ def load(root, kind):
     if sha256(data).hexdigest() != PINS[kind]:
         raise ValueError(f"unrecognized {kind}")
     return json.loads(data)
+
+
+def native_programs(arm, bodies):
+    if arm == "ptah":
+        return [PRELUDE + code + "\n" for code in bodies]
+    if arm in ("dialect", "bridge_native"):
+        return [parse(code).ptah() for code in bodies]
+    raise ValueError("not a native benchmark arm")
 
 
 def prepare(arm, bodies, folder):
@@ -76,27 +85,15 @@ def prepare(arm, bodies, folder):
         return [python, "-I", path]
 
     host = arm in ("bridge", "dialect_host")
-    if arm == "ptah":
-        bodies = [PRELUDE + code + "\n" for code in bodies]
-    elif not host:
-        bodies = [parse(code).ptah() for code in bodies]
+    if not host:
+        bodies = native_programs(arm, bodies)
     path = folder / "programs.json"
     path.write_text(json.dumps(bodies), encoding="utf-8")
     return [python, "-m", "lang20.serve", "host" if host else "ptah", path]
 
 
 def exchange(proc, packet):
-    start = ns()
-    proc.stdin.write(packet)
-    proc.stdin.flush()
-    if not select.select([proc.stdout], [], [], 10)[0]:
-        proc.kill()
-        raise TimeoutError("stalled worker")
-    line = proc.stdout.readline()
-    elapsed = ns() - start
-    if not line:
-        raise RuntimeError("worker exited")
-    value = json.loads(line)
+    value, elapsed = exchange_record(proc, packet)
     return None if value is None else checked(value), elapsed
 
 
@@ -125,6 +122,7 @@ def trial(root, dest):
             start = ns()
             proc = stack.enter_context(subprocess.Popen(
                 cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE))
+            stack.callback(stop_worker, proc)
             processes[arm] = proc
             exchange(proc, packets[0])
             first = ns() - start
@@ -148,9 +146,7 @@ def trial(root, dest):
                 raise RuntimeError("worker failed")
     payload = {"meta": meta, "rows": rows, "pins": PINS}
     target = dest / "predictions.json"
-    tmp = dest / "pending"
-    tmp.write_text(json.dumps(payload), encoding="utf-8")
-    tmp.rename(target)
+    write_json_once(target, payload, sort_keys=False)
     print(filehash(target), len(rows))
 
 

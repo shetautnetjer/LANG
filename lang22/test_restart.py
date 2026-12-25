@@ -90,6 +90,12 @@ class Discovery(unittest.TestCase):
             with self.assertRaises(ValueError):
                 scan(FILES, old, [flag])
 
+    def test_depfile_rejects_ambiguous_whitespace(self):
+        for separator in (b"\xc2\xa0",b"\x1c",b"\x1d",b"\x1e",b"\x1f",b"\v",b"\f",b"\r"):
+            with self.subTest(separator=separator), self.assertRaises(ValueError):
+                parse_depfile(b"obj: a.c foo"+separator+b"bar.h\n","a.c")
+        self.assertEqual(parse_depfile(b"obj: a.c\tb.h\n","a.c"),["/src/a.c","/src/b.h"])
+
     def test_format(self):
         for bad in (b"obj: a.c\nx: b.h", b"obj: a.c ../bad", b"obj: a.c a\\ b",
                     b"obj: a.c $(bad)", b"x: a.c", b"obj: b.c"):

@@ -6,6 +6,7 @@ from pathlib import Path
 
 from .dialect import parse
 from .native import Native
+from .request import parse_request
 
 
 def serve(mode, path):
@@ -19,12 +20,7 @@ def serve(mode, path):
         raise ValueError(mode)
     try:
         for line in sys.stdin:
-            fields = line.split()
-            if len(fields) != 5:
-                raise ValueError("malformed worker request")
-            i, *args = map(int, fields)
-            if not 0 <= i < len(programs):
-                raise ValueError("invalid task index")
+            i, args = parse_request(line, len(programs))
             if native is None:
                 value = plans[i].run(args)
             else:

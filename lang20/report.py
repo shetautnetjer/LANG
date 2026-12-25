@@ -5,8 +5,7 @@ import statistics
 import sys
 from pathlib import Path
 
-from lang18.audit import filehash
-from .bench import ARMS, IDS
+from .bench import ARMS, IDS, read_pinned_json
 
 
 def median(values):
@@ -14,10 +13,8 @@ def median(values):
 
 
 def report(predictions, evidence):
-    src = json.loads(predictions.read_bytes())
     audit = json.loads(evidence.read_bytes())
-    if audit["predictions"] != filehash(predictions):
-        raise ValueError("wrong run")
+    src = read_pinned_json(predictions, audit["predictions"])
     by_key = {(r["i"], r["arm"]): r for r in audit["records"]}
     if len(by_key) != len(ARMS) * 192 or len(audit["records"]) != len(by_key):
         raise ValueError("incomplete audit")

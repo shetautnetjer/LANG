@@ -11,9 +11,9 @@ from pathlib import Path
 from time import perf_counter_ns as ns
 
 from lang19.publication import write_json_once
-from lang18.audit import filehash
+from lang18.audit import filehash, sha
 from .dialect import PRELUDE, checked, parse
-from .worker_io import exchange_record, stop_worker
+from .worker_io import exchange_record, finish_worker, stop_worker
 
 HERE = Path(__file__).resolve().parent
 PINS = {
@@ -34,11 +34,14 @@ ARMS = (*PRIMARY, *CROSS)
 
 
 def load(root, kind):
-    from hashlib import sha256
     directory = {"key": "key", "inputs": "cases"}.get(kind, "entries")
-    data = (root / directory / f"l20_{kind}.json").read_bytes()
-    if sha256(data).hexdigest() != PINS[kind]:
-        raise ValueError(f"unrecognized {kind}")
+    return read_pinned_json(root / directory / f"l20_{kind}.json", PINS[kind])
+
+
+def read_pinned_json(path, pin):
+    data = path.read_bytes()
+    if sha(data) != pin:
+        raise ValueError(f"unrecognized {path.name}")
     return json.loads(data)
 
 
@@ -70,13 +73,13 @@ def prepare(arm, bodies, folder):
         subprocess.run(cmd, check=True, timeout=90)
         return [exe]
     if arm == "python":
-        code = "import math, sys\nfrom fractions import Fraction\n"
+        code = "import math, sys\nfrom fractions import Fraction\n" + (HERE / "request.py").read_text(encoding="utf-8") + "\n"
         for i, body in enumerate(bodies):
             code += f"def f{i}(a,b,c,d):\n" + textwrap.indent(body, "    ") + "\n"
         code += "functions = [" + ",".join(f"f{i}" for i in range(12)) + "]\n"
         code += (
             "for row in sys.stdin:\n"
-            "    i, *args = map(int, row.split())\n"
+            "    i, args = parse_request(row, len(functions))\n"
             "    result = functions[i](*args)\n"
             '    print("null" if result is None else result, flush=True)\n'
         )
@@ -141,9 +144,7 @@ def trial(root, dest):
                     raise RuntimeError("non-deterministic answer")
                 rows.append([round_id, i, arm, value, duration])
         for proc in processes.values():
-            proc.stdin.close()
-            if proc.wait(timeout=5):
-                raise RuntimeError("worker failed")
+            finish_worker(proc)
     payload = {"meta": meta, "rows": rows, "pins": PINS}
     target = dest / "predictions.json"
     write_json_once(target, payload, sort_keys=False)

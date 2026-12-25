@@ -1,4 +1,5 @@
 """Fail closed on malformed requests, collisions and stalled responses."""
+import hashlib
 import json
 import os
 import subprocess
@@ -11,12 +12,12 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
-from .worker_io import exchange_record
+from .worker_io import exchange_record, finish_worker
 from .dialect import parse
-from .native import Native
+from .native import Native, validate_record
 from .score import score
 from .warm import checked_programs, probe
-from .bench import IDS, native_programs
+from .bench import IDS, native_programs, prepare, read_pinned_json
 
 
 class WorkerSafety(unittest.TestCase):
@@ -33,6 +34,56 @@ class WorkerSafety(unittest.TestCase):
             r = subprocess.run([sys.executable, "-m", "lang20.serve", "host", path],
                                input="0 1 2 3 4\n", capture_output=True, text=True, check=True, timeout=5)
             self.assertEqual(r.stdout, "1\n")
+
+    def test_generated_python_worker_rejects_negative_and_partial_indices(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            cmd = prepare("python", ["return a"]*12, Path(tmp)/"python")
+            for data in ("-1 1 2 3 4\n", "0 1 2\n0 3 4 5 6\n", "0 1 2 3 9223372036854775808\n"):
+                with self.subTest(data=data):
+                    result = subprocess.run(cmd, input=data, text=True, capture_output=True, timeout=5)
+                    self.assertNotEqual(result.returncode, 0)
+                    self.assertEqual(result.stdout, "")
+
+    @unittest.skipUnless(os.environ.get("SDK") and os.environ.get("SDK_BUILD"), "native build required")
+    def test_generated_cpp_workers_reject_cross_line_packets(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for arm in ("cpp", "sdk"):
+                cmd = prepare(arm, ["return a;"]*12, Path(tmp)/arm)
+                for data in ("-1 1 2 3 4\n", "0 1 2\n0 3 4 5 6\n", "0 1 2 3\n"):
+                    with self.subTest(arm=arm, data=data):
+                        result = subprocess.run(cmd, input=data, text=True, capture_output=True, timeout=5)
+                        self.assertNotEqual(result.returncode, 0)
+                        self.assertEqual(result.stdout, "")
+
+    def test_delayed_surplus_response_rejected_at_finish(self):
+        code = "import sys,time; sys.stdin.readline(); print('1',flush=True); sys.stdin.readline(); print('2',flush=True); time.sleep(.1); print('3',flush=True)"
+        with subprocess.Popen([sys.executable, "-c", code], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
+            self.assertEqual(exchange_record(proc, b"first\n")[0], 1)
+            self.assertEqual(exchange_record(proc, b"second\n")[0], 2)
+            with self.assertRaisesRegex(ValueError, "additional"):
+                finish_worker(proc)
+            self.assertIsNotNone(proc.poll())
+
+    def test_pinned_json_hashes_the_bytes_it_consumes(self):
+        first = b'{"value":1}'
+        path = SimpleNamespace(name="prediction", read_bytes=lambda: first)
+        self.assertEqual(read_pinned_json(path, hashlib.sha256(first).hexdigest()), {"value": 1})
+        with self.assertRaises(ValueError):
+            read_pinned_json(path, "0"*64)
+
+    def test_native_record_types_and_receipts(self):
+        digest = "b"*64
+        good = dict(claim="x", reason="match", verdict="verified", receipt="a"*64,
+                    type="i64", value=1, program_sha256=digest)
+        self.assertEqual(validate_record(good, digest, 0), good)
+        for changes in ({"value":True}, {"value":1.0}, {"value":2**63}, {"receipt":"x"},
+                        {"receipt":True}, {"program_sha256":"c"*64}, {"type":"bool"}):
+            with self.subTest(changes=changes), self.assertRaises((ValueError, OverflowError)):
+                validate_record(dict(good, **changes), digest)
+        deferred = dict(good, verdict="deferred", receipt="", value=None)
+        self.assertEqual(validate_record(deferred, digest, 2), deferred)
+        with self.assertRaises(ValueError):
+            validate_record(dict(deferred, receipt=False), digest)
 
     def test_partial_line_times_out(self):
         code = "import sys,time; sys.stdin.readline(); print('{',end='',flush=True); time.sleep(30)"
@@ -95,7 +146,7 @@ class WorkerSafety(unittest.TestCase):
                         if s.startswith("obs arga "))
             value = int(line.split()[-1])
             return SimpleNamespace(returncode=0, stderr="", stdout=json.dumps(
-                dict(verdict="verified", receipt="fixture", type="i64", value=value)))
+                dict(claim="fixture", reason="match", verdict="verified", receipt="a"*64, type="i64", value=value, program_sha256=hashlib.sha256(Path(cmd[-2]).read_bytes()).hexdigest())))
         with patch.dict(os.environ, {"PTAH": "mock-ptah"}), patch("lang20.native.subprocess.run", side_effect=fake_run):
             with ThreadPoolExecutor(max_workers=2) as pool:
                 values = list(pool.map(lambda x: cli.run(0, [x,0,0,0])["value"], (17, 39)))

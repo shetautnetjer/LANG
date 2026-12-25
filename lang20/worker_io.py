@@ -2,6 +2,7 @@
 import json
 import os
 import select
+import subprocess
 from time import monotonic, perf_counter_ns
 
 MAX_RECORD = 1 << 20
@@ -36,5 +37,19 @@ def exchange_record(proc, packet, timeout=10):
                 elapsed = perf_counter_ns() - start
                 return json.loads(raw), elapsed
     except (OSError, ValueError, RuntimeError, TimeoutError):
+        stop_worker(proc)
+        raise
+
+def finish_worker(proc, timeout=5):
+    deadline = monotonic() + timeout
+    try:
+        proc.stdin.close()
+        if not select.select([proc.stdout], [], [], timeout)[0]:
+            raise TimeoutError("worker did not close output")
+        if os.read(proc.stdout.fileno(), 1):
+            raise ValueError("unexpected additional worker response")
+        if proc.wait(timeout=max(0.001, deadline - monotonic())):
+            raise RuntimeError("worker failed")
+    except (OSError, ValueError, RuntimeError, TimeoutError, subprocess.TimeoutExpired):
         stop_worker(proc)
         raise

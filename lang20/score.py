@@ -9,7 +9,7 @@ from time import perf_counter_ns as ns
 
 from lang19.publication import write_json_once
 from lang18.audit import filehash, pack, ptah, controls
-from .bench import ARMS, CROSS, IDS, PINS, load
+from .bench import ARMS, CROSS, IDS, PINS, load, read_pinned_json
 from .dialect import checked
 
 
@@ -23,9 +23,7 @@ def score(root, folder, pin, destination):
     if destination.exists() or destination.is_symlink():
         raise FileExistsError(destination)
     data = folder / "predictions.json"
-    if filehash(data) != pin:
-        raise ValueError("prediction drift")
-    predictions = json.loads(data.read_bytes())
+    predictions = read_pinned_json(data, pin)
     key = load(root, "key")
     if (predictions["pins"] != PINS
             or [dict(id=r["id"], args=r["args"]) for r in key] != load(root, "inputs")

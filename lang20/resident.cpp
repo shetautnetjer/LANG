@@ -4,6 +4,7 @@
 #define main ptah_cli_entry
 #include "ptah_language_cli.cpp"
 #undef main
+#include "request.hpp"
 
 int main(int argc, char** argv) {
     std::ios::sync_with_stdio(false);
@@ -16,15 +17,12 @@ int main(int argc, char** argv) {
     }
     std::string line;
     while (std::getline(std::cin, line)) {
-        std::istringstream request(line);
-        int i;
-        long long a, b, c, d;
-        std::string extra;
-        if (!(request >> i >> a >> b >> c >> d) || request >> extra ||
-            i < 0 || static_cast<std::size_t>(i) >= plans.size()) {
+        WorkerRequest req{};
+        if (!parse_request(line, plans.size(), req)) {
             std::cerr << "invalid resident request\n";
             return 1;
         }
+        const auto [i, a, b, c, d] = req;
         std::ostringstream snapshot;
         char letter = 'a';
         for (auto x : {a,b,c,d}) {

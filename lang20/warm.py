@@ -9,10 +9,9 @@ from contextlib import ExitStack
 from pathlib import Path
 
 from lang19.publication import write_json_once
-from lang18.audit import filehash
-from .bench import CROSS, IDS, load, native_programs
-from .native import Native
-from .worker_io import exchange_record, stop_worker
+from .bench import CROSS, IDS, load, native_programs, read_pinned_json
+from .native import Native, validate_record
+from .worker_io import exchange_record, finish_worker, stop_worker
 
 
 def checked_programs(root, folder, arm):
@@ -28,9 +27,7 @@ def probe(root, folder, resident, pin, destination):
     if destination.exists() or destination.is_symlink():
         raise FileExistsError(destination)
     data = folder / "predictions.json"
-    if filehash(data) != pin:
-        raise ValueError("unrecognized predictions")
-    rows = json.loads(data.read_bytes())["rows"]
+    rows = read_pinned_json(data, pin)["rows"]
     expected = {(i, a): v for r, i, a, v, _ in rows if r == 0}
     inputs = load(root, "inputs")
     indices = [IDS.index(row["id"]) for row in inputs]
@@ -60,14 +57,13 @@ def probe(root, folder, resident, pin, destination):
             for i, arm in order:
                 proc = workers[arm]
                 record, duration = exchange_record(proc, packets[i])
+                validate_record(record, oracle[i, arm]['program_sha256'])
                 if record != oracle[i, arm]:
                     raise RuntimeError("CLI record mismatch")
                 if rep >= 0:
                     timings.append([rep, i, arm, duration])
         for proc in workers.values():
-            proc.stdin.close()
-            if proc.wait(timeout=5):
-                raise RuntimeError("worker exit")
+            finish_worker(proc)
     for arm in arms:
         values = [statistics.median([t for _, j, a, t in timings if j == i and a == arm])
                   for i in range(len(inputs)) if expected[i, arm] is not None]

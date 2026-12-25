@@ -32,6 +32,11 @@ never validates a computation. Supply an additional original digest pin
 for crystal replay. Retain the previous adapter for earlier callers and
 test exact blocker identities and reasons. Boros remains advisory because
 its initial advantage on abstentions did not generalize to the second set.
+Publish complete JSON via a same-directory temporary file and atomic
+no-replace link; do not overwrite an immutable result. Explicit UTF-8
+on textual inputs avoids locale differences. Reuse the identical
+computed claim for matching routes, and retain independent replay.
+File publication is not an authenticated storage or power-loss guarantee.
 No model promotion, execution authority, compiler default or downstream
 interface change.
 

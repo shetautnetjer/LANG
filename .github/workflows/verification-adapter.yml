@@ -39,7 +39,7 @@ jobs:
           cmake --build "$RUNNER_TEMP/ptah" --target ptah --parallel 2
           export PTAH="$RUNNER_TEMP/ptah/ptah"
           test -x "$PTAH"
-          python3 -O -m unittest -v lang19.test_crystal
+          python3 -O -m unittest -v lang19.test_crystal lang19.test_publication
           pin=ac2abda2d813228649beb9066152e02539a57807927e1576241bc5c92b0b3d08
           python3 -m lang19.witness lang19/reference.json "$pin" <lang19/demo.json > "$RUNNER_TEMP/receipt"
           python3 -c 'import json,sys; r=json.load(sys.stdin); sys.exit(0 if r["crystal"]["claim"]["value"]=="1/2" and r["audit"]["receipt"] else 1)' < "$RUNNER_TEMP/receipt"

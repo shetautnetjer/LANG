@@ -53,3 +53,26 @@ hosted checks and independent review remain required.
 Source authentication and operand extraction remain open. Require exact
 revision CI and review. Next test should separate ambiguous posterior
 and expectation pairs and require complete premises before routing.
+
+## 2026-12-24 · LANG-20 / PTAH-32 · review candidate
+
+Aya owns the experiment. The project owner reviews acceptance. Based on
+LANG-19 PR #4 at a11e0c7. [Methods and scoped results](lang20/README.md).
+Local CPU tests passed. Six primary arms each matched 192 initial decisions
+and 288 extra boundary cases. Two independent LANG submissions crossed
+backends without changing outcomes. Additional unused-operation probes
+exposed missing overflow and divide-by-zero checks. Fixed lowering and
+added regressions. No promotion or runtime changes outside this experiment.
+Review follow-up: reproduced wrong concurrent snapshots, negative indices
+and output collisions. Use independent call snapshots, explicit packet
+validation, bounded worker reads and the shared immutable JSON writer.
+Rebind resident programs to the exact reviewed source. All 28 LANG19/20
+test methods and eight routes plus resident smoke passed. Original 4,608
+timed decisions, 1,536 audit records, 576 resident records and 2,304
+stress receipts matched; timing excluded and historical timings unchanged.
+Independent follow-up also found generated-worker malformed frames, delayed
+surplus output, separate hash/parse reads and weak receipt types. All four
+addressed with targeted regressions and the historical replay repeated.
+Fresh exact-head CI and review required.
+Review the exact revision and stacked base before integration. Next measure
+persistent contract costs without weakening evidence freshness.

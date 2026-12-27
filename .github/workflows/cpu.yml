@@ -25,19 +25,26 @@ jobs:
       - run: python3 ctx03/crystals.py && python3 ctx03/score.py
   foundation:
     runs-on: ubuntu-24.04
-    timeout-minutes: 3
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
-      - shell: bash
-        run: |
-          for record in AGENTS.md PROJECT.md STATUS.md DECISIONS.md; do
-            if [[ ! -f "$record" || -L "$record" ]] || ! grep -q '[^[:space:]]' "$record"; then
-              echo "Missing or empty project record: $record"
-              exit 1
-            fi
-          done
+          fetch-depth: 2
+          path: project
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          repository: shetautnetjer/cognitive-sdk
+          ref: 945979ea62515861883ba5fb7d825488b5bfa9bd
+          persist-credentials: false
+          fetch-depth: 1
+          path: foundation-policy
+      - name: Check project records and exact PR freshness
+        working-directory: project
+        run: python3 -I ../foundation-policy/scripts/foundation_freshness.py --profile lang
+      - name: Exercise independent Foundation git fixtures
+        working-directory: project
+        run: python3 -I ../foundation-policy/scripts/test_foundation_freshness.py
   cpu-clean-merge:
     if: ${{ always() }}
     needs: [verify, foundation]

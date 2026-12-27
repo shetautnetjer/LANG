@@ -1,5 +1,13 @@
 # Current checkpoint
 
+## Current verified state · 2026-12-27 UTC
+
+Owner: Shetaut Netjer; maintainer: Khamani. [LANG-25 promotion #15](https://github.com/shetautnetjer/LANG/pull/15) merged December 25 into main [f98ea3f](https://github.com/shetautnetjer/LANG/commit/f98ea3f0357dee30aa57897fe5eea29f185e289c). At this source audit, edge [47cd012](https://github.com/shetautnetjer/LANG/commit/47cd01280fd280aae6b7f414bf03ed2ac5f822ac) has identical file contents and is one promotion commit behind. The exact main hosted runs passed all five jobs: [CPU foundation, verify and clean-merge](https://github.com/shetautnetjer/LANG/actions/runs/51758600063), [verification adapter](https://github.com/shetautnetjer/LANG/actions/runs/51758600031), and [revision replay](https://github.com/shetautnetjer/LANG/actions/runs/51758600037).
+
+- [v0.1.0-alpha.1](https://github.com/shetautnetjer/LANG/releases/tag/v0.1.0-alpha.1) is the published experimental source release at [3410037](https://github.com/shetautnetjer/LANG/commit/3410037ef6be7ad7373ca1d149bed70b584d8321). The audited main contains seven newer commits; those changes are not part of that tagged archive.
+- [LANG-25](lang25/README.md) is a controlled Linux inventory-replay experiment using pinned Ptah, SDK and harness revisions. It does not establish a general-purpose compiler, external authority authentication, native Alien compilation, CUDA validation, or downstream learning efficacy. The synthetic replay and previous proof results remain bounded to their inputs and stated contracts.
+- Next: qualify a candidate CPU source package on its exact revision, with fresh replay and documented toolchain; publishing remains a separate maintainer decision. Historical entries below retain their original scope and test status.
+
 ## 2026-12-23 — LANG-01 clean-merge setup
 
 State: CI and project-record proposal pending exact-head hosted verification and repository review.
